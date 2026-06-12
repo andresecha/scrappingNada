@@ -1,0 +1,8 @@
+# Secretos / claves
+mistral_ocr/config.json
+.env
+**/.env
+*.key
+
+# venv del OCR
+mistral_ocr/.venv/

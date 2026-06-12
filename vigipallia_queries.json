@@ -1,0 +1,320 @@
+{
+ "Lois": {
+  "ExceptTotalFacet": true,
+  "HiddenFacetFilter": "{}",
+  "ForceSearch": false,
+  "InitialSearch": false,
+  "Page": 0,
+  "PageRange": 3,
+  "QueryGuid": "a03d9b39-10f7-458a-910a-c0c541c78573",
+  "QueryString": " SelectionsUids_exact:3",
+  "ResultSize": 50,
+  "ScenarioCode": "DEFAULT",
+  "ScenarioDisplayMode": "display-standard",
+  "SearchContext": 14,
+  "SearchGridFieldsShownOnResultsDTO": [
+   {
+    "Id": 151,
+    "Label": "Catalogue VigiPallia"
+   }
+  ],
+  "SearchLabel": "Recherche par rebond",
+  "SearchTerms": " SelectionsUids_exact:3",
+  "SiteCodeRestriction": "",
+  "SortField": "YearOfPublication_sort",
+  "SortOrder": 0,
+  "TemplateParams": {
+   "Scenario": "",
+   "Scope": "CNSPFV2",
+   "Size": null,
+   "Source": "",
+   "Support": "",
+   "UseCompact": false
+  },
+  "UseSpellChecking": null,
+  "Url": "https://vigipallia.parlons-fin-de-vie.fr/Default/search.aspx#/Search/(query:(ExceptTotalFacet:!t,ForceSearch:!f,HiddenFacetFilter:%7B%7D,InitialSearch:!f,Page:0,PageRange:3,QueryGuid:a03d9b39-10f7-458a-910a-c0c541c78573,QueryString:'%20SelectionsUids_exact:3',ResultSize:50,ScenarioCode:DEFAULT,ScenarioDisplayMode:display-standard,SearchContext:14,SearchGridFieldsShownOnResultsDTO:!((Id:151,Label:'Catalogue%20VigiPallia')),SearchLabel:'Recherche%20par%20rebond',SearchTerms:'%20SelectionsUids_exact:3',SiteCodeRestriction:'',SortField:YearOfPublication_sort,SortOrder:0,TemplateParams:(Scenario:'',Scope:CNSPFV2,Size:!n,Source:'',Support:'',UseCompact:!f),UseSpellChecking:!n))"
+ },
+ "Instructions-et-decrets": {
+  "AdvancedQuery": {
+   "queryGroups": [
+    {
+     "logical": null,
+     "queryClauses": [
+      {
+       "index": "TypeOfDocument_exact",
+       "logical": 0,
+       "operator": 0,
+       "otherValue": null,
+       "value": "Texte réglementaire"
+      },
+      {
+       "index": "Thesaurus_id_exact",
+       "logical": 0,
+       "operator": 0,
+       "otherValue": null,
+       "value": "THESAURUS1|729"
+      }
+     ]
+    },
+    {
+     "logical": 2,
+     "queryClauses": [
+      {
+       "index": "Thesaurus_id_exact",
+       "logical": null,
+       "operator": 0,
+       "otherValue": null,
+       "value": "THESAURUS1|987"
+      }
+     ]
+    }
+   ]
+  },
+  "AdvancedQueryDisplay": "(Type de document=\"Texte réglementaire\" ET Thesaurus_id_exact=\"FRANCE\") SAUF (Thesaurus_id_exact=\"LOI\")",
+  "ExceptTotalFacet": true,
+  "HiddenFacetFilter": "{}",
+  "ForceSearch": true,
+  "InitialSearch": false,
+  "Page": 0,
+  "PageRange": 3,
+  "QueryGuid": "69a2db58-c7f0-4350-a58b-bce9b8d26954",
+  "ResultSize": 10,
+  "ScenarioCode": "CATALOGUE",
+  "ScenarioDisplayMode": "display-standard",
+  "SearchContext": 14,
+  "SearchGridFieldsShownOnResultsDTO": [],
+  "SearchLabel": "Instructions et décrets",
+  "SearchTerms": " Texte réglementaire THESAURUS1|729 THESAURUS1|987",
+  "SiteCodeRestriction": "",
+  "SortField": "YearOfPublication_sort",
+  "SortOrder": 0,
+  "TemplateParams": {
+   "Scenario": "",
+   "Scope": "CNSPFV2",
+   "Size": null,
+   "Source": "",
+   "Support": "",
+   "UseCompact": false
+  },
+  "UseSpellChecking": null,
+  "Url": "https://vigipallia.parlons-fin-de-vie.fr/Default/search.aspx#/Search/(query:(AdvancedQuery:(queryGroups:!((logical:!n,queryClauses:!((index:TypeOfDocument_exact,logical:0,operator:0,otherValue:!n,value:'Texte%20r%C3%A9glementaire'),(index:Thesaurus_id_exact,logical:0,operator:0,otherValue:!n,value:THESAURUS1%7C729))),(logical:2,queryClauses:!((index:Thesaurus_id_exact,logical:!n,operator:0,otherValue:!n,value:THESAURUS1%7C987))))),AdvancedQueryDisplay:'(Type%20de%20document=%22Texte%20r%C3%A9glementaire%22%20ET%20Thesaurus_id_exact=%22FRANCE%22)%20SAUF%20(Thesaurus_id_exact=%22LOI%22)',ExceptTotalFacet:!t,ForceSearch:!t,HiddenFacetFilter:%7B%7D,InitialSearch:!f,Page:0,PageRange:3,QueryGuid:'69a2db58-c7f0-4350-a58b-bce9b8d26954',ResultSize:10,ScenarioCode:CATALOGUE,ScenarioDisplayMode:display-standard,SearchContext:14,SearchGridFieldsShownOnResultsDTO:!(),SearchLabel:'Instructions%20et%20d%C3%A9crets',SearchTerms:'%20Texte%20r%C3%A9glementaire%20THESAURUS1%7C729%20THESAURUS1%7C987',SiteCodeRestriction:'',SortField:YearOfPublication_sort,SortOrder:0,TemplateParams:(Scenario:'',Scope:CNSPFV2,Size:!n,Source:'',Support:'',UseCompact:!f),UseSpellChecking:!n))"
+ },
+ "Rapports-et-etudes": {
+  "ExceptTotalFacet": true,
+  "FacetFilter": "{\"_65\":\"Etude et rapport\"}",
+  "ForceSearch": true,
+  "HiddenFacetFilter": "{\"_65\":\"Etude et rapport\"}",
+  "InitialSearch": false,
+  "InjectFields": true,
+  "InjectOpenFind": true,
+  "Page": 0,
+  "PageRange": 3,
+  "QueryGuid": "1d35efe7-e7eb-4809-bcd2-745aca41078f",
+  "QueryString": "* ",
+  "ResultSize": 10,
+  "ScenarioCode": "CATALOGUE",
+  "ScenarioDisplayMode": "display-standard",
+  "SearchContext": 14,
+  "SearchGridFieldsShownOnResultsDTO": [],
+  "SearchLabel": "Rapports et avis",
+  "SearchTerms": "* ",
+  "SiteCodeRestriction": "",
+  "SortField": "YearOfPublication_sort",
+  "SortOrder": 0,
+  "TemplateParams": {
+   "Scenario": "",
+   "Scope": "Default",
+   "Size": null,
+   "Source": "",
+   "Support": "",
+   "UseCompact": false
+  },
+  "UseCanvas": true,
+  "UseSpellChecking": null,
+  "Url": "https://vigipallia.parlons-fin-de-vie.fr/Default/search.aspx#/Search/%28query%3A%28ExceptTotalFacet%3A%21t%2CFacetFilter%3A%27%7B%22_65%22%3A%22Etude%20et%20rapport%22%7D%27%2CForceSearch%3A%21t%2CHiddenFacetFilter%3A%27%7B%22_65%22%3A%22Etude%20et%20rapport%22%7D%27%2CInitialSearch%3A%21f%2CInjectFields%3A%21t%2CInjectOpenFind%3A%21t%2CPage%3A0%2CPageRange%3A3%2CQueryGuid%3A%271d35efe7-e7eb-4809-bcd2-745aca41078f%27%2CQueryString%3A%27%2A%20%27%2CResultSize%3A10%2CScenarioCode%3ACATALOGUE%2CScenarioDisplayMode%3Adisplay-standard%2CSearchContext%3A14%2CSearchGridFieldsShownOnResultsDTO%3A%21%28%29%2CSearchLabel%3A%27Rapports%20et%20avis%27%2CSearchTerms%3A%27%2A%20%27%2CSiteCodeRestriction%3A%27%27%2CSortField%3AYearOfPublication_sort%2CSortOrder%3A0%2CTemplateParams%3A%28Scenario%3A%27%27%2CScope%3ADefault%2CSize%3A%21n%2CSource%3A%27%27%2CSupport%3A%27%27%2CUseCompact%3A%21f%29%2CUseCanvas%3A%21t%2CUseSpellChecking%3A%21n%29%29"
+ },
+ "Referentiels-bonnes-pratiques": {
+  "ExceptTotalFacet": true,
+  "HiddenFacetFilter": "{}",
+  "ForceSearch": false,
+  "InitialSearch": false,
+  "Page": 0,
+  "PageRange": 3,
+  "QueryGuid": "f41082c8-50cb-4d8d-85c0-0b3b8170e7a3",
+  "QueryString": " SelectionsUids_exact:11",
+  "ResultSize": 10,
+  "ScenarioCode": "DEFAULT",
+  "ScenarioDisplayMode": "display-standard",
+  "SearchContext": 14,
+  "SearchGridFieldsShownOnResultsDTO": [
+   {
+    "Id": 135,
+    "Label": "Catalogue VigiPallia"
+   }
+  ],
+  "SearchLabel": "Référentiels et bonnes pratiques",
+  "SearchTerms": " SelectionsUids_exact:11",
+  "SortField": "YearOfPublication_sort",
+  "SortOrder": 0,
+  "TemplateParams": {
+   "Scenario": "",
+   "Scope": "CNSPFV2",
+   "Size": null,
+   "Source": "",
+   "Support": "",
+   "UseCompact": false
+  },
+  "UseSpellChecking": null,
+  "Url": "https://vigipallia.parlons-fin-de-vie.fr/Default/search.aspx#/Search/(query:(ExceptTotalFacet:!t,ForceSearch:!f,HiddenFacetFilter:%7B%7D,InitialSearch:!f,Page:0,PageRange:3,QueryGuid:f41082c8-50cb-4d8d-85c0-0b3b8170e7a3,QueryString:'%20SelectionsUids_exact:11',ResultSize:10,ScenarioCode:DEFAULT,ScenarioDisplayMode:display-standard,SearchContext:14,SearchGridFieldsShownOnResultsDTO:!((Id:135,Label:'Catalogue%20VigiPallia')),SearchLabel:'R%C3%A9f%C3%A9rentiels%20et%20bonnes%20pratiques',SearchTerms:'%20SelectionsUids_exact:11',SortField:YearOfPublication_sort,SortOrder:0,TemplateParams:(Scenario:'',Scope:CNSPFV2,Size:!n,Source:'',Support:'',UseCompact:!f),UseSpellChecking:!n))"
+ },
+ "Guides-et-manuels": {
+  "ExceptTotalFacet": true,
+  "HiddenFacetFilter": "{}",
+  "ForceSearch": false,
+  "InitialSearch": false,
+  "Page": 0,
+  "PageRange": 3,
+  "QueryGuid": "18d1d148-1123-4197-a944-953589fe9675",
+  "QueryString": " SelectionsUids_exact:15",
+  "ResultSize": 10,
+  "ScenarioCode": "DEFAULT",
+  "ScenarioDisplayMode": "display-standard",
+  "SearchContext": 14,
+  "SearchGridFieldsShownOnResultsDTO": [
+   {
+    "Id": 135,
+    "Label": "Catalogue VigiPallia"
+   }
+  ],
+  "SearchLabel": "Guides et manuels",
+  "SearchTerms": " SelectionsUids_exact:15",
+  "SortField": "YearOfPublication_sort",
+  "SortOrder": 0,
+  "TemplateParams": {
+   "Scenario": "",
+   "Scope": "CNSPFV2",
+   "Size": null,
+   "Source": "",
+   "Support": "",
+   "UseCompact": false
+  },
+  "UseSpellChecking": null,
+  "Url": "https://vigipallia.parlons-fin-de-vie.fr/Default/search.aspx#/Search/(query:(ExceptTotalFacet:!t,ForceSearch:!f,HiddenFacetFilter:%7B%7D,InitialSearch:!f,Page:0,PageRange:3,QueryGuid:'18d1d148-1123-4197-a944-953589fe9675',QueryString:'%20SelectionsUids_exact:15',ResultSize:10,ScenarioCode:DEFAULT,ScenarioDisplayMode:display-standard,SearchContext:14,SearchGridFieldsShownOnResultsDTO:!((Id:135,Label:'Catalogue%20VigiPallia')),SearchLabel:'Guides%20et%20manuels',SearchTerms:'%20SelectionsUids_exact:15',SortField:YearOfPublication_sort,SortOrder:0,TemplateParams:(Scenario:'',Scope:CNSPFV2,Size:!n,Source:'',Support:'',UseCompact:!f),UseSpellChecking:!n))"
+ },
+ "Glossaires": {
+  "AdvancedQuery": {
+   "queryGroups": [
+    {
+     "logical": null,
+     "queryClauses": [
+      {
+       "index": "SelectionCriteria_exact",
+       "logical": 0,
+       "operator": 0,
+       "otherValue": null,
+       "value": "Glossaire"
+      }
+     ]
+    }
+   ]
+  },
+  "AdvancedQueryDisplay": "(Sélection=\"Glossaire\")",
+  "ExceptTotalFacet": true,
+  "HiddenFacetFilter": "{}",
+  "ForceSearch": true,
+  "InitialSearch": false,
+  "Page": 0,
+  "PageRange": 3,
+  "QueryGuid": "d9e1c32a-a931-478c-a76c-351f91c63f61",
+  "ResultSize": 10,
+  "ScenarioCode": "VIGIADMIN",
+  "ScenarioDisplayMode": "display-standard",
+  "SearchContext": 14,
+  "SearchGridFieldsShownOnResultsDTO": [
+   {
+    "Id": 250,
+    "Label": "Avec des documents primaires"
+   }
+  ],
+  "SearchLabel": "Glossaire",
+  "SearchTerms": " Glossaire",
+  "SiteCodeRestriction": "",
+  "SortField": "DateOfCreation_sort",
+  "SortOrder": 0,
+  "TemplateParams": {
+   "Scenario": "",
+   "Scope": "CNSPFV2",
+   "Size": null,
+   "Source": "",
+   "Support": "",
+   "UseCompact": false
+  },
+  "UseSpellChecking": null,
+  "Url": "https://vigipallia.parlons-fin-de-vie.fr/Default/search.aspx#/Search/(query:(AdvancedQuery:(queryGroups:!((logical:!n,queryClauses:!((index:SelectionCriteria_exact,logical:0,operator:0,otherValue:!n,value:Glossaire))))),AdvancedQueryDisplay:'(S%C3%A9lection=%22Glossaire%22)',ExceptTotalFacet:!t,ForceSearch:!t,HiddenFacetFilter:%7B%7D,InitialSearch:!f,Page:0,PageRange:3,QueryGuid:d9e1c32a-a931-478c-a76c-351f91c63f61,ResultSize:10,ScenarioCode:VIGIADMIN,ScenarioDisplayMode:display-standard,SearchContext:14,SearchGridFieldsShownOnResultsDTO:!((Id:250,Label:'Avec%20des%20documents%20primaires')),SearchLabel:Glossaire,SearchTerms:'%20Glossaire',SiteCodeRestriction:'',SortField:DateOfCreation_sort,SortOrder:0,TemplateParams:(Scenario:'',Scope:CNSPFV2,Size:!n,Source:'',Support:'',UseCompact:!f),UseSpellChecking:!n))"
+ },
+ "Atlas-et-donnees": {
+  "AdvancedQuery": {
+   "queryGroups": [
+    {
+     "logical": null,
+     "queryClauses": [
+      {
+       "index": "Author_idx",
+       "logical": 0,
+       "operator": 0,
+       "otherValue": null,
+       "value": "Centre national des soins palliatifs et de la fin de vie"
+      },
+      {
+       "index": "TypeOfDocument_exact",
+       "logical": 0,
+       "operator": 0,
+       "otherValue": null,
+       "value": "Etude et rapport"
+      }
+     ]
+    },
+    {
+     "logical": 2,
+     "queryClauses": [
+      {
+       "index": "Title_idx",
+       "logical": null,
+       "operator": 0,
+       "otherValue": null,
+       "value": "Rapport d'activité"
+      }
+     ]
+    }
+   ]
+  },
+  "AdvancedQueryDisplay": "(Auteur=(Centre national des soins palliatifs et de la fin de vie) ET Type de document=\"Etude et rapport\") SAUF (Titre=(Rapport d'activité))",
+  "ExceptTotalFacet": true,
+  "HiddenFacetFilter": "{}",
+  "ForceSearch": true,
+  "InitialSearch": false,
+  "Page": 0,
+  "PageRange": 3,
+  "QueryGuid": "be2ffd22-e1d6-465e-918a-a4dd1e46d89a",
+  "ResultSize": 10,
+  "ScenarioCode": "CATALOGUE",
+  "ScenarioDisplayMode": "display-standard",
+  "SearchContext": 14,
+  "SearchGridFieldsShownOnResultsDTO": [],
+  "SearchLabel": "Atlas et données",
+  "SearchTerms": " Centre national des soins palliatifs et de la fin de vie Etude et rapport Rapport d'activité",
+  "SiteCodeRestriction": "",
+  "SortField": "YearOfPublication_sort",
+  "SortOrder": 0,
+  "TemplateParams": {
+   "Scenario": "",
+   "Scope": "CNSPFV2",
+   "Size": null,
+   "Source": "",
+   "Support": "",
+   "UseCompact": false
+  },
+  "UseSpellChecking": null,
+  "Url": "https://vigipallia.parlons-fin-de-vie.fr/Default/search.aspx#/Search/(query:(AdvancedQuery:(queryGroups:!((logical:!n,queryClauses:!((index:Author_idx,logical:0,operator:0,otherValue:!n,value:'Centre%20national%20des%20soins%20palliatifs%20et%20de%20la%20fin%20de%20vie'),(index:TypeOfDocument_exact,logical:0,operator:0,otherValue:!n,value:'Etude%20et%20rapport'))),(logical:2,queryClauses:!((index:Title_idx,logical:!n,operator:0,otherValue:!n,value:'Rapport%20d!'activit%C3%A9'))))),AdvancedQueryDisplay:'(Auteur=(Centre%20national%20des%20soins%20palliatifs%20et%20de%20la%20fin%20de%20vie)%20ET%20Type%20de%20document=%22Etude%20et%20rapport%22)%20SAUF%20(Titre=(Rapport%20d!'activit%C3%A9))',ExceptTotalFacet:!t,ForceSearch:!t,HiddenFacetFilter:%7B%7D,InitialSearch:!f,Page:0,PageRange:3,QueryGuid:be2ffd22-e1d6-465e-918a-a4dd1e46d89a,ResultSize:10,ScenarioCode:CATALOGUE,ScenarioDisplayMode:display-standard,SearchContext:14,SearchGridFieldsShownOnResultsDTO:!(),SearchLabel:'Atlas%20et%20donn%C3%A9es',SearchTerms:'%20Centre%20national%20des%20soins%20palliatifs%20et%20de%20la%20fin%20de%20vie%20Etude%20et%20rapport%20Rapport%20d!'activit%C3%A9',SiteCodeRestriction:'',SortField:YearOfPublication_sort,SortOrder:0,TemplateParams:(Scenario:'',Scope:CNSPFV2,Size:!n,Source:'',Support:'',UseCompact:!f),UseSpellChecking:!n))"
+ }
+}
