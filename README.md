@@ -158,5 +158,5 @@ placeholder. En cas d'exposition d'une clé, la **révoquer** sur la console Mis
 ---
 
 *Constitution, vérification et documentation du corpus :*
-
+Andrés Echavarría using:
 **— EMMY-CNRS**
