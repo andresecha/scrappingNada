@@ -1,0 +1,20 @@
+{
+  "MISTRAL_API_KEY": "PON-AQUI-TU-API-KEY",
+  "model": "mistral-ocr-latest",
+  "include_image_base64": false,
+  "output_root": "corpus",
+  "output_subdir": "mistral",
+  "formats": ["md", "txt", "json"],
+  "scope": "flagged",
+  "max_pages_per_doc": 0,
+  "request_delay_seconds": 1.5,
+  "max_retries": 4,
+  "_comentarios": {
+    "MISTRAL_API_KEY": "Tu clave de https://console.mistral.ai/  (tambien puede ir en variable de entorno MISTRAL_API_KEY o en un archivo .env)",
+    "model": "Modelo OCR de Mistral. 'mistral-ocr-latest' apunta a la ultima version.",
+    "include_image_base64": "true para guardar tambien las imagenes extraidas (mas pesado/caro).",
+    "scope": "Que PDFs transcribir por defecto: 'flagged' = solo los inadecuados/escaneados detectados en _VERIFICATION_pdf.csv | 'all' = todo el corpus | 'none' = nada (usar --file).",
+    "max_pages_per_doc": "0 = sin limite; o un numero para limitar paginas por documento (pruebas/coste).",
+    "formats": "Formatos de salida a escribir."
+  }
+}

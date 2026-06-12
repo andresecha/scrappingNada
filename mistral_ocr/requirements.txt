@@ -1,0 +1,3 @@
+# Integración Mistral OCR
+mistralai>=1.5,<2     # SDK con client.ocr.process (Mistral OCR). 'from mistralai import Mistral'
+python-dotenv>=1.0    # opcional: leer MISTRAL_API_KEY desde un archivo .env
