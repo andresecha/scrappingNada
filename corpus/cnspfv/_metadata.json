@@ -1,0 +1,33 @@
+[
+ {
+  "source": "CNSPFV",
+  "title": "Définition & Législation",
+  "url": "https://www.capalliatif.org/soins-palliatifs/definition/",
+  "file": "CNSPFV_definition-legislation.txt",
+  "chars": 3586
+ },
+ {
+  "source": "CNSPFV/gouv",
+  "title": "Programme-national-SP_2008-2012",
+  "url": "https://sante.gouv.fr/IMG/pdf/031215_-_plabe56.pdf",
+  "file": "Programme-national-SP_2008-2012.pdf",
+  "pages": 30,
+  "chars": 69648
+ },
+ {
+  "source": "CNSPFV/gouv",
+  "title": "Plan-national-SP-FDV_2021-2024",
+  "url": "https://sante.gouv.fr/IMG/pdf/min_plan_national_et_soins_palliatifs_fin_de_vie_2022-v10.pdf",
+  "file": "Plan-national-SP-FDV_2021-2024.pdf",
+  "pages": 1,
+  "chars": 6011
+ },
+ {
+  "source": "CNSPFV/gouv",
+  "title": "Strategie-decennale-soins-accompagnement_2024-2034",
+  "url": "https://sante.gouv.fr/IMG/pdf/strategie_decennale_soins_d_accompagnement.pdf",
+  "file": "Strategie-decennale-soins-accompagnement_2024-2034.pdf",
+  "pages": 27,
+  "chars": 33045
+ }
+]

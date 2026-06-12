@@ -1,0 +1,24 @@
+{
+ "pages": [
+  {
+   "index": 0,
+   "markdown": "1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n1\n\n^{}[]",
+   "images": [],
+   "dimensions": {
+    "dpi": 11,
+    "height": 969,
+    "width": 208
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  }
+ ],
+ "model": "mistral-ocr-latest",
+ "usage_info": {
+  "pages_processed": 1,
+  "doc_size_bytes": 1171614
+ },
+ "document_annotation": null
+}
