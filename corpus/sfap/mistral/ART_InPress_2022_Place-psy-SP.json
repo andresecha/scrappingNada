@@ -1,0 +1,34 @@
+{
+ "pages": [
+  {
+   "index": 0,
+   "markdown": "ÉDITIONS IN PRESS\nwww.inpress.fr\n\n# Place du psychologue et complexités en soins palliatifs\n\n12 fiches pour comprendre\n\nSous la direction de Delphine Peyrat-Apicella et Sigolène Gautier\n\nCOLLECTION « FICHES DE PSYCHO » dirigée par la Pr Lydia Fernandez\n\nQuelle est la place du psychologue en soins palliatifs ? Comment faire face à la complexité des situations que l'on y rencontre ?\n\nCes fiches abordent des thématiques sensibles, notamment autour des représentations des soins palliatifs, de la place du psychologue dans les différentes équipes, de la supervision clinique, du sens et de la spiritualité en fin de vie, ou encore des questionnements éthiques relatifs à cette clinique.\n\n&gt;&gt; Cet ouvrage, riche de sa pluridisciplinarité, permet d'approcher au plus près les problématiques inhérentes à cette phase si particulière qu'est la fin de la vie..\n\n![img-0.jpeg](img-0.jpeg)\n\nISBN : 978-2-84835-757-7\n11,5 x 18 cm - 144 pages - 11 €\nEN LIBRAIRIE LE 2 MARS 2022\n\n# LES DIRECTRICES DE L'OUVRAGE :\n\nDelphine Peyrat-Apicella est psychologue clinicienne, docteur en psychologie, ATER à l'Université Rouen-Normandie. Elle coordonne le collège régional Île-de-France des psychologues de la SFAP.\n\nSigolène Gautier est psychologue clinicienne dans l'unité de Soins Palliatifs du Centre des Massues à la Croix-Rouge Française de Lyon. Elle est responsable du collège des psychologues de la SFAP.\n\n# LES AUTEURS :\n\nLouise Buretel de Chassey, Yasmine Chemrouk, Benoît Cozzi, Élodie Dauneau, Mélanie Dormont, Marthe Ducos, Stéphanie Gasnier, Marc Guiose, Véronique Laplanche, Rozenn Le Berre, Isabelle Marin, Nicolas Pujol, Justine Robert, Lucile Rolland-Piègue, Alexandre Sinanian.\n\n# LA DIRECTRICE DE COLLECTION :\n\nLydia Fernandez est professeur en psychologie de la santé et du vieillissement, psychologue clinicienne, Université Lyon 2, institut de psychologie, campus porte des Alpes, département du PSED, Laboratowire Santé, Individu, Société (EAM-SIS 4128). Elle est directrice de la collection « Fiches de psycho » aux éditions In Press.\n\nContact Presse :\nSophie Bonnet - 06 80 27 53 56 - sofbonnet@yahoo.fr\n\nContact Service communication :\nAmélie de Malglaive - 01 79 97 05 98 - amelie.demalglaive@inpress.fr\nGabrielle Windstrup - 09.70.77.11.48 - communication@inpress.fr\n\nÉditions In Press - 74 boulevard de l'Hôpital - 75013 Paris - Tél. : 09.70.77.11.48\nE-mail : inline75013@gmail.com - www.inpress.fr - Diffusion : Presses Universitaires de France - Distribution : UD Flammarion",
+   "images": [
+    {
+     "id": "img-0.jpeg",
+     "top_left_x": 436,
+     "top_left_y": 235,
+     "bottom_right_x": 652,
+     "bottom_right_y": 571,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  }
+ ],
+ "model": "mistral-ocr-latest",
+ "usage_info": {
+  "pages_processed": 1,
+  "doc_size_bytes": 247633
+ },
+ "document_annotation": null
+}

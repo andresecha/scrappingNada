@@ -1,0 +1,26 @@
+{
+ "pages": [
+  {
+   "index": 0,
+   "markdown": "SFAP\n\nFiche URGENCE PALLIA\n\n# Guide d'utilisation dans\n\n## Quels sont les patients concernés ?\n\nLes patients porteurs d'une maladie grave évolutive, pas forcément cancérueuse, communicants ou non :\n- en phase palliative, lorsque les traitements curatifs ne contrôlent plus l'évolution de la maladie et que le projet thérapeutique est centré sur la qualité de vie.\n- en phase palliative terminale, avec une évolution naturelle vers le décès à court terme.\n\nIl est possible de remplir une fiche quelque soit le lieu où se trouve le patient (hôpital, EHPAD, domicile ou autre).\n\n## Quels sont les objectifs de cette fiche ?\n\nTransmettre au médecin intervenant en situation d'urgence (médecin généraliste de garde, médecin régulateur du centre 15 ou de PDS, médecin effecteur SAMU, médecin urgentiste à l'hôpital...) des informations utiles pour permettre une prise en charge appropriée du patient, selon son état et ses souhaits.\n\nCette fiche est une aide à la décision mais le médecin qui intervient dans la situation d'urgence reste autonome et souverain dans ses décisions.\n\n## Comment remplir cette fiche ?\n\nIl est possible de télécharger la fiche sur le site internet de la SFAP : www.sfap.org\n\nToutes les rubriques doivent être renseignées si possible.\n\nCocher la case « NA » si l'information demandée n'est pas connue.\n\nIl est possible de la remplir directement sur un ordinateur en complétant les champs prévus (cela nécessite un lecteur pdf à jour de type Adobe Acrobat Reader). Il est également possible d'imprimer une fiche vierge et de la remplir à la main.\n\nCette fiche est élaborée en dehors d'un contexte d'urgence.\n\n## Quand mettre à jour cette fiche ?\n\nEn cas de changement important dans l'évolution de la maladie ou des traitements.\n\nEn cas de changement important des souhaits du patient.\n\nLe patient et/ou la personne de confiance doivent être avertis que tout changement (concernant notamment les directives anticipées) doit être signalé au médecin traitant afin d'en permettre la prise en compte.\n\nLe patient et/ou son entourage peuvent toujours changer d'avis lorsqu'ils sont confrontés à la situation d'urgence.\n\n## Que mettre dans la case « Projet thérapeutique » ?\n\nLe contenu de la réflexion collégiale si elle a eu lieu.\n\nLa présence de traitements spécifiques en cours (radiothérapie, chimiothérapie...).\n\nLes objectifs de soins actuels (limiter la douleur, conserver l'autonomie, alimentation plaisir, tenir jusqu'à un événement particulier...). Les limitations ou arrêts de thérapeutiques.\n\nPrécisez si une sédation a été évoquée avec le patient.\n\n## Qui peut remplir cette fiche ?\n\nLe médecin traitant du patient\nou, en lien avec le médecin traitant :\n- un médecin coordonnateur de réseau de soins palliatifs\n- un médecin coordonnateur de l'EMSP\n- un médecin coordonnateur d'HAD\n- un médecin coordonnateur d'EHPAD\n- un médecin hospitalier\n\nIl est conseillé de faire précéder la rédaction de cette fiche d'un temps de coordination ou de concertation avec le patient, ses proches et l'ensemble de l'équipe soignante.\n\n## Comment transmettre cette fiche au SAMU ?\n\n## Où est classée cette fiche ?\n\nUn exemplaire est conservé dans le dossier médical du patient (chez le médecin traitant, dans le dossier hospitalier ou d'EHPAD...)\n\nCette fiche peut selon les cas rester au domicile du patient, sous enveloppe à destination du médecin qui serait amené à intervenir en urgence.\n\nVous pouvez bien-sûr y joindre tous les documents que vous souhaitez.\n\n## Les directives anticipées et la personne de confiance\n\nSi le patient a rédigé des directives anticipées, il est conseillé de les joindre à la fiche URGENCE PALLIA et de les déposer sur le DMP du patient, qui tient lieu de registre national (en ce cas, cocher la case « Copie DMP » en bas de la fiche).\n\nIl est possible d'indiquer dans le DMP du patient le nom et les coordonnées de sa personne de confiance, s'il en a désigné une.\n\n## Case « Lit de Repli »\n\nIndiquer sur la fiche un « Lit de repli possible » nécessite d'avoir au préalable contacté le service concerné pour lui présenter la situation et pour s'assurer de son accord.\n\nUne hospitalisation dans ce service ne se fera bien-sûr qu'en fonction des places disponibles le moment venu.\n\nVersion 2017-04",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [
+    "http://www.sfap.org/"
+   ],
+   "header": null,
+   "footer": null
+  }
+ ],
+ "model": "mistral-ocr-latest",
+ "usage_info": {
+  "pages_processed": 1,
+  "doc_size_bytes": 69816
+ },
+ "document_annotation": null
+}

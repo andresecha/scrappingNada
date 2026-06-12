@@ -1,0 +1,66 @@
+{
+ "pages": [
+  {
+   "index": 0,
+   "markdown": "# Consignes pour la passation de la grille ALGOPLUS\n\nL'échelle ALGOPLUS a été spécifiquement développée pour évaluer et permettre la prise en charge des douleurs aiguës chez un patient âgé pour tous les cas où une auto évaluation fiable n'est pas praticable (troubles de la communication verbale).\n\nL'utilisation d'ALGOPLUS est ainsi particulièrement recommandée pour le dépistage et l'évaluation des :\n\n- pathologies douloureuses aiguës (ex : fractures, zona, post-op, ischemie, lumbago, rétentions urinaires...),\n- accès douloureux transitoires (ex : névralgies faciales, poussées douloureuses sur cancer...),\n- douleurs provoquées par les soins ou les actes médicaux diagnostiques.\n\nL'échelle comporte cinq items (domaines d'observation). La présence d'un seul comportement dans chacun des items suffit pour coter « oui » l'item considéré. La simple observation d'un comportement doit impliquer sa cotation quelles que soient les interprétations étiologiques éventuelles de sa préexistence.\n\nEn pratique, pour remplir la grille, observer dans l'ordre : les expressions du visage, celles du regard, les plaintes émises, les attitudes corporelles et enfin le comportement général.\n\nChaque item coté « oui » est compté un point et la somme des items permet d'obtenir un score total sur cinq. Un score supérieur ou égal à deux permet de diagnostiquer la présence d'une douleur avec une sensibilité de 87% et une spécificité de 80% et donc d'instaurer de façon fiable une prise en charge thérapeutique antalgique. Il est ensuite nécessaire de pratiquer régulièrement de nouvelles cotations. La prise en charge est satisfaisante quand le score reste strictement inférieur à deux.\n\n# Erreurs fréquemment rencontrées\n\n## Difficultés de repérage :\n\n- Agrippement doit être coté « oui » quel que soit le support d'agrippement (patient lui-même, soignant ou tout autre support).\n\n## Cotation en fonction d'une interprétation étiologique du signe et non pas sur sa simple présence, par exemple :\n\n- l'item « plaintes » coté « non » parce que le cri du patient est attribué à la démence ou parce que le patient crie depuis longtemps.\n- l'item « comportements » coté « non » parce que l'agrippement à la barrière de protection est attribué à la peur de tomber.\n\n![img-0.jpeg](img-0.jpeg)\n\n## Echelle d'évaluation comportementale de la douleur aiguë chez la personne âgée présentant des troubles de la communication verbale\n\n![img-1.jpeg](img-1.jpeg)\n\nwww.doloplus.com\n\n![img-2.jpeg](img-2.jpeg)\n\nFR/DIR/17/08/0122 - Novembre 2017 - Conception et réalisation : Zid et Zen communication : 01 46 49 96 79\n\nTOUT CHANGEMENT DE COMPORTEMENT\n\nCHEZ UNE PERSONNE ÂGÉE\n\nDOIT FAIRE ÉVOQUER LA DOULEUR",
+   "images": [
+    {
+     "id": "img-0.jpeg",
+     "top_left_x": 711,
+     "top_left_y": 94,
+     "bottom_right_x": 973,
+     "bottom_right_y": 217,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-1.jpeg",
+     "top_left_x": 667,
+     "top_left_y": 365,
+     "bottom_right_x": 1011,
+     "bottom_right_y": 618,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-2.jpeg",
+     "top_left_x": 446,
+     "top_left_y": 596,
+     "bottom_right_x": 554,
+     "bottom_right_y": 703,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 89,
+    "height": 736,
+    "width": 1013
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 1,
+   "markdown": "ECHELLE\n\nALGOPLUS\n\nEvaluation de la douleur\n\nEchelle d'évaluation comportementale\n\nde la douleur aiguë chez la personne âgée\n\nprésentant des troubles\n\nde la communication verbale\n\nIdentification du patient\n\n|  Date de l'évaluation de la douleur | .../.../... |   | .../.../... |   | .../.../... |   | .../.../... |   | .../.../... |   | .../.../...  |   |\n| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |\n|  Heure | ...h ... |   | ...h ... |   | ...h ... |   | ...h ... |   | ...h ... |   | ...h ...  |   |\n|   | OUI | NON | OUI | NON | OUI | NON | OUI | NON | OUI | NON | OUI | NON  |\n|  1 • Visage |  |  |  |  |  |  |  |  |  |  |  |   |\n|  Froncement des sourcils, grimaces, crispation, mâchoires serrées, visage figé. |  |  |  |  |  |  |  |  |  |  |  |   |\n|  2 • Regard |  |  |  |  |  |  |  |  |  |  |  |   |\n|  Regard inattentif, fixe, lointain ou suppliant, pleurs, yeux fermés. |  |  |  |  |  |  |  |  |  |  |  |   |\n|  3 • Plaintes |  |  |  |  |  |  |  |  |  |  |  |   |\n|  « Aie », « Ouille », « J'ai mal », gémissements, cris. |  |  |  |  |  |  |  |  |  |  |  |   |\n|  4 • Corps |  |  |  |  |  |  |  |  |  |  |  |   |\n|  Retrait ou protection d'une zone, refus de mobilisation, attitudes figées. |  |  |  |  |  |  |  |  |  |  |  |   |\n|  5 • Comportements |  |  |  |  |  |  |  |  |  |  |  |   |\n|  Agitation ou agressivité, agrippement. |  |  |  |  |  |  |  |  |  |  |  |   |\n|  Total OUI | /5 |   | /5 |   | /5 |   | /5 |   | /5 |   | /5  |   |\n|  Professionnel de santé ayant réalisé l'évaluation | ☐ Médecin | ☐ Médecin | ☐ Médecin | ☐ Médecin | ☐ Médecin | ☐ Médecin | ☐ Médecin | ☐ Médecin | ☐ Médecin | ☐ Médecin | ☐ Médecin | ☐ Médecin  |\n|   |  ☐ IDE | ☐ IDE | ☐ IDE | ☐ IDE | ☐ IDE | ☐ IDE | ☐ IDE | ☐ IDE | ☐ IDE | ☐ IDE | ☐ IDE | ☐ IDE  |\n|   |  ☐ AS | ☐ AS | ☐ AS | ☐ AS | ☐ AS | ☐ AS | ☐ AS | ☐ AS | ☐ AS | ☐ AS | ☐ AS | ☐ AS  |\n|   |  ☐ Autre | ☐ Autre | ☐ Autre | ☐ Autre | ☐ Autre | ☐ Autre | ☐ Autre | ☐ Autre | ☐ Autre | ☐ Autre | ☐ Autre | ☐ Autre  |\n|   |  Paraphe | Paraphe | Paraphe | Paraphe | Paraphe | Paraphe | Paraphe | Paraphe | Paraphe | Paraphe | Paraphe | Paraphe  |\n\nCOPYRIGHT",
+   "images": [],
+   "dimensions": {
+    "dpi": 89,
+    "height": 736,
+    "width": 1013
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  }
+ ],
+ "model": "mistral-ocr-latest",
+ "usage_info": {
+  "pages_processed": 2,
+  "doc_size_bytes": 61212
+ },
+ "document_annotation": null
+}

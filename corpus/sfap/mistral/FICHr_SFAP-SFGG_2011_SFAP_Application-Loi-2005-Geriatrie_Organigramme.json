@@ -1,0 +1,34 @@
+{
+ "pages": [
+  {
+   "index": 0,
+   "markdown": "Loi Léonetti n°2005-370\n\n# ORGANIGRAMME D'AIDE À L'APPLICATION DE LA LOI LEONETTI EN GÉRIATRIE\n\n![img-0.jpeg](img-0.jpeg)\n\nPoursuite ou mise en œuvre de SOINS PALLIATIFS et d'ACCOMPAGNEMENT",
+   "images": [
+    {
+     "id": "img-0.jpeg",
+     "top_left_x": 5,
+     "top_left_y": 89,
+     "bottom_right_x": 1010,
+     "bottom_right_y": 692,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 42,
+    "height": 701,
+    "width": 1020
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  }
+ ],
+ "model": "mistral-ocr-latest",
+ "usage_info": {
+  "pages_processed": 1,
+  "doc_size_bytes": 43812
+ },
+ "document_annotation": null
+}

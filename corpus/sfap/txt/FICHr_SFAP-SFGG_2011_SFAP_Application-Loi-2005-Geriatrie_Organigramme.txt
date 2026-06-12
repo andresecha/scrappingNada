@@ -1,0 +1,65 @@
+Patient en état d'exprimer sa VOLONTÉ ?
+OUI = CONSCIENT
+➔ APTE ?
+OUI =
+CONSCIENT APTE
+PATIENT : REFUS DE TRAITEMENT
+Maladie grave en phase 
+avancée ou terminale
+MAINTIEN ARTIFICIEL EN VIE
+NON =
+CONSCIENT INAPTE
+PATIENT : REFUS DE TRAITEMENT
+MAINTIEN ARTIFICIEL EN VIE
+Maladie grave en phase 
+avancée ou terminale
+ÉQUIPE : ABSTENTION THÉRAPEUTIQUE ?
+Maladie grave en phase 
+avancée ou terminale
+MAINTIEN ARTIFICIEL EN VIE
+NON = INCONSCIENT
+ÉQUIPE / ENTOURAGE : ABSTENTION THÉRAPEUTIQUE ?
+Maladie grave en phase 
+avancée ou terminale
+MAINTIEN ARTIFICIEL EN VIE
+ÉQUIPE : ABSTENTION THÉRAPEUTIQUE ?
+TRAITEMENT = OK
+TRAITEMENT
+➔ DISPROPORTIONNÉ
+➔ INUTILE
+➔ DÉRAISONNABLE
+DIALOGUE / INFO PATIENT
+SUR L'ABSTENTION
+PROCÉDURE COLLÉGIALE :
+➔ Recherche des volontés antérieurement exprimées par le patient :
+       ➔ Directives anticipées
+         ➔ Personne de conﬁance
+         ➔ Famille et proches 
+         ➔ Tuteur / titulaire autorité parentale, si majeur protégé ou mineur
+➔ Concertation équipe pluridisciplinaire
+➔ Avis consultant extérieur non lié
+➔ Troisième avis éventuel
+traitement
+accepté
+traitement
+accepté
+C
+B
+                                      Poursuite ou mise en oeuvre de SOINS PALLIATIFS  et d'ACCOMPAGNEMENT      
+Décision de LIMITATION, ARRÊT ou NON INITIATION DU TRAITEMENT, MOTIVÉE ET INSCRITE AU DOSSIER
+                       Information sur la DÉCISION et ses MOTIFS du PATIENT, des PROCHES, et de l'ÉQUIPE RÉFÉRENTE          
+A
+Recours éventuel à un collègue
+Refus réitéré après 
+délai raisonnable
+D
+E
+F
+                                                                                        DIALOGUE / INFO PATIENT                                                                                                
+                                                                                 SUR LES CONSÉQUENCES DU REFUS                                                                                                           
+traitement
+traitement
+traitement
+ORGANIGRAMME D'AIDE À L'APPLICATION DE LA LOI LEONETTI EN GÉRIATRIE
+"COEUR" de la loi
+Loi Léonetti n°2005-370

@@ -1,0 +1,38 @@
+{
+ "pages": [
+  {
+   "index": 0,
+   "markdown": "Outil d'aide au questionnement en équipe face à une situation gériatrique relevant de la loi Leonetti- Groupe SFAP/SFGG-2011\n\nFiche B : Refus de traitement en situation de maladie grave incurable en phase avancée ou terminale chez un patient capable d'exprimer sa volonté et considéré comme apte sur le plan juridique.\n\nCas de : Année : : Analysé en réunion d'équipe le :\n\n# L'ANALYSE GUIDEE PAR LECTURE DE LA LOI apparaît en écriture grasse\n\nA QUEL TRAITEMENT le patient s'oppose-t-il? :\n\nQuels sont les MOTIFS de ce refus ? :\n\n|  Une INFORMATION a-t-elle été apportée au patient sur les conséquences de l'arrêt ou de la limitation ou de l'abstention de ce traitement ? | OUI | NON  |\n| --- | --- | --- |\n|  Le patient a-t-il maintenu son REFUS après information? | OUI | NON  |\n|  Ce REFUS a-t-il été respecté ? | OUI | NON  |\n\nPour rappel : la loi demande que le refus du patient soit respecté lorsque la procédure d'information a été menée\n\nSi application du traitement malgré le refus du patient :\n\n- Motifs :\n\n- Quelles MESURES ont été mises en place pour rendre ce traitement acceptable malgré le refus?\n\n- Une REEVALUATION de la décision est-elle prévue ? OUI NON\n\nEn cas d'abstention, des soins palliatifs et un accompagnement ont-ils été dispensés pour préserver la qualité de vie et la dignité du mourant ? OUI NON\n\nSi non, précisez :\n\nTRACABILITE :\n\nPeut-on retrouver dans LE DOSSIER MEDICAL la trace de l'information et de la décision MOTIVEE ? OUI NON\n\n# APPROFONDISSEMENT DE L'ANALYSE :\n\nPeut-on identifier des aspects culturels, religieux ou philosophiques spécifiques ayant eu un impact dans la situation ? OUI NON\n\nPréciser :\n\nPeut-on identifier des aspects de l'histoire de vie du patient ayant eu un impact dans la situation ? OUI NON\n\nPréciser :\n\nQuelle a été la position tenue par la famille ou les proches dans cette situation ? :\n\nDélai entre L'ARRET DE TRAITEMENT, s'il y a lieu ET LE DECES :\n\nIntergroupe SFAP-SFGG – Janvier 2011",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 719
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 1,
+   "markdown": "Outil d'aide au questionnement en équipe face à une situation gériatrique relevant de la loi Leonetti- Groupe SFAP/SFGG-2011\n\nFiche B : Refus de traitement en situation de maladie grave incurable en phase avancée chez un patient capable d'exprimer sa volonté et considéré comme apte sur le plan juridique.\n\nCas de\n\nAnnée :\n\nAnalysé en réunion d'équipe le :\n\nExposé libre :\n\nIntergroupe SFAP-SFGG – Janvier 2011",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 719
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  }
+ ],
+ "model": "mistral-ocr-latest",
+ "usage_info": {
+  "pages_processed": 2,
+  "doc_size_bytes": 13054
+ },
+ "document_annotation": null
+}

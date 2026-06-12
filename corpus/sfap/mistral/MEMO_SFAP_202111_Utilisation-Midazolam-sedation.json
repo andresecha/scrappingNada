@@ -1,0 +1,188 @@
+{
+ "pages": [
+  {
+   "index": 0,
+   "markdown": "SFAP\nSociété Française d'Accompagnement et de soins Palliatifs\n\n# Le vadémécum de l'utilisation du Midazolam à visée sédative\n\nL'objectif du document est de donner, les repères essentiels d'utilisation du Midazolam à visée sédative en soins palliatifs à la faveur de la modification de son AMM et de sa mise à disposition en ville\n\nCe document n'aborde pas à dessein l'utilisation du Midazolam à visée anxiolytique, hors AMM.\n\nIl s'appuie sur l'ensemble des documents règlementaires et recommandations qui a été produit sur ce sujet\n\n# Définition de la pratique sédative\n\nLa sédation est la recherche, par des moyens médicamenteux, d'une diminution de la vigilance pouvant aller jusqu'à la perte de conscience. Son but est de diminuer ou de faire disparaître la perception d'une situation vécue comme insupportable par le patient, alors que tous les moyens disponibles et adaptés à cette situation ont pu lui être proposés et/ou mis en œuvre sans permettre d'obtenir le soulagement escompté. La sédation (...) peut être appliquée de façon intermittente, transitoire ou continue.¹\n\n# Classification des pratiques sédatives : la classification Sédapall\n\nDans l'objectif de bien identifier et de clarifier les différents types de pratique sédative, il est recommandé d'utiliser la classification Sédapall qui s'appuie sur 3 critères :\n\n- La Durée de la sédation : transitoire, indéterminée, ou maintenue jusqu'au décès (D1 D2 D3).\n- La Profondeur de la sédation : proportionnée* ou d'emblée profonde* (P1 P2).\n- Le Consentement* (ou la demande) : non obtenu, obtenu de manière anticipée, obtenu au moment de la mise en œuvre de la sédation ou demande* exprimée par le patient. (C0 C1 C2 C3).\n\nTypologie SEDAPALL simplifiée\n\nSédation proportionnée (P1) : l'objectif est d'atteindre progressivement la profondeur de sédation nécessaire et suffisante pour soulager le patient. Le niveau peut donc varier d'une sédation légère (Richmond = -2 ou -3 ;) à une sédation profonde si nécessaire (Richmond -4 à -5).\n\nSédation profonde d'emblée (P2) : l'objectif est d'atteindre et de maintenir une sédation profonde rapidement (Richmond -4 à -5 sur l'échelle de Richmond).\n\n|  Axe D Durée prescrite | Type  |\n| --- | --- |\n|  Sédation transitoire (réversible*) | D1  |\n|  Sédation de durée indéterminée (potentiellement réversible*) | D2  |\n|  Sédation maintenue jusqu'au décès (irréversible*) | D3  |\n\n|  Axe P Profondeur | Type  |\n| --- | --- |\n|  Sédation proportionnée* | P1  |\n|  Sédation profonde* d'emblée | P2  |\n\n|  Axe C Consentement* - Demande* | Type  |\n| --- | --- |\n|  Absence de consentement | C0  |\n|  Consentement donné par anticipation | C1  |\n|  Consentement | C2  |\n|  Demande de sédation | C3  |\n\n¹ Sédation en médecine palliative : recommandations chez l'adulte et spécificités au domicile et en gériatrie. V. Blanchet ; ML Viallard, R aubry. Med pall 2010 vol 9 (2) : 59-70 Doi : 10.1016/j.medpal.2010.01.006\n\nLe vadémécum de l'utilisation du Midazolam à visée sédative – novembre 2021 – document SFAP",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 1,
+   "markdown": "SFAP\nSociété Française d'Accompagnement et de soins Palliatifs\n\n# Indications de pratique sédative\n\nUne pratique sédative ne doit pas être le traitement d'un symptôme ou d'une souffrance encore incorrectement évaluée ou traitée. Elle ne peut se substituer en particulier à une prise en charge adaptée de la douleur et de l'anxiété. Ceux-ci nécessitent une prise en charge symptomatique adaptée et un accompagnement par l'équipe soignante référente, voire par d'autres équipes ressources (douleur, soins palliatifs, etc...).\n\nLes pratiques sédatives font parties de l'arsenal thérapeutique qui doit être mobilisé pour soulager les patients.²\n\nOn peut regrouper les pratiques sédatives en deux catégories :\n\n- Les sédations de profondeur et de durée proportionnelles aux symptômes :\n- Légères ou profondes selon l'intensité du symptôme à soulager.\n- Courtes (par exemple dose unique pour pansement douloureux) ou prolongées (par exemple dose initiale + dose d'entretien pour insomnie importante).\n- Transitoires ou poursuivies jusqu'au décès si la symptomatologie le nécessite, elles restent réversibles.\n\nCertaines situations de détresse vitale peuvent nécessiter un soulagement urgent qui pourra être prolongé jusqu'au décès si le symptôme n'est pas résolutif (syndrome d'asphyxie, hémorragie grave par exemple).\n\n- Les sédations profondes et continues provoquant une altération de la conscience maintenue jusqu'au décès (SPCMD), telles que décrites dans la loi Clayes Léonetti de 2016 et bénéficiant d'éléments réglementaires et de recommandations spécifiques.\n\n# Processus décisionnel avant mise en œuvre de toute pratique sédative\n\nAvant de prendre la décision de mettre en œuvre une pratique sédative, l'équipe médicale et soignante doit toujours se poser et répondre à un certain nombre de questions :\n\n1/ L'équipe qui prend en charge le patient dispose-t-elle, en son sein ou par l'intermédiaire d'une équipe ressource, de compétences en soins palliatifs ?\n- Un membre de l'équipe médicale et soignante a-t-il une formation diplômante en soins palliatifs et une expérience clinique des sédations ?\n- Une équipe ressource en soins palliatifs accompagne-t-elle l'équipe médicale et soignante dans le processus décisionnel ?\n- Le médecin responsable du patient a-t-il une connaissance et une expérience des médicaments sédatifs utilisés ?\n\n² Art. L. 1110-5-3.-Toute personne a le droit de recevoir des traitements et des soins visant à soulager sa souffrance. Celle-ci doit être, en toutes circonstances, prévenue, prise en compte, évaluée et traitée.\n« Le médecin met en place l'ensemble des traitements analgésiques et sédatifs pour répondre à la souffrance réfractaire du malade en phase avancée ou terminale, même s'ils peuvent avoir comme effet d'abréger la vie. Il doit en informer le malade, sans préjudice du quatrième alinéa de l'article L. 1111-2, la personne de confiance prévue à l'article L. 1111-6, la famille ou, à défaut, un des proches du malade. La procédure suivie est inscrite dans le dossier médical.\n\nLe vadémécum de l'utilisation du Midazolam à visée sédative – novembre 2021 – document SFAP",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 2,
+   "markdown": "SFAP\nSociété Française d'Accompagnement et de soins Palliatifs\n\n2/ Un processus collégial et pluri-professionnel de prise de décision a été mis en place ?\n- L'avis de la personne malade a-t-il été recherché ?\n- Si le malade ne peut plus s'exprimer, son avis a-t-il été recherché par l'intermédiaire de ses directives anticipées, et/ou par l'intermédiaire de la personne de confiance, de sa famille, ou à défaut de ses proches ?\n- La prise de décision fait-elle suite à une évaluation de la situation du patient, associant plusieurs professionnels ?\n- La prise de décision fait-elle suite à une ou plusieurs discussions collégiales ?\n- Les arguments développés lors de la concertation pluri-professionnelle et la décision qui en résulte sont-ils inscrits dans le dossier du patient ?\n\n3/ Les objectifs visés par la sédation sont bien compris par les membres de l'équipe prenant en charge le patient ?\n- Les objectifs de la sédation sont-ils clairement énoncés ?\n- Ces objectifs ont-ils été discutés au sein de l'équipe ?\n- Sont-ils écrits dans le dossier médical du patient ?\n- Est-il prévu d'évaluer l'effet de la sédation au regard de ces objectifs ?\n\n4/ Le patient, dans la mesure de ses capacités et ses proches ont bien reçu l'ensemble des informations relatives aux objectifs, aux modalités de mise en œuvre, aux conséquences et aux risques de la sédation ?\n- Une information a-t-elle été donnée au patient et à ses proches sur les objectifs de la sédation ?\n- Sur les modalités de mise en œuvre de la sédation ?\n- Sur les conséquences et sur les risques inhérents de la sédation ?\n- L'équipe s'est-elle assurée de la compréhension du patient et des proches ?\n\n## Procédure collégiale\n\nC'est la concertation du médecin en charge du patient :\n- Avec les membres présents de l'équipe de soins, si elle existe. Cette concertation est interdisciplinaire et pluri-professionnelle : elle concerne tous les professionnels impliqués dans la prise en charge du patient et dans la mise en œuvre de la sédation profonde et continue maintenue jusqu'au décès.\n- En prenant l'avis motivé d'au moins un médecin extérieur à l'équipe sans lien hiérarchique avec le médecin prenant en charge le patient. Ce médecin tiers est appelé en qualité de consultant.\n\nElle nécessite une réunion, si besoin par visioconférence si la présence de certains participants est impossible.\n\nÀ l'issue de la procédure collégiale, le médecin prenant en charge le patient prend la décision de réaliser ou non la pratique sédative et en inscrit les motifs dans le dossier du patient, ainsi que l'ensemble de la procédure\n\nIl en informe tous les participants, le patient ou, si celui-ci est hors d'état d'exprimer sa volonté, sa personne de confiance ou à défaut la famille ou l'un des proches, et il formalise sa décision et ses motivations dans le dossier du patient.\n\nLe vadémécum de l'utilisation du Midazolam à visée sédative – novembre 2021 – document SFAP",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 3,
+   "markdown": "SFAP\nSociété Française d'Accompagnement et de soins Palliatifs\n\nLes professionnels participant à la procédure collégiale sont les membres présents de l'équipe de soins.\n\n|  Procédure collégiale | À domicile | En Ehpad | En établissement de santé  |\n| --- | --- | --- | --- |\n|  Organisation/ coordination | médecin traitant, médecin prenant en charge le patient, professionnel coordinateur de HAD, réseau, EMSP, ERRSPP, référent LISP, plateforme territoriale d'appui, SSIAD, Spasad, centre de soins infirmiers, etc. | mêmes ressources qu'en ville si disponibles infirmier(ère), médecin coordonnateur | médecin prenant en charge le patient ou cadre de santé EMSP, ERRSPP, référent LISP, réseau  |\n|  Participants | médecin traitant ou médecin prenant en charge le patient  |   |   |\n|   |  infirmier(ère)s et aide-soignant(e)s, psychologue clinicien, psychiatre, médecin de l'EMSP, ERRSPP, du réseau, référent LISP  |   |   |\n|   |  aide à domicile, infirmier(ère) du SSIAD, Spasad, etc. | cadre de santé, infirmière coordinatrice | cadre de santé  |\n|   |  médecin de soins palliatifs de l'HAD |   | médecin traitant  |\n|   |  autres professionnels en fonction de la situation : gériatre, pédiatre, autre médecin spécialiste sollicité, kinésithérapeute, infirmière de pratique avancée, psychomotricien, assistante sociale, pharmacien et tout professionnel impliqué dans la prise en charge du patient  |   |   |\n|  Médecin consultant | appui spécialisé par l'annuaire des structures de soins palliatifs (http://www.sfap.org/annuaire) |   | médecin d'un autre service ou de l'USP référente médecin de l'EMSP ou de l'ERRSPP, du réseau si disponible  |\n|   |  ou autre confrère sans lien hiérarchique qui réunit les critères énoncés dans le focus 2 en Ehpad, il n'est pas recommandé de faire appel au médecin coordonnateur³.  |   |   |\n\nHAD : hospitalisation à domicile, EMSP : équipe mobile de soins palliatifs, ERRSPP : équipe ressource régionale de soins palliatifs pédiatriques, LISP : lit identifié de soins palliatifs, SSIAD : service de soins infirmiers à domicile, Spasad : service polyvalent d'aide et de soins à domicile, USP : unité de soins palliatifs\n\n# Le cas particulier de la Sédation Profonde et Continue Maintenue Jusqu'au Décès (P2 D3 de la typologie SEDAPALL)\n\nUn patient peut, dans des conditions précises et défini par la loi, bénéficier d'une sédation profonde et continue jusqu'au décès dans les cas suivants : 3\n\n- Lorsque le patient atteint d'une affection grave et incurable et dont le pronostic vital est engagé à court terme présente une souffrance réfractaire aux traitements ;\n\nLe vadémécum de l'utilisation du Midazolam à visée sédative – novembre 2021 – document SFAP\n\n3 « Art. L. 1110-5-2.- A la demande du patient d'éviter toute souffrance et de ne pas subir d'obstination déraisonnable, une sédation profonde et continue provoquant une altération de la conscience maintenue jusqu'au décès, associée à une analgésie et à l'arrêt de l'ensemble des traitements de maintien en vie, est mise en œuvre dans les cas suivants :\n\n« 1° Lorsque le patient atteint d'une affection grave et incurable et dont le pronostic vital est engagé à court terme présente une souffrance réfractaire aux traitements ;\n\n« 2° Lorsque la décision du patient atteint d'une affection grave et incurable d'arrêter un traitement engage son pronostic vital à court terme et est susceptible d'entraîner une souffrance insupportable.\n\n« Lorsque le patient ne peut pas exprimer sa volonté et, au titre du refus de l'obstination déraisonnable mentionnée à l'article L. 1110-5-1, dans le cas où le médecin arrête un traitement de maintien en vie, celui-ci applique une sédation profonde et continue provoquant une altération de la conscience maintenue jusqu'au décès, associée à une analgésie.\n\n« La sédation profonde et continue associée à une analgésie prévue au présent article est mise en œuvre selon la procédure collégiale définie par voie réglementaire qui permet à l'équipe soignante de vérifier préalablement que les conditions d'application prévues aux alinéas précédents sont remplies.\n\n« A la demande du patient, la sédation profonde et continue peut être mise en œuvre à son domicile, dans un établissement de santé ou un établissement mentionné au 6° du I de l'article L. 312-1 du code de l'action sociale et des familles.\n\n« L'ensemble de la procédure suivie est inscrit au dossier médical du patient. »",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [
+    "https://www.legifrance.gouv.fr/affichCodeArticle.do?cidTexte=LEGITEXT000006074069&idArticle=LEGIARTI000006797382&dateTexte&categorieLien=cid"
+   ],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 4,
+   "markdown": "SFAP\nSociété Française d'Accompagnement et de soins Palliatifs\n\n- Lorsque la décision du patient atteint d'une affection grave et incurable d'arrêter un traitement engage son pronostic vital à court terme et est susceptible d'entraîner une souffrance insupportable\n- Lorsque le patient ne peut pas exprimer sa volonté et dans le cas où le médecin arrête un traitement de maintien en vie,\n\nLa SPCMJD doit être associée à un arrêt de tous les traitements de maintien en vie et à une analgésie.\n\nLa demande de SPCMJD doit être particulièrement bien évaluée, par l'équipe pluri professionnelle qui prend en charge le patient. Selon son expérience dans la prise en charge de la fin de vie, le médecin pourra s'appuyer sur une équipe de soins palliatifs.⁴\n\nElle est mise en œuvre après une procédure collégiale obligatoire qui permet à l'équipe soignante de vérifier que les conditions d'application sont remplies. Elle doit répondre aux questions suivantes :\n\n1. Dans la situation d'un patient qui est atteint d'une affection grave et incurable et qui décrit une souffrance réfractaire :\n- La souffrance est-elle réfractaire ?\n- Le pronostic est-il engagé à court terme ?\n\n2. Dans la situation d'un patient qui décide d'arrêter un traitement de maintien en vie :\n- L'arrêt du traitement engage-t-il le pronostic vital à court terme, c'est-à-dire à quelques heures ou à quelques jours, et l'arrêt du traitement est-il susceptible d'entraîner une souffrance insupportable ?\n\nUn pronostic vital engagé à court terme correspond à une espérance de vie de quelques heures à quelques jours.\n\nLa souffrance est définie comme réfractaire si tous les moyens thérapeutiques et d'accompagnement disponibles et adaptés ont été proposés et/ou mis en œuvre sans obtenir le soulagement escompté par le patient, ou qu'ils entraînent des effets indésirables inacceptables ou que leurs effets thérapeutiques ne sont pas susceptibles d'agir dans un délai acceptable.\n\nLe patient est le seul à pouvoir apprécier le caractère insupportable de la souffrance, du délai ou des effets indésirables\n\nLe vadémécum de l'utilisation du Midazolam à visée sédative – novembre 2021 – document SFAP\n\n⁴ Annuaire des structures de soins palliatifs disponible : http://www.sfap.org/annuaire",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [
+    "http://www.sfap.org/annuaire"
+   ],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 5,
+   "markdown": "SFAP\nSociété Française d'Accompagnement et de soins Palliatifs\n\n# Mise en œuvre d'une pratique sédative\n\n## Conditions nécessaires à la mise en œuvre d'une pratique sédative :\n\n- L’équipe qui prend en charge le patient s’appuie sur une équipe spécialisée en soins palliatifs pour avoir un médecin référent, compétent en soins palliatifs, prévenu et joignable. 5\n- Equipe ressources potentielles :\n- Les structures de soins palliatifs de votre établissement (équipes mobiles, USP).\n- Annuaire des structures de soins palliatifs disponible : http://www.sfap.org/annuaire\n- Les services d’HAD de votre territoire\n\n- La réévaluation régulière de l’état du patient et de la sédation doit être anticipée. Un médecin et une infirmière doivent être joignables 24 h/24 ; une HAD peut s’avérer indispensable pour assurer la surveillance de la sédation.\n\n- Un relais continu de l’entourage capable d’alerter les soignants (proches, bénévoles, auxiliaires de vie, etc.) doit être en place. Le soutien des proches doit être prévu.\n\n- Le médecin en charge du patient, responsable de la décision, rédige la prescription.\n\nL’infirmière débutera l’administration des médicaments, en présence du médecin prescripteur cas de titration. L’infirmier(ère) et le médecin surveillent le patient jusqu’à ce qu’il soit stabilisé.\n\n→ Une hospitalisation peut être nécessaire si ces conditions ne sont pas remplies. Elle devra être anticipée (lit de repli possible)\n\n## Prescription et délivrance du Midazolam à domicile (Arrêté du 14 juin 2021⁶)\n\n5 EMSP, ERRSPP, réseau, équipe de soins palliatifs de l’hôpital où le patient a été hospitalisé, médecin de l’équipe d’HAD ayant les compétences en soins palliatifs, médecin de l’USP géographiquement proche, médecin référent des LISP: http://www.sfap.org/annuaire.\n\n6 Arrêté du 14 juin 2021 portant application d'une partie de la réglementation des stupéfiants aux médicaments à usage humain composés de midazolam, administrés par voie injectable - Légifrance (legifrance.gouv.fr)\n\n## Article 1\n\nLes médicaments à usage humain composés de midazolam administrés par voie parentérale sont soumis aux dispositions des articles R. 5132-5 et R. 5132-30 du code de la santé publique.\n\nArticle R5132-30 Version en vigueur depuis le 01 mai 2012\n\nIl est interdit de prescrire des médicaments classés comme stupéfiants ou soumis à la réglementation des stupéfiants pour un traitement d'une durée supérieure à vingt-huit jours.\n\nCette durée peut être réduite pour certains médicaments désignés, après avis du directeur général de l'Agence nationale de sécurité du médicament et des produits de santé, par arrêté du ministre chargé de la santé.\n\nLa délivrance fractionnée d'un médicament classé comme stupéfiant ou soumis à la réglementation des stupéfiants peut être décidée, après avis du directeur général de l'Agence nationale de sécurité du médicament et des produits de santé, par arrêté du ministre chargé de la santé. L'arrêté mentionne la durée de traitement maximum correspondant à chaque fraction.\n\nLe prescripteur mentionne sur l'ordonnance la durée de traitement correspondant à chaque fraction. Toutefois, il peut, pour des raisons particulières tenant à la situation du patient, exclure le fractionnement en portant sur l'ordonnance la mention \"délivrance en une seule fois\".\n\n## Article 2\n\nLe vadémécum de l’utilisation du Midazolam à visée sédative – novembre 2021 – document SFAP",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [
+    "http://www.sfap.org/annuaire",
+    "http://www.sfap.org/annuaire",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043673274",
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043673274",
+    "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000043673276",
+    "https://www.legifrance.gouv.fr/affichCodeArticle.do?cidTexte=LEGITEXT000006072665&idArticle=LEGIARTI000006915537&dateTexte&categorieLien=cid",
+    "https://www.legifrance.gouv.fr/affichCodeArticle.do?cidTexte=LEGITEXT000006072665&idArticle=LEGIARTI000006915537&dateTexte&categorieLien=cid",
+    "https://www.legifrance.gouv.fr/affichCodeArticle.do?cidTexte=LEGITEXT000006072665&idArticle=LEGIARTI000006915578&dateTexte&categorieLien=cid",
+    "https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000043673279"
+   ],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 6,
+   "markdown": "SFAP\nSociété Française d'Accompagnement et de soins Palliatifs\n\nA compter du 14 juin 2021, la prescription de Midazolam en ville est possible selon les mêmes modalités que les stupéfiants : prescription sur ordonnance sécurisée pour une durée de 28 jours maximum.\n\nSa délivrance est possible en officine de ville. Elle sera fractionnée en durées maximales de traitement de sept jours.\n\n# Posologies du Midazolam\n\n## 1- Sédation proportionnée\n\nLe Midazolam est une benzodiazépine recommandée en première intention dans le cadre des sédations proportionnées.\n\nL'administration se fait autant que possible par voie intraveineuse. Si aucun abord veineux n'est accessible, la voie sous-cutanée est à utiliser.\n\n## Par voie intraveineuse\n\nPar voie IV, une induction par titration intraveineuse directe est souhaitable.\n\nElle débute par une dose de 0,5 à 1 mg, à renouveler toutes les 2 à 3 minutes jusqu'à obtention de la profondeur de sédation nécessaire au soulagement.\n\nChez les personnes âgées ou en cas d'insuffisance d'organe, de dénutrition sévère ou de déshydratation, la dose initiale est de 0,5 mg et le délai d'administration entre deux doses est à adapter et peut atteindre 5 minutes.\n\nSi une dose d'entretien est nécessaire, la dose d'entretien en IV débute à une dose horaire correspondant à 50 % de la dose cumulée ayant permis la sédation lors de la titration.\n\nSi la titration IV n'a pas pu être réalisée, l'administration continue de Midazolam sera débutée à la dose de 0,5 à 1 mg/h avec évaluation toutes les 30 minutes et une adaptation du débit devra être pratiquée jusqu'à obtention de l'effet recherché. Cette dose sera réduite chez le sujet âgé ou fragilisé.\n\n## Par voie sous-cutanée\n\nPar voie SC, une dose de charge de 0,05 à 0,1 mg/kg est administrée, à renouveler toutes les 20 à 30 minutes jusqu'à obtention de la profondeur de sédation nécessaire au soulagement.\n\nLa dose d'entretien en SC correspond à une dose horaire de 50 % de la dose cumulée ayant permis la sédation lors de la titration.\n\nEn l'absence de dose de charge, l'administration continue de Midazolam sera également débutée à la dose de 0,5 à 1 mg/h avec évaluation toutes les 30 minutes et une adaptation du débit devra être pratiquée jusqu'à obtention de l'effet recherché. Cette dose sera réduite chez le sujet âgé ou fragilisé.\n\n## Suivi de la sédation\n\nDes doses de secours de Midazolam, en bolus IV (toutes les 2 à 3 minutes) ou SC (toutes les 20 à 30 minutes) selon la voie d'administration de la sédation, égales à la dose reçue en 1 heure, sont possibles. Ces bolus sont à prescrire de manière anticipée afin qu'ils soient rapidement administrés si nécessaire. En IV comme en SC, la dose d'entretien devra être réadaptée régulièrement, proportionnellement au besoin de soulagement et au nombre de doses de secours nécessaires.\n\nLa délivrance des médicaments à usage humain composés de midazolam administrés par voie parentérale doit être fractionnée. Les fractions doivent correspondre à des durées maximales de traitement de sept jours.\n\nLe vadémécum de l'utilisation du Midazolam à visée sédative – novembre 2021 – document SFAP",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 7,
+   "markdown": "SFAP\nSociété Française d'Accompagnement et de soins Palliatifs\n\n## 2- Situations de détresse nécessitant un soulagement urgent\n\nDans les situations de détresse nécessitant un soulagement urgent (syndrome d'asphyxie, hémorragie grave par exemple) une dose de charge de Midazolam entre 2 et 5 mg IV peut être administrée en début de titration.\n\nDans ces situations, une association d'opioïde et de Midazolam peut être pratiquée de manière synchrone, en particulier en présence d'une douleur ou d'une détresse respiratoire.\n\nDe plus, en cas d'administration veineuse impossible avec un besoin de soulagement urgent, une dose de charge de 2 à 5 mg peut être administrée par voie intramusculaire plutôt que sous-cutanée afin de diminuer le délai d'action. La dose d'entretien se fera néanmoins par voie sous-cutanée.\n\n## 3- Sédation profonde et continue, maintenue jusqu'au décès\n\nBien que les benzodiazépines soient à risque d'accoutumance en cas d'administration prolongée, le Midazolam IV reste recommandé comme médicament de première intention également dans le cadre des SPCMD.\n\nL'objectif de la sédation profonde est d'obtenir un état de conscience évalué à RASS - 4 ou - 5 (Richmond Agitation Sedation Scale, cf annexe).\n\nLes modalités d'utilisation du Midazolam dans cette indication sont proches de celles déjà mentionnées pour les sédations proportionnées.\n\nUne titration est souhaitable :\n\n- soit par bolus : débuter par une dose initiale de Midazolam de 1 mg, à renouveler toutes les 2 à 3 minutes jusqu'à obtention de la profondeur de sédation nécessaire.\nChez les personnes âgées ou en cas d'insuffisance d'organe, la dose initiale est de 0,5 mg et le délai d'administration entre deux doses peut être plus long.\nUne dose d'entretien en IV est nécessaire et débute à une dose horaire de 50 à 100 % de la dose cumulée ayant permis la sédation lors de la titration ;\n- soit par administration continue débutée à la dose de 1 mg/h avec adaptation posologique de la même dose toutes les 30 minutes jusqu'à obtention de la profondeur de sédation nécessaire.\n\nSi le patient se réveille, des bolus par voie IV de 1 mg en 30 secondes toutes les 2 minutes peuvent être administrés.\n\nEn cas d'administration intraveineuse impossible, la voie sous-cutanée peut être envisagée.\n\nL'association à un antalgique est préconisée pour éviter tout risque de douleur\n\n## Surveillance de la pratique sédative\n\nLa surveillance d'un patient sédaté repose sur l'évaluation clinique de l'équipe de soins incluant et des échelles pour mesurer la profondeur de la sédation (Richmond) et le degré de soulagement du patient (Algoplus).\n\nParmi les paramètres physiologiques, seuls le rythme respiratoire et le pouls sont surveillés.\n\nCette surveillance est réalisée toutes les 15 min pendant la 1ère heure puis au minimum 2 fois par jour à domicile, 3 fois par jour en Ehpad\n\nLe vadémécum de l'utilisation du Midazolam à visée sédative – novembre 2021 – document SFAP",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 8,
+   "markdown": "SFAP\nSociété Française d'Accompagnement et de soins Palliatifs\n\nAnnexes :\n\n# Richmond (échelle)\n\nValidation française de la Richmond Agitation-Sedation Scale (RASS) de Chanques et al.\n\n|  Niveau | Description | Définition  |\n| --- | --- | --- |\n|  + 4 | Combatif | Combatif ou violent, danger immédiat envers l'équipe  |\n|  + 3 | Très agité | Tire, arrache tuyaux et cathéters, et/ou agressif envers l'équipe  |\n|  + 2 | Agité | Mouvements fréquents sans but précis et/ou désadaptation au respirateur  |\n|  + 1 | Ne tient pas en place | Anxieux ou craintif, mais mouvements orientés, peu fréquents, non vigoureux, non agressifs  |\n|  0 | Éveillé et calme |   |\n|  - 1 | Somnolent | Non complètement éveillé, mais reste éveillé avec contact visuel à l'appel (> 10 s)  |\n|  - 2 | Diminution légère de la vigilance | Ne reste éveillé que brièvement avec contact visuel à l'appel (< 10 s)  |\n|  - 3 | Diminution modérée de la vigilance | N'importe quel mouvement à l'appel (exemple : ouverture des yeux) mais sans contact visuel  |\n|  - 4 | Diminution profonde de la vigilance | Aucun mouvement à l'appel, mais n'importe quel mouvement à la stimulation physique (secousse ou friction non nociceptive de l'épaule ou du sternum)  |\n|  - 5 | Non réveillable | Aucun mouvement, ni à l'appel, ni à la stimulation physique (secousse ou friction non nociceptive de l'épaule ou du sternum)  |\n\n# Algoplpus (échelle)\n\n![img-0.jpeg](img-0.jpeg)\n\nLe vadémécum de l'utilisation du Midazolam à visée sédative – novembre 2021 – document SFAP",
+   "images": [
+    {
+     "id": "img-0.jpeg",
+     "top_left_x": 64,
+     "top_left_y": 491,
+     "bottom_right_x": 515,
+     "bottom_right_y": 774,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 9,
+   "markdown": "SFAP\nSociété Française d'Accompagnement et de soins Palliatifs\n\n# Les documents de référence\n\n- HAS (guide parcours de soins). Comment mettre en œuvre une sédation profonde et continue maintenue jusqu'au décès. Février 2018 - actualisation janvier 2020\n- HAS (Recommandation de bonnes pratiques). Antalgie des douleurs rebelles et pratiques sédatives chez l'adulte : prise en charge médicamenteuse en situation palliatives jusqu'en fin de vie. Janvier 2020\n- Fiches repères (SFAP) 2017\n- Reco SFAP 2009\n- Fiche « questions à se poser avant de mettre en place une sédation en situation palliative » (SFAP)\n- Guide d'aide à la décision dans la mise en œuvre d'une sédation pour détresse en phase terminale (SFAP 2014)\n- Loi n° 2016-87 du 2 février 2016 créant de nouveaux droits en faveur des malades et des personnes en fin de vie\n- Décret no 2016-1066 du 3 août 2016 modifiant le code de déontologie médicale et relatif aux procédures collégiales et au recours à la sédation profonde et continue jusqu'au décès prévus par la loi no 2016-87 du 2 février 2016 créant de nouveaux droits en faveur des malades et des personnes en fin de vie\n- Décret du 14 juin 2021 portant application d'une partie de la réglementation des stupéfiants aux médicaments à usage humain composés de Midazolam, administrés par voie injectable\n- http://www.sfap.org/rubrique/les-recommandations-sur-la-sedation\n- COMMISSION DE LA TRANSPARENCE AVIS 20 OCTOBRE 2021 midazolam MIDAZOLAM MYLAN 1 mg/ml, 5 mg/ml solution injectable ou rectale Extension d'indication Mise à disposition en ville\n\nPour aller plus loin :\n\neLearning de la SFAP cliquez-ici\n\nBande annonce cliquez-ici\n\nLe vadémécum de l'utilisation du Midazolam à visée sédative – novembre 2021 – document SFAP",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [
+    "https://www.has-sante.fr/jcms/c_2832000/fr/comment-mettre-en-oeuvre-une-sedation-profonde-et-continue-maintenue-jusqu-au-deces",
+    "https://www.has-sante.fr/jcms/c_2832000/fr/comment-mettre-en-oeuvre-une-sedation-profonde-et-continue-maintenue-jusqu-au-deces",
+    "https://www.has-sante.fr/jcms/p_3150631/fr/antalgie-des-douleurs-rebelles-et-pratiques-sedatives-chez-l-adulte-prise-en-charge-medicamenteuse-en-situations-palliatives-jusqu-en-fin-de-vie",
+    "https://www.has-sante.fr/jcms/p_3150631/fr/antalgie-des-douleurs-rebelles-et-pratiques-sedatives-chez-l-adulte-prise-en-charge-medicamenteuse-en-situations-palliatives-jusqu-en-fin-de-vie",
+    "https://www.has-sante.fr/jcms/p_3150631/fr/antalgie-des-douleurs-rebelles-et-pratiques-sedatives-chez-l-adulte-prise-en-charge-medicamenteuse-en-situations-palliatives-jusqu-en-fin-de-vie",
+    "http://www.sfap.org/rubrique/les-recommandations-sur-la-sedation",
+    "http://www.sfap.org/system/files/sedation-situations-specifiques-complexes.pdf",
+    "http://www.sfap.org/system/files/fiche-pratique-sedation-sfap-questions-prealables-v-avril19.pdf",
+    "http://www.sfap.org/system/files/guide-2014-sfap-cs.pdf",
+    "http://www.sfap.org/system/files/guide-2014-sfap-cs.pdf",
+    "http://www.sfap.org/rubrique/les-recommandations-sur-la-sedation",
+    "http://www.sfap.org/rubrique/les-formations-en-ligne",
+    "https://www.youtube.com/watch?v=_t3sdY9FGXU"
+   ],
+   "header": null,
+   "footer": null
+  }
+ ],
+ "model": "mistral-ocr-latest",
+ "usage_info": {
+  "pages_processed": 10,
+  "doc_size_bytes": 610716
+ },
+ "document_annotation": null
+}

@@ -1,0 +1,38 @@
+{
+ "pages": [
+  {
+   "index": 0,
+   "markdown": "# Les soins palliatifs et vos droits\n\n10 questions pour en savoir plus\n\n1. Avez-vous déjà entendu parler des soins palliatifs ?\n☐ Oui ☐ Non\n\n2. Savez-vous ce que sont les soins palliatifs ?\n- des soins pratiqués par une équipe pluridisciplinaire ? ☐ Oui ☐ Non\n- le soulagement de la douleur ? ☐ Oui ☐ Non\n- le soulagement de la souffrance morale ? ☐ Oui ☐ Non\n- le soutien et l'accompagnement des proches ? ☐ Oui ☐ Non\n\n3. D'après vous, à qui s'adressent-ils ?\n\n4. Savez-vous si la loi garantit un accès aux soins palliatifs pour tous ?\n☐ Oui ☐ Non\n\n5. Avez-vous entendu parler de la loi Leonetti ?\n☐ Oui ☐ Non\n\nSociété Française d'Accompagnement et de soins Palliatifs\nhttp://www.sfap.org\nSFAP",
+   "images": [],
+   "dimensions": {
+    "dpi": 122,
+    "height": 1019,
+    "width": 721
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 1,
+   "markdown": "Les soins palliatifs et vos droits :\n10 questions pour en savoir plus\n\n6 Avez-vous déjà entendu parler de la notion de\n- respect de la volonté du patient ?\n☐ Oui ☐ Non\n- obstination déraisonnable ?\n☐ Oui ☐ Non\n- personne de confiance ?\n☐ Oui ☐ Non\n- directives anticipées ?\n☐ Oui ☐ Non\n- procédure collégiale ?\n☐ Oui ☐ Non\n\n7 Peut-on soulager les souffrances des malades en fin de vie au risque d'abréger la vie ?\n☐ Oui ☐ Non\n\n8 Pour accompagner un proche pensez-vous pouvoir bénéficier ?\n- d'un congé spécifique ☐ Oui ☐ Non\n- d'une allocation journalière ☐ Oui ☐ Non\n\n9 Savez-vous où vous renseigner sur les soins palliatifs ?\n☐ Oui ☐ Non\n\n10 Savez-vous comment contacter des structures de soins palliatifs (en institution ou à domicile) ou des professionnels de soins palliatifs ?\n☐ Oui ☐ Non\n\nAvec le soutien du FONDS POUR LES SOINS PALLIATIFS\nhttp://www.fondssoinspalliatifs.fr\n\nFONDS POUR LES SOINS PALLIATIFS",
+   "images": [],
+   "dimensions": {
+    "dpi": 122,
+    "height": 1019,
+    "width": 721
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  }
+ ],
+ "model": "mistral-ocr-latest",
+ "usage_info": {
+  "pages_processed": 2,
+  "doc_size_bytes": 615973
+ },
+ "document_annotation": null
+}

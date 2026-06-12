@@ -1,0 +1,402 @@
+{
+ "pages": [
+  {
+   "index": 0,
+   "markdown": "HAS\nHAUTE AUTORITÉ DE SANTÉ\n\n## RECOMMANDATIONS PROFESSIONNELLES\n\nPrise en charge diagnostique des neuropathies périphériques (polyneuropathies et mononeuropathies multiples)\n\n## Recommendations\n\nMai 2007",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 704
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 1,
+   "markdown": "L'argumentaire scientifique de ces recommandations est téléchargeable sur www.has-sante.fr\n\nHaute Autorité de santé\nService communication\n2 avenue du Stade de France - F 93218 Saint-Denis La Plaine CEDEX\nTél. :+33 (0)1 55 93 70 00 - Fax :+33 (0)1 55 93 74 00\n\nCe document a été validé par le Collège de la Haute Autorité de santé en mai 2007.\n© Haute Autorité de santé – 2007",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 2,
+   "markdown": "# Sommaire\n\nAbréviations ... 2\nRecommandations ... 3\n\n1. Introduction ... 3\n1.1 Promoteur ... 3\n1.2 Objectif principal ... 3\n1.3 Limitation du thème ... 3\n1.4 Patients concernés ... 4\n1.5 Professionnels concernés ... 4\n1.6 Gradation des recommandations ... 4\n\n2. Quand suspecter une neuropathie périphérique ? ... 4\n2.1 Sémiologie clinique ... 4\n2.2 Examen clinique ... 6\n2.3 Quelle recherche étiologique en première intention ? ... 7\n\n3. Quels sont les principaux éléments typologiques, cliniques et électrophysiologiques ? ... 8\n\n4. Quel protocole électrophysiologique ? ... 9\n\n5. Quelles sont les indications de la biopsie nerveuse ? ... 14\n\n6. Pourquoi et comment surveiller l'apparition et l'évolution d'une polyneuropathie chez un patient ayant une « affection » potentiellement causale ? ... 14\n6.1 Diabète ... 14\n6.2 Alcool ... 15\n6.3 Insuffisance rénale chronique ... 15\n6.4 Chimiothérapies anticancéreuses ... 16\n6.5 Cas particulier de la thalidomide ... 16\n6.6 Neuropathies héréditaires ... 17\n\nAnnexes ... 18\nAnnexe 1. Questionnaire DN4 ... 18\nAnnexe 2. Échelle MRC (Medical research council of Great Britain) ... 19\nAnnexe 3. Principes actifs associés aux NP ... 19\nAnnexe 4. Questionnaire DETA, version française du CAGE ... 20\nAnnexe 5. Toxiques et profession associée ... 20\nAnnexe 6. Protocoles électrophysiologiques inscrits sur la liste des actes médicaux remboursables aux assurés sociaux (CCAM) ... 21\n\nMéthode Recommandations pour la pratique clinique ... 22\n\nListe des participants ... 24\nSociétés savantes et associations professionnelles ... 24\nComité d'organisation ... 24\nGroupe de travail ... 24\nGroupe de lecture ... 24\n\nFiche descriptive ... 26\n\nHAS / Service des recommandations professionnelles / Mai 2007",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 3,
+   "markdown": "# Abréviations\n\n|  CCNE | Comité national consultatif d'éthique  |\n| --- | --- |\n|  CDA | consommation déclarée d'alcool  |\n|  ENMG | électroneuromyographie  |\n|  IRC | insuffisance rénale chronique  |\n|  NP | neuropathie périphérique  |\n|  PNP | polyneuropathie  |\n|  PRNC | polyradiculonévrite chronique  |\n|  RCP | résumé des caractéristiques du produit  |\n\nHAS / Service des recommandations professionnelles / Mai 2007",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 4,
+   "markdown": "# Recommendations\n\n## 1. Introduction\n\n### 1.1 Promoteur\n\nCe travail a été réalisé par la Haute Autorité de santé à la demande de l'Association des neurologues libéraux de langue française (ANLLF). Il propose des recommandations pour la prise en charge diagnostique des neuropathies périphériques (NP).\n\n### 1.2 Objectif principal\n\nL'objectif général de ce travail est de diminuer les errances diagnostiques en cas de suspicion de NP, notamment en :\n\n- facilitant l'orientation des patients ;\n- proposant aux patients une prise en charge diagnostique adaptée en fonction des différentes étiologies possibles.\n\n### 1.3 Limitation du thème\n\nSous la dénomination de « neuropathies périphériques » est regroupé un ensemble d'atteintes neurologiques très polymorphes.\n\n- Les mononeuropathies multiples désignent l'atteinte simultanée de plusieurs troncs nerveux. Cette atteinte est dispersée dans le temps, chaque nerf étant touché isolément, et elle aboutit à une répartition inégale, asymétrique des troubles, qui ne peut être analysée qu'en termes de nerfs périphériques. En relation avec des affections générales, les mononeuropathies multiples ne relèvent pas d'un mécanisme univoque, mais le rôle de l'ischémie est souvent prédominant.\n- Les polyneuropathies (PNP) se distinguent par la symétrie des troubles neurologiques et leur prédominance distale, échappant à une systématisation tronculaire ou radiculaire. L'atteinte porte aussi bien sur les divers types de fibres sensitives, motrices, végétatives. On peut distinguer deux sous-groupes :\n\n- les polyneuropathies distales, prédominant aux membres inférieurs, traduisant habituellement un processus primitivement neuronal (l'étiologie peut se refléter dans une participation inégale des différents types de fibres) ;\n- les polyneuropathies proximales et distales qui sont le plus souvent des polyradiculoneuropathies ou polyradiculonévrites. Elles se différencient des polyneuropathies distales par la diffusion des troubles neurologiques, qui atteignent aussi bien la racine que l'extrémité des membres et qui s'étendent aux muscles du tronc et aux nerfs crâniens. L'atteinte de la cellule de Schwann ou de la gaine de myéline paraît être le processus lésionnel unique ou prédominant.\n\nLes neuropathies focales, les syndromes canalaires et les radiculopathies ne sont pas abordés dans ces recommandations.\n\nCe travail s'articule autour des questions suivantes :\n\n- Quand suspecter une NP ?\n- Quels sont, pour le neurologue, les principaux éléments typologiques, cliniques et électrophysiologiques, préalables au diagnostic étiologique ?\n- Quel protocole d'exploration électrophysiologique mettre en œuvre en cas de NP de cause non évidente ?\n- Quelles sont les indications de la biopsie nerveuse ?\n- Comment surveiller l'apparition et l'évolution d'une NP chez un patient ayant une affection potentiellement causale ?\n\nHAS / Service des recommandations professionnelles / Mai 2007",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 5,
+   "markdown": "HAS / Service des recommandations professionnelles / Mai 2007\n\n# 1.4 Patients concernés\n\nLes adultes et enfants chez lesquels une NP est suspectée.\n\n# 1.5 Professionnels concernés\n\nSelon les questions abordées, les professionnels concernés sont :\n\n- les médecins de premier recours ;\n- les diabétologues et endocrinologues ;\n- les néphrologues (pratiquant la dialyse principalement) ;\n- les neurologues spécialisés ou non en électromyographie.\n\n# 1.6 Gradation des recommandations\n\nCe travail a été réalisé selon la méthode recommandations pour la pratique clinique¹. Les recommandations proposées ont été classées en grade A, B ou C selon les modalités suivantes :\n\n- une recommandation de grade A est fondée sur une preuve scientifique établie par des études de fort niveau de preuve : essais comparatifs randomisés de forte puissance et sans biais majeur et/ou méta-analyse d'essais comparatifs randomisés, analyse de décision basée sur des études bien menées (niveau de preuve 1) ;\n- une recommandation de grade B est fondée sur une présomption scientifique fournie par des études de niveau intermédiaire de preuve : essais comparatifs randomisés de faible puissance, études comparatives non randomisées bien menées, études de cohorte (niveau de preuve 2) ;\n- une recommandation de grade C est fondée sur des études de moindre niveau de preuve, comme des études cas-témoins (niveau de preuve 3), des études rétrospectives, des séries de cas (niveau de preuve 4).\n\nEn l'absence d'études, les recommandations sont fondées sur un accord professionnel au sein du groupe de travail réuni par la HAS, après consultation du groupe de lecture. Dans ce texte, les recommandations non gradées sont celles qui sont fondées sur un accord professionnel. L'absence de gradation ne signifie pas que les recommandations ne sont pas pertinentes et utiles. Elle doit en revanche inciter à engager des études complémentaires.\n\n# 2. Quand suspecter une neuropathie périphérique ?\n\nLe tableau de NP est en général sensitivo-moteur et symétrique. Les manifestations sont la plupart du temps distales et symétriques et débutent aux membres inférieurs. Elles peuvent être moins fréquemment asymétriques, multifocales, débuter aux membres supérieurs. Les manifestations sensitives sont les plus fréquentes.\n\nIl est possible de distinguer les motifs de consultation selon qu'ils correspondent plutôt à des symptômes (positifs ou négatifs, mais de sensibilité élevée et relativement fréquents) et selon leur niveau de spécificité. De manière usuelle, l'association des symptômes est la plus évocatrice de l'existence d'une NP.\n\n# 2.1 Sémiologie clinique\n\nLes NP peuvent se révéler par :\n\n- des symptômes sensitifs positifs (paresthésies, dysesthésies, troubles sensitifs subjectifs distaux, douleurs) et négatifs (perte de sensibilité, troubles de l'équilibre) ;\n- des symptômes moteurs positifs (crampes, fasciculations) et négatifs (faiblesse, amyotrophie, fatigue) ;\n\n¹ cf. guide « Les recommandations pour la pratique clinique - Base méthodologique pour leur réalisation en France » publié par l'Anaes en 1999, téléchargeable sur www.has-sante.fr",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 6,
+   "markdown": "- de manière plus atypique par une manifestation dysautonomique ou l'apparition de troubles trophiques ;\n- la constatation d'une aréflexie ostéotendineuse ou d'une hypoesthésie distale ou de pieds creux, lors d'un examen clinique systématique.\n\n## Sémio logie clinique sensitive\n\nLes symptômes sensitifs les plus fréquents sont les suivants :\n\n- paresthésies (picotement, fourmillement, sensation de froid, etc., en l'absence de stimulation), dysesthésies (par exemple au contact des draps) et hypoesthésie localisée le plus souvent aux membres inférieurs ;\n- douleurs souvent à prédominance nocturne, mal calmées par les antalgiques usuels (brûlures, froid douloureux, sensations d'étau, de piqûre ou de marche sur du gravier, parfois réveillés par le contact), notamment au niveau des membres inférieurs ; le questionnaire DN4 (cf. annexe 1) peut être utilisé pour diagnostiquer des douleurs neuropathiques ;\n- troubles de l'équilibre majorés par la perte du contrôle visuel.\n\nParmi ces symptômes, les paresthésies, les douleurs et l'hypoesthésie ont la plus forte sensibilité. En complément, compte tenu de leur spécificité élevée, il est recommandé de rechercher les symptômes suivants : troubles sensitifs subjectifs distaux (tels engourdissement des extrémités ou impression de marcher sur du coton ou du sable, parfois sensation de chaleur ou de brûlure).\n\n## Sémio logie clinique motrice\n\nLe symptôme moteur le plus fréquent est la faiblesse musculaire, en particulier des loges antéro-externes des jambes se traduisant par un steppage.\n\nEn complément, compte tenu de leur spécificité élevée orientant vers certaines étiologies, il est recommandé de rechercher :\n\n- une faiblesse proximale ou diffuse, orientant vers une polyradiculonévrite chronique ;\n- des pieds creux, des orteils en griffe, orientant vers une neuropathie héréditaire ;\n- des crampes musculaires au repos, des fasciculations et plus rarement une amyotrophie distale des membres supérieurs, orientant vers une neuropathie motrice.\n\n## Symptômes neurovégétatifs\n\nLa sémio logie peut avoir une composante autonome, avec notamment les éléments suivants :\n\n- malaises orthostatiques ou post-prandiaux ;\n- troubles de la sudation ;\n- troubles mictionnels ;\n- troubles de l'érection et de l'éjaculation ;\n- diarrhée motrice, sensation de plénitude gastrique ;\n- symptômes trophiques ;\n- apparition d'une hyperkératose puis d'une ulcération indolore aux points d'appui de la plante des pieds, signe le plus spécifique.\n\n## Spécificités de l'enfant\n\nLes circonstances de révélations chez l'enfant peuvent être particulières :\n\n- troubles de l'écriture ;\n- chez le nourrisson hypotonie aréflexique ;\n- chez le petit enfant (&lt; 4 ans) retard d'acquisition motrice, pieds plats valgus.\n\n## Particularités de la polyradiculonévrite chronique (PRNC)\n\nÉtant donné ses implications thérapeutiques spécifiques, la présence de l'une des manifestations suivantes doit orienter vers une PRNC :\n\n- déficit sensitivo-moteur diffus affectant les 4 membres ;\n\nHAS / Service des recommandations professionnelles / Mai 2007\n- 5 -",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 7,
+   "markdown": "- déficit moteur proximal ;\n- aréflexie diffuse ;\n- troubles sensitifs débutant par les membres supérieurs ;\n- atteinte associée d'un ou plusieurs nerfs crâniens ;\n- évolution par poussées.\n\n## 2.2 Examen clinique\n\nEn cas de suspicion de NP, l'examen clinique objective la présence de signes de neuropathie, précise leur distribution spatiale et oriente vers une typologie clinique particulière.\n\nL'examen clinique doit être systématique chez tout patient porteur d'une affection ou suivant un traitement susceptible d'entraîner une NP, même si il ne se plaint d'aucun signe fonctionnel évocateur.\n\nEn complément de l'examen général², l'examen neurologique doit évaluer :\n\n- la force globale et segmentaire, aux 4 membres, distale et proximale (avec cotation de 0 à 5 (cf. échelle MRC en annexe 2) ;\n- les réflexes ostéotendineux achilléens, rotuliens, bicipitaux, tricipitaux, stylo-radiaux et cubito-pronateurs ;\n- les différents types de sensibilité : à la température, à la douleur, au toucher (notamment avec un monofilament de Nylon de calibre 5,07, c'est-à-dire correspondant à l'application d'une force de 10 grammes lorsqu'il est courbé) (grade A), à la mobilisation des articulations et à la vibration (le diapason doit être appliqué jusqu'au gros orteil).\n\nPour la sensibilité à la douleur, il est recommandé de rechercher :\n\n- une allodynie (douleur déclenchée par une stimulation normalement non douloureuse) ;\n- une hyperalgésie (réponse exagérée à une stimulation normalement douloureuse) ;\n- une hyperpathie (réponse exagérée, parfois explosive, à un stimulus répétitif dont le seuil est augmenté).\n\n- la position debout, pieds joints, yeux ouverts puis fermés, à la recherche d'une instabilité par déficit proprioceptif (Romberg) ;\n- les nerfs crâniens.\n\nAfin de rechercher une participation dysautonomique, il est recommandé que l'examen neurologique comprenne également des tests dysautonomiques en commençant par une épreuve d'orthostatisme avec mesure des pressions artérielles couché puis debout (recherche d'une hypotension orthostatique en tenant compte des facteurs iatrogènes).\n\nEn cas de symptômes dysautonomiques ou dans un contexte de NP à risque dysautonomique (NP avec atteinte des petites fibres : diabète, amylose, etc.), sont utilisés des tests plus sensibles, dont la réalisation requiert un enregistrement électrocardiographique (l'appareil utilisé pour l'électroneuromyographie [ENMG] peut également être utilisé) :\n\n- examen de la variation de la fréquence cardiaque au cours d'une épreuve de respiration profonde ;\n\nHAS / Service des recommandations professionnelles / Mai 2007\n- 6 -\n\n² L'examen général recherche notamment des signes pouvant avoir une valeur d'orientation étiologique devant une neuropathie prévalente :\n\n- des déformations squelettiques et articulaires (pied varus équin, en griffe ; cyphoscoliose ; pieds plats valgus chez l'enfant de moins de 5 ans) ;\n- une atteinte ophtalmique (sécheresse conjonctivale, modifications pupillaires, cataracte, atrophie optique, uvéite) ;\n- une hypertrophie nerveuse, également plus fréquente dans les neuropathies héréditaires, des lésions cutanées ;\n- une arthrite ;\n- une sécheresse des muqueuses ;\n- une hépatomégalie ;\n- une splénomégalie ;\n- des adénopathies ;\n- une artériopathie oblitérante des membres inférieurs (palper les pouls périphériques et ausculter les artères fémorales chez les patients alcoolo-tabagiques).",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 8,
+   "markdown": "- épreuve d'orthostatisme avec mesure de la variation de la fréquence cardiaque (rapport 30/15) ;\n- épreuve de Valsalva avec mesure de la variation de la fréquence cardiaque.\n\nDeux tests anormaux sont requis pour valider l'existence d'une dysautonomie. L'interprétation est fonction de l'âge et des traitements concomitants (par ex. bêta-bloquants).\n\n## Diagnostic différentiel\n\nIl faut éliminer un autre syndrome neurologique témoignant d'une atteinte du système nerveux central (pyramidal et extra-pyramidal, cordonal postérieur par lésion médullaire, cérébelleux). En cas d'incertitude du diagnostic clinique, un avis neurologique doit être demandé.\n\nEn cas de troubles sensitifs limités aux membres inférieurs, il faut veiller à distinguer une pathologie radiculo-médullaire lombaire d'une NP débutante à l'aide d'une ENMG.\n\n## 2.3 Quelle recherche étiologique en première intention ?\n\nIl est recommandé que l'interrogatoire comprenne des questions sur :\n\n- l'existence d'un diabète en cours de traitement, son équilibre, ses complications et son ancienneté ;\n- la consommation déclarée d'alcool (CDA)³ : recherche d'une consommation régulière et excessive d'alcool (&gt; 30 g/j⁴ c'est-à-dire d'après l'OMS 3 verres/j pour un homme et 2 verres/j pour une femme), notamment dans un contexte de troubles nutritionnels (alcoolocarentiel). Pour faciliter le diagnostic de consommation problématique d'alcool, il est recommandé d'utiliser un questionnaire validé⁵ ;\n- une éventuelle affection en cours de traitement et notamment la prise de médicaments, afin d'identifier les produits potentiellement neurotoxiques (vincristine, cisplatine, vinblastine, doxyrobutine, isoniazide, métronidazole, éthambutol, nitrofurantoïne, colistine, dapsone, traitement antipaludéen, traitements antirétroviraux, etc.) (cf. annexe 3) ; il est recommandé en cas d'incertitude de se reporter au résumé des caractéristiques du produit (RCP) ;\n- des éventuels antécédents familiaux de neuropathie ;\n- un syndrome d'immunodéficience acquise (sida) ;\n- une maladie systémique ;\n- un cancer, une hémopathie ;\n- une hypothyroïdie ;\n- une insuffisance rénale chronique ;\n- une hépatite ou une situation à risque ;\n- une exposition passée ou actuelle à des agents neurotoxiques soit dans l'environnement soit dans l'alimentation (plomb⁶, mercure⁷, polyacrylamide⁸, etc.) ;\n- la notion de séjours prolongés en pays tropicaux (lèpre, maladie de Chagas, etc.).\n\n## Bilan biologique\n\nEn dehors de toute étiologie évidente, le bilan biologique à réaliser en 1ʳᵉ intention comprend les examens suivants :\n\n- glycémie à jeun (recherche d'un diabète) ;\n\nHAS / Service des recommandations professionnelles / Mai 2007\n\n³ La CDA est évaluée en nombre de « verres standard » ou UIA (unité internationale d'alcool) contenant 10 g d'alcool pur.\n\n⁴ 10 grammes d'alcool = 1 verre de vin (à 12° - 10 cl) = 1 verre de pastis (à 45° - 2,5 cl) = 1 verre de whisky (à 45° - 2,5 cl) = 1 verre de champagne (à 12° - 10 cl) = 1 apéritif (à 18° - 7 cl) = 1 verre de bière (à 5° - 25 cl).\n\n⁵ Le questionnaire DETA (cf. annexe 4) est un instrument validé et standardisé qui permet d'évaluer la consommation alcoolique du patient. Un score supérieur ou égal à 2 avec ce questionnaire est en faveur d'un usage nocif ou d'une alcoolodépendance (cf. Agence nationale d'accréditation et d'évaluation en santé. Orientation diagnostique et prise en charge, au décours d'une intoxication éthylique aiguë, des patients admis aux urgences des établissements de soins. Paris : Anaes 2001).\n\n⁶ cf. éléments de repérage des patients à risque de saturnisme in Société française de pédiatrie et Société française de santé publique, avec la participation de l'Anaes. Intoxication par le plomb de l'enfant et de la femme enceinte. Prévention et prise en charge médico-sociale. Conférence de consensus. Paris : Anaes 2003\n\n⁷ Notamment pour la consommation des poissons de rivière dans certaines régions françaises telles que la Guyane (prospection aurifère).\n\n⁸ cf. liste de neurotoxiques potentiels dans le cadre du travail en annexe 5.",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 9,
+   "markdown": "- numération formule sanguine (recherche d'une anémie, d'une macrocytose, d'une hémopathie maligne) ;\n- gamma-glutamyl transférases, volume globulaire moyen (recherche d'une consommation problématique d'alcool)⁹ ;\n- transaminases (recherche d'une hépatite) ;\n- créatininémie et débit de filtration glomérulaire estimé par la formule de Cockroft et Gault (recherche d'une insuffisance rénale) ;\n- protéine C réactive ou vitesse de sédimentation (recherche d'un syndrome inflammatoire, d'une hémopathie maligne) ;\n- thyréostimuline hypophysaire (recherche d'une hypothyroïdie).\n\n## Quand demander un avis neurologique et un examen électrophysiologique ?\n\nL'ENMG n'est pas recommandée en première intention.\n\nIl est recommandé de demander un avis neurologique et une ENMG pour toute suspicion de NP lorsque le diagnostic ne peut être affirmé cliniquement, notamment en cas de discordance entre le tableau clinique ou son évolution et l'étiologie supposée, par exemple :\n\n- en cas d'apparition d'une PNP chez un diabétique considéré comme bien équilibré ou d'une neuropathie à prédominance motrice ;\n- en cas d'apparition d'une PNP à prédominance motrice ou sensitive ataxiante chez un consommateur d'alcool ou en cas d'apparition d'une PNP sans évidence de trouble nutritionnel ou carentiel ;\n- en cas de survenue d'une NP sensiblement différente de la PNP attendue avec un médicament et notamment une chimiothérapie anticancéreuse (cf. RCP) car la PNP peut être due au cancer lui-même ;\n- plus généralement s'il est possible qu'une autre étiologie soit responsable du tableau observé.\n\nIl n'est pas nécessaire de demander un avis neurologique et une ENMG lorsque le diagnostic est posé de manière suffisamment explicite par la clinique, qu'une étiologie peut raisonnablement être avancée et lorsqu'il existe une concordance entre les signes cliniques (type, mode évolutif et sévérité) et l'étiologie supposée de la maladie, par exemple :\n\n- en cas de polyneuropathie sensitive distale survenant dans le cadre d'un protocole de chimiothérapie anticancéreuse (à adapter en fonction des produits utilisés en tenant compte du RCP) ;\n- en cas de NP à prédominance de signes sensitifs positifs (paresthésies, dysesthésies, troubles sensitifs subjectifs distaux, douleurs) ou avec une composante autonome chez un patient diabétique ;\n- en cas de PNP sensitivo-motrice distale chez un patient alcoolique.\n\n## 3. Quels sont les principaux éléments typologiques, cliniques et électrophysiologiques ?\n\nLes critères de classification disponibles renvoient, selon les classifications utilisées, à l'évolutivité préférentielle de la NP (aiguë, subaiguë, chronique), aux résultats de l'ENMG (qui peuvent être compatibles avec une axonopathie, une NP motrice ou une NP sensitive) et au(x) type(s) de fibre(s) atteinte(s). Le tableau 1 propose une classification jugée pertinente par le groupe de travail de l'ensemble de ces critères.\n\nHAS / Service des recommandations professionnelles / Mai 2007\n- 8 -",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 10,
+   "markdown": "# 4. Quel protocole électrophysiologique ?\n\nLe protocole électrophysiologique ne peut être que la suite d'un examen clinique orienté du système nerveux périphérique et des muscles, qu'il prolonge dans ses différentes dimensions (étude de la motricité, de la sensibilité et des réflexes).\n\nL'ENMG est du ressort des spécialistes et exige une pratique régulière.\n\nAucun examen électrophysiologique n'est justifié sans un examen clinique préalable et adapté.\n\nLes objectifs généraux de l'ENMG sont de caractériser la NP en termes de :\n\n- topographie des atteintes :\n- distales et/ou proximales,\n- membres inférieurs et/ou supérieurs,\n- caractère symétrique ou asymétrique ;\n- prédominance motrice ou sensitive ;\n- identification d'une axonopathie, d'une myélinopathie ou d'une neuronopathie ;\n- mise en évidence d'une éventuelle :\n- atteinte multitronculaire,\n- démyélinisation multifocale ou homogène, à prédominance distale ou proximale ;\n- sévérité de l'atteinte (par exemple baisse des amplitudes des réponses motrices et ou sensitives, activité spontanée évoquant une perte axonale évolutive).\n\nIl est recommandé de conduire le protocole de sorte que le nombre total, la nature, l'ordre et la localisation des examens électrophysiologiques à réaliser pour un patient déterminé soient toujours :\n\n- cohérents avec les données de l'anamnèse et de l'examen clinique préalable ;\n- adaptés au fur et à mesure en fonction des résultats obtenus successivement (l'ENMG est étendue de manière progressive : ainsi, il convient d'examiner les membres supérieurs en cas de perte axonale marquée des membres inférieurs ne permettant pas d'identifier des indices de myélinopathie) ;\n- suffisants pour apporter une aide substantielle au diagnostic, concernant la localisation, le type, la sévérité, la cause connue ou préalable, l'évolution possible des lésions neurologiques ;\n- limités au recueil des données utiles sans occasionner pour le patient de gêne disproportionnée au regard du bénéfice diagnostique attendu (par exemple en limitant les examens de détection à l'aiguille).\n\nL'évaluation et la surveillance d'une PNP cliniquement nette, homogène, symétrique et de cause identifiée (diabète, insuffisance rénale, traitement neurotoxique) ne nécessitent pas systématiquement une ENMG (cf. chapitre 6). Lorsqu'une ENMG est indiquée, un protocole court est alors recommandé (étude de 2 à 4 nerfs moteurs, de 2 à 4 nerfs sensitifs et de 2 ou 3 muscles).\n\nSi les résultats sont discordants par rapport aux données cliniques, il est recommandé de poursuivre l'évaluation par un protocole plus complet.\n\nL'exploration est à adapter selon le contexte et la clinique et en fonction des objectifs mentionnés ci-dessus. L'étude des vitesses de conduction motrice peut comporter vitesse tronculaire, latence distale, latence des ondes tardives, dépistage de blocs de conduction, amplitude et aspect des réponses motrices ; l'étude de la conduction des segments proximaux des nerfs peut être menée au niveau des membres supérieurs et inférieurs et des deux côtés. L'étude des vitesses de conduction sensitive (vitesse de conduction et amplitude des potentiels sensitifs) peut être menée au niveau des membres supérieurs et inférieurs et des deux côtés.\n\nL'étude électromyographique de détection à l'aiguille d'au moins 2 muscles, étendue en fonction de la clinique, permet :\n\n- de dépister une atteinte axonale motrice infraclinique ;\n- d'apprécier son évolutivité subaiguë ou chronique, en fonction de l'amplitude, de l'aspect des potentiels, et de l'existence ou non d'une activité spontanée de dénervation.\n\nHAS / Service des recommandations professionnelles / Mai 2007\n- 9 -",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 11,
+   "markdown": "HAS / Service des recommandations professionnelles / Mai 2007\n- 10 -\n\n$\\triangleright$ ENMG et douleur\n\nAu-delà du fait que le praticien a une obligation d'information dans le cadre de la loi du 4 mars 2002, une étude a montré qu'une information préalable semblait réduire la douleur induite par l'ENMG. Il est recommandé d'informer le patient sur le caractère potentiellement douloureux de l'examen.\n\nLa littérature ne permet pas de recommander un traitement médicamenteux préventif. En pratique, il est recommandé :\n- de justifier l'examen en perspective avec les symptômes ;\n- de réduire au minimum le nombre de chocs électriques et l'intensité de stimulation ;\n- d'avoir une constante empathie avec le patient pendant toute la durée de l'examen.",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 12,
+   "markdown": "Tableau 1. Orientation du diagnostic en fonction de l'anamnèse, de l'examen clinique et des résultats de l'ENMG : formes aiguës (jusqu'à 4 semaines).\n\n|  Anamnèse et clinique compatibles avec une | Axonopathie | ENMG compatible  |   |   |\n| --- | --- | --- | --- | --- |\n|   |   |  Myélinopathie | Neuronopathie motrice | Neuronopathie sensitive  |\n|  Atteinte à prédominance motrice | Porphyrie Décompensation aiguë d'une NP alcoolo-carentielle NP de réanimation | Syndrome GB Diphtérie | PAA |   |\n|  Atteinte à prédominance sensitive ataxiante |  | Syndrome de Miller-Fisher. |  | NP paranéoplasique  |\n|  Atteinte des petites fibres et/ou du système nerveux végétatif | Déséquilibre glycémique chez le diabétique Pandysautonomie aiguë Vascularite nécrosante Intoxication aiguë (sels de lithium, arsenic, thallium etc.) |  |  |   |\n\nNP = neuropathie périphérique ; GB = Guillain-Barré ; ENMG = électroneuromyographie ; PAA = poliomyélite antérieure aiguë.\n\nHAS / Service des recommandations professionnelles / Mai 2007",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 791,
+    "width": 1023
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 13,
+   "markdown": "Tableau 1 (suite). Orientation du diagnostic en fonction de l'anamnèse, de l'examen clinique et des résultats de l'ENMG : polyneuropathie et mononeuropathie multiples : formes subaiguës (&gt; 4 semaines jusqu'à 6 mois).\n\n|  Anamnèse et clinique compatibles avec une | Axonopathie | ENMG compatible  |   |   |\n| --- | --- | --- | --- | --- |\n|   |   |  Myélinopathie | Neuronopathie motrice | Neuronopathie sensitive  |\n|  Atteinte à prédominance motrice | Saturnisme | PRNC Plasmocytome POEMS |  |   |\n|  Atteinte à prédominance sensitive ataxiante |  | PRNC |  | NP paranéoplasique Gougerot-Sjögren Intoxication (cisplatine, vit. B6)  |\n|  Atteinte des petites fibres et/ou du système nerveux végétatif | NP médicamenteuse Amylose NP diabétique NP alcoolocarentielle NP symétrique distale du sida NP toxique |  |  |   |\n|  Mononeuropathie multiple | PAN Autres maladies systémiques (PR, Gougerot-Sjögren, Churg-Strauss, lupus, VIH, etc.) Sarcoïdose Lépre Hémopathie maligne Cryoglobulinémie Hépatite C | NMBC HNPP |  |   |\n\nNP = neuropathie périphérique ; ENMG = électroneuromyographie ; PRNC = polyradiculonévrite chronique ; NMBC = neuropathie multifocale (motrice ou sensitivo-motrice) avec bloc de conduction ; HNPP = neuropathie héréditaire avec hypersensibilité nerveuse à la pression ; POEMS = peripheral neuropathy, organomegaly, endocrinopathy, monoclonal plasmaproliferative disorder, skin changes.\n\nHAS / Service des recommandations professionnelles / Mai 2007\n- 12 -",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 791,
+    "width": 1023
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 14,
+   "markdown": "Tableau 1 (suite). Orientation du diagnostic en fonction de l'anamnèse, de l'examen clinique et des résultats de l'ENMG : NP chroniques (&gt; 6 mois).\n\n|  ENMG compatible avec  |   |   |   |   |\n| --- | --- | --- | --- | --- |\n|  Anamnèse et clinique compatibles avec une | Axonopathie | Myélinopathie | Neuronopathie motrice | Neuronopathie sensitive  |\n|  Atteinte à prédominance motrice | Charcot-Marie-Tooth type 2 | PRNC Charcot-Marie-Tooth type 1 | Charcot-Marie-Tooth (forme spinale) Amyotrophies spinales chroniques |   |\n|  Atteinte à prédominance sensitive ataxiante | Diabète (prédominance axonale) | PRNC Paraproteinémie IgM |  | Friedreich Mitochondriopathies  |\n|  Atteinte à prédominance sensitive autre (douloureuse, paresthésiante, etc.) | IRC, diabète NP iatrogène (dapsone thalidomide, isoniazide, amiodarone, etc.) |  |  |   |\n|  Atteinte des petites fibres et/ou du système nerveux végétatif | Amylose acquise ou familiale Diabète | NP sensitive héréditaire (rare) |  | NP sensitive héréditaire (rare)  |\n|  Mononeuropathie multiple | Vascularite nerveuse isolée Autres maladies systémiques (lupus, Gougerot-Sjögren, etc.) Sarcoïdose Lèpre Hémopathie maligne Cryoglobulinémie Hépatite C | NMBC HNPP |  |   |\n\nNP = neuropathie périphérique ; ENMG = électroneuromyographie ; PRNC = polyradiculonévrite chronique ; HNPP = neuropathie héréditaire avec hypersensibilité nerveuse à la pression ; NMBC = neuropathie multifocale (motrice ou sensitivo-motrice) avec bloc de conduction.\n\nHAS / Service des recommandations professionnelles / Mai 2007",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 791,
+    "width": 1023
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 15,
+   "markdown": "HAS / Service des recommandations professionnelles / Mai 2007\n\n# 5. Quelles sont les indications de la biopsie nerveuse ?\n\nLa biopsie nerveuse est un examen qui doit être réalisé dans un laboratoire hautement spécialisé et par un médecin ayant validé une formation spécifique. Elle doit être limitée aux situations où un recueil de données est utile sans occasionner pour le patient une gêne disproportionnée par rapport au bénéfice diagnostique attendu.\n\n## La biopsie nerveuse est utile si :\n- elle peut permettre d'identifier les causes de PNP pour lesquelles un traitement ou une modification de la prise en charge peut être proposé au patient ;\n- elle peut permettre de préciser l'étiologie ou le mécanisme d'une PNP.\n\n## La biopsie nerveuse n'est pas utile si :\n- le diagnostic étiologique est établi par le bilan clinique, biologique et l'ENMG et si le praticien veut simplement confirmer le diagnostic.\n\n## Indications de la biopsie nerveuse\n\nLa biopsie nerveuse est indiquée dans les NP qui n'ont pu être classées de manière tranchée par l'ENMG et ne peuvent être affirmées autrement, et qui amènent à suspecter les pathologies suivantes :\n- pathologie interstitielle : amylose, sarcoïdose, lèpre, lymphome, etc. ;\n- vascularites ;\n- suspicion de PRNC atypique, c'est-à-dire devant un tableau de neuropathie chronique sans cause apparente et avec suspicion d'atteinte démyélinisante ;\n- formes très rares de neuropathie héréditaire pour lesquelles le diagnostic par biologie moléculaire est complexe ou en l'absence d'anomalie génétique diagnostiquée par la biologie moléculaire, et à condition que la prise en charge puisse être modifiée ;\n- ainsi que tout tableau douloureux et très invalidant de début récent ou qui continue à progresser, sans étiologie définie.\n\n## Chez l'enfant, la biopsie nerveuse peut être indiquée :\n- devant un tableau clinique d'encéphalopathie évolutive de cause inconnue associée à une neuropathie axonale ;\n- devant un tableau conduisant à suspecter une hypomyélinisation congénitale ou une neuropathie amyélinique compte tenu de l'absence de gêne identifiable.\n\n# 6. Pourquoi et comment surveiller l'apparition et l'évolution d'une polyneuropathie chez un patient ayant une « affection » potentiellement causale ?\n\nCette question concerne la surveillance et le suivi par un médecin non spécialiste (non neurologue).\n\n## 6.1 Diabète\n\n### Pourquoi ?\n\nIl est recommandé de :\n- prévenir le risque d'ulcération plantaire (éducation) ;\n- dépister une neuropathie autonome pour une adaptation optimale du traitement du diabète ;\n- prévenir les douleurs neuropathiques ;\n- traiter les douleurs neuropathiques.\n\n- 14 -",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 16,
+   "markdown": "HAS / Service des recommandations professionnelles / Mai 2007\n- 15 -\n\n# ▶ Comment ?\n\nIl est recommandé de réaliser annuellement un examen neurologique (cf. chapitre 2) comprenant :\n\n- une évaluation des signes fonctionnels (en particulier sensitifs et dysautonomiques) ;\n- une évaluation des réflexes achilléens et des sensibilités par monofilament de Nylon de calibre 5,07 correspondant à l'application d'une force de 10 grammes (grade A) et diapason ;\n- une recherche soigneuse des troubles trophiques.\n- une évaluation de la fonction autonome cardio-vasculaire (cf. tests dysautonomiques).\n\n# ▶ Quand faire appel à un neurologue ?\n\nIl est recommandé que le médecin de premier recours (médecin traitant, endocrinologue) adresse le patient pour avis neurologique dès lors qu'il existe un doute diagnostique, en particulier en cas de :\n\n- mononeuropathie des paires crâniennes ;\n- neuropathie des membres supérieurs ;\n- neuropathie sévère apparaissant de manière aiguë chez des patients diabétiques de type 1 de moins de 10 ans d'évolution et considérés comme bien équilibrés ;\n- formes amyotrophiques (et plus généralement à prédominance motrice) ;\n- formes asymétriques ;\n- formes d'évolution inhabituellement rapide.\n\n# 6.2 Alcool\n\n## ▶ Pourquoi ?\n\n- Les NP alcooliques doivent bénéficier d'un diagnostic précoce.\n- Associée à une carence vitaminique ou nutritionnelle aiguë, la NP peut être améliorée par l'abstinence et par une nutrition adaptée.\n- Le sevrage alcoolique (pour les alcoolodépendants) et la suppression de l'alcool (pour les consommateurs en mésusage sans dépendance) permettent une bonne récupération de la NP, qui a d'autant plus de chance de guérir qu'ils sont plus précoces.\n\n## ▶ Comment ?\n\nLa surveillance clinique à la recherche d'une PNP est réalisée par le médecin traitant.\n\nUn avis spécialisé neurologique est recommandé pour évaluer le degré de la neuropathie et la nécessité d'éventuels examens complémentaires s'il existe :\n\n- une discordance entre le tableau clinique, l'étiologie supposée et l'évolution ;\n- la possibilité d'une autre étiologie responsable du tableau clinique.\n\n# 6.3 Insuffisance rénale chronique\n\n## ▶ Pourquoi ?\n\nLa survenue d'une NP peut correspondre à une aggravation et amener à modifier la prise en charge du patient.\n\n## ▶ Comment ?\n\nIl est recommandé de rechercher l'existence de signes et de symptômes à chaque visite de routine lors de la surveillance rénale.\n\nDans un contexte d'insuffisance rénale chronique (IRC) sans perspective de dialyse, il n'est pas recommandé de réaliser d'ENMG, sauf suspicion d'une autre étiologie. En revanche, une ENMG de référence est recommandée avant de débuter une dialyse.\n\nAu stade de la dialyse, il est recommandé de réaliser une ENMG dans les situations suivantes :\n\n- dans un contexte d'altération de l'état général ou en l'absence d'explication ;",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 17,
+   "markdown": "- avant transplantation (l'ENMG fait partie du bilan prégreffe) ;\n- en cas de symptomatologie du canal carpien.\n\n## 6.4 Chimiothérapies anticancéreuses\n\n### Pourquoi ?\n\nLa survenue d'une NP, relativement prévisible avec certains anticancéreux, et le risque d'aggravation d'une NP préexistante doivent faire l'objet d'une information du patient et peuvent amener à modifier sa prise en charge thérapeutique. L'enquête doit être minutieuse et pouvoir faire la part entre une NP liée à l'usage des anticancéreux et une NP préexistante ou liée à l'affection cancérueuse (paranéoplasique, compression, infiltration).\n\n### Comment ?\n\nLa surveillance clinique (symptômes et examens cliniques simples) est réalisée par l'oncologue et par le médecin traitant ainsi que, le cas échéant, par les professionnels assurant la prise en charge à domicile. La survenue possible voire fréquente, d'une NP étant bien documentée pour les produits concernés, il est recommandé que les modalités de prise en charge fassent l'objet d'un protocole de prise en charge spécifique et prenant en compte les mentions portées au RCP, notamment lorsque le patient est soigné à domicile.\n\nLes bénéfices et les risques du traitement doivent faire l'objet d'une discussion en réunion de concertation pluridisciplinaire.\n\nLe traitement doit être poursuivi tant que les bénéfices escomptés sont supérieurs au risque d'un handicap insupportable. L'avis du patient doit être pris en compte.\n\nUn avis neurologique est recommandé lorsque la NP attendue est sévère et handicapante et que cet effet indésirable doit être mis en balance avec les bénéfices attendus de la chimiothérapie sur la maladie cancéreuse ; dans ce cas, une ENMG de référence est recommandée avant la mise en œuvre de la chimiothérapie.\n\nLa surveillance neurologique s'exerce de manière itérative et programmée (en fonction du protocole de chimiothérapie) : elle évalue en particulier les pertes axonales (amplitude des réponses réflexes, motrices, sensitives, et tracés EMG des muscles distaux) et la progression des lésions potentiellement invalidantes et contribue à indiquer à quel moment le traitement peut entraîner un handicap important.\n\nL'avis neurologique peut amener l'oncologue à suspendre temporairement ou définitivement le traitement.\n\nUn avis neurologique et une ENMG sont recommandés lorsqu'une étiologie alternative peut être discutée, en particulier si la NP peut être liée à l'affection cancéreuse en elle-même.\n\n## 6.5 Cas particulier de la thalidomide\n\nLa conduite à tenir est précisée dans le RCP¹⁰.\n\n### À la mise en route du traitement ou au plus tard 1 mois après le début du traitement\n\nIl est recommandé de réaliser un examen neurologique autant que possible avant la mise en route du traitement. Cet examen neurologique comprend un examen neurologique clinique et un examen ENMG standardisé.\n\nL'ENMG privilégie une mesure de l'amplitude des potentiels d'action sensitifs et des potentiels évoqués moteurs plus que les vitesses de conduction nerveuse. Les nerfs à explorer\n\n¹⁰ http://agmed.sante.gouv.fr/htm/5/atu/rcp/rthali.pdf\n\nHAS / Service des recommandations professionnelles / Mai 2007",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 18,
+   "markdown": "impérativement sont :\n- aux membres supérieurs d'un côté (toujours le même) le nerf médian sensitif et moteur. S'il y a un doute sur une pathologie associée, le côté controlatéral et le nerf cubital sont à explorer ;\n- aux membres inférieurs, les 2 nerfs sciatiques poplités externes moteurs et les 2 nerfs saphènes externes sensitifs.\n\n► Au cours de traitement\n\nIl est recommandé d'effectuer un examen neurologique clinique tous les 3 mois au minimum à la recherche de signes d'appel d'une NP. Ces troubles neurologiques seront recherchés avec d'autant plus de soin que le patient est porteur d'une NP préexistante ou en cas d'association à d'autres médicaments ayant un potentiel neurotoxique.\n\nUn nouvel examen neurophysiologique réalisé selon les mêmes modalités sera pratiqué à 6 mois puis tous les ans ou en cas de survenue d'anomalie clinique, paresthésies ou troubles sensitifs objectifs.\n\n6.6 Neuropathies héréditaires\n\nLes neuropathies héréditaires sont essentiellement du ressort du neurologue. Deux questions se posent :\n- le diagnostic présymptomatique chez les apparentés d'un sujet atteint ;\n- le repérage précoce de troubles à type de NP chez une personne ayant des antécédents familiaux.\n\nConcernant le diagnostic présymptomatique et si l'on se réfère aux recherches génétiques, pour le Comité consultatif national d'éthique (CCNE), l'information initiale des apparentés sur la maladie et sur l'opportunité d'une recherche génétique relève de l'initiative du patient lui-même (le probant). Le médecin ne prend l'initiative de contacter les membres de la famille que si le patient le lui demande. Le cas échéant, un conseil génétique est apporté dans un second temps par une équipe spécialisée (dans le cadre d'une consultation médicale individuelle) et porte notamment sur l'intérêt et les limites du diagnostic génétique (différences entre génotype et phénotype), sur l'évolutivité prévisible de la maladie (fonction des antécédents familiaux) et sur les différentes options thérapeutiques.\n\nIl est rappelé que, pour les mineurs, le cadre réglementaire indique que les examens des caractéristiques génétiques ne peuvent être réalisés que si les mineurs ou leurs familles peuvent personnellement bénéficier de mesures préventives ou curatives immédiates (c'est-à-dire avant leur majorité). Par ailleurs, d'après le CCNE, une recherche génétique ne doit être entreprise que si la maladie liée à ce génotype peut se déclarer avant 18 ans ou si l'enfant peut bénéficier de mesures préventives avant 18 ans.\n\nLes mêmes dispositions sont proposées lorsque le diagnostic présymptomatique s'appuie sur le génotype (test de biologie moléculaire lorsqu'il est réalisable) ou le phénotype (ENMG).\n\nLe repérage des premiers signes dans un contexte familial doit amener à adresser le patient à un neurologue pour avis.\n\nHAS / Service des recommandations professionnelles / Mai 2007",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 19,
+   "markdown": "Annexes\n\nAnnexe 1. Questionnaire DN4¹¹\n\nCe questionnaire permet de diagnostiquer les douleurs neuropathiques. Il est administré par le praticien pendant la consultation. La réponse positive à chaque item est cotée 1 et la réponse négative est cotée 0. Le score maximum est de 10 et le diagnostic de la douleur neuropathique est posé à partir d'un score de 4/10.\n\nInterrogatoire du patient\n\nQuestion 1 : La douleur présente-t-elle une ou plusieurs des caractéristiques suivantes ?\n\n1. Brûlure\n2. Sensation de froid douloureux\n3. Décharges électriques\n\nQuestion 2 : La douleur est-elle associée dans la même région à un ou plusieurs des symptômes suivants ?\n\n1. Fourmillements\n2. Picotements\n3. Engourdissement\n4. Démangeaisons\n\nExamen du patient\n\nQuestion 3 : La douleur est-elle localisée dans un territoire où l'examen met en évidence ?\n\n1. Hypoesthésie du tact\n2. Hypoesthésie à la piqûre\n\nQuestion 4 : La douleur est-elle provoquée ou augmentée par :\n\n1. Le frottement\n\n¹¹ Bouhassira D et al Comparison of pain syndromes associated with nervous or somatic lesions and development of a new neuropathic pain diagnostic questionnaire (DN4). Pain 2005. 114 ; 29 – 36.\n\nHAS / Service des recommandations professionnelles / Mai 2007\n- 18 -",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 20,
+   "markdown": "HAS / Service des recommandations professionnelles / Mai 2007\n- 19 -\n\n# Annexe 2. Échelle MRC (Medical research council of Great Britain)\n\nClassification internationale qui permet de coter le déficit moteur sur une échelle de 0 à 5.\n\n5. Force normale\n4. Capacité de lutter contre la pesanteur et contre une résistance\n3. Capacité de lutter contre la pesanteur mais non contre une résistance\n2. Possibilité de mouvement, une fois éliminée la pesanteur\n1. Ébauche de mouvement\n0. Aucun mouvement\n\n# Annexe 3. Principes actifs associés aux NP\n\n|  Nom de classe | Dénomination commune internationale (DCI)  |\n| --- | --- |\n|  Antimitotiques | Vincristine, cisplatine, vinblastine, doxyrobutine, taxoïodes  |\n|  Antibiotiques | Isoniazide, métronidazole, éthambutol, nitrofurantoïne, colistine  |\n|  Antiviraux | Analogues nucléosidiques (ex. didanosine, zalcitabine, stavudine, etc.) interferon alpha, tenofovir  |\n|  Antiarythmiques | Amiodarone  |\n|  Antirhumatismaux | Sels d'or, D-Pénicillamine, colchicine  |\n|  Immunosuppresseurs | Ciclosporine  |\n|  Hématologie | Thalidomide, bortezomib  |\n|  Antipsychotiques | Lithium  |\n|  Antiepileptiques | Phénytoïne  |\n|  Antilépreux | Dapsone  |\n|  Antituberculeux | Isoniazide  |\n|  Autres | Almitrine, vitamine B6 en excès, cimétidine, disulfiram, infliximab, miglustat, montélukast, statines  |",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 21,
+   "markdown": "HAS / Service des recommandations professionnelles / Mai 2007\n- 20 -\n\n# Annexe 4. Questionnaire DETA, version française du CAGE\n\nIl s'agit d'un questionnaire de dépistage en 4 questions portant sur la vie entière du sujet. Deux réponses positives ou plus sont en faveur d'un mésusage d'alcool, usage nocif ou dépendance, présent ou passé. Il peut être utilisé comme autoquestionnaire ou être posé lors d'un entretien.\n\nLes 4 questions sont les suivantes :\n\n1. Avez-vous déjà ressenti le besoin de Diminuer votre consommation de boissons alcoolisées ?\n2. Votre Entourage vous a-t-il déjà fait des remarques sur votre consommation ?\n3. Avez-vous déjà eu l'impression que vous buviez Trop ?\n4. Avez-vous déjà eu besoin d'Alcool dès le matin pour vous sentir en forme ?\n\n# Annexe 5. Toxiques et profession associée\n\n|  Classe du Toxique | Nature du toxique | Profession  |\n| --- | --- | --- |\n|  Métaux | Plomb | Manufacturiers  |\n|   |   |  Peintres  |\n|   |   |  Armurier  |\n|   |  Arsenic | Teinturiers  |\n|   |   |  Peintres  |\n|   |  Thallium |   |\n|   |  Mercure |   |\n|  Toxiques industriels | Organophosphorés | Agriculteurs  |\n|   |  Trichloroéthylène | Nettoyage  |\n|   |  Hexacarbones | Peintres.  |\n|   |  Acrylamide | Industrie du plastique  |",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 22,
+   "markdown": "# Annexe 6. Protocoles électrophysiologiques inscrits sur la liste des actes médicaux remboursables aux assurés sociaux (CCAM)\n\n- AHQP003 : Mesure des vitesses de conduction motrice et de l'amplitude des réponses musculaires de 2 à 4 nerfs, sans étude de la conduction proximale.\n- AHQP008 : Mesure des vitesses de conduction motrice et de l'amplitude des réponses musculaires de 2 à 4 nerfs, avec étude de la conduction proximale sur au moins 2 nerfs.\n- AHQP009 : Mesure des vitesses de conduction motrice et de l'amplitude des réponses musculaires de 5 nerfs ou plus, avec une étude de la conduction proximale sur au moins 4 nerfs.\n- AHQP010 : Mesure des vitesses de conduction motrice et de l'amplitude des réponses musculaires de 5 nerfs ou plus, sans étude de la conduction proximale.\n- AHQP011 : Mesure de la vitesse de conduction sensitive et de l'amplitude du potentiel sensitif de 2 à 4 nerfs.\n- AHQP012 : Mesure de la vitesse de conduction sensitive et de l'amplitude du potentiel sensitif de 5 nerfs ou plus.\n- AHQP014 : Mesure du réflexe trigéminopalpébral [réflexe de clignement] et/ou du réflexe massétérin.\n- AHQP016 : Mesure des réflexes H et/ou T.\n- AHQP003 : Mesure des latences distales du nerf pudendal [nerf honteux], par stimulation intrarectale.\n- AHQB032 : Électromyographie de 3 à 6 muscles striés au repos et à l'effort par électrode à aiguille, avec mesure des vitesses de conduction motrice et de l'amplitude des réponses musculaires de 2 à 4 nerfs sans étude de la conduction proximale par électrode de surface, et mesure de la vitesse de conduction sensitive et de l'amplitude du potentiel sensitif de 2 à 4 nerfs.\n- AHQB033 : Électromyographie de 7 muscles striés ou plus, au repos et à l'effort par électrode à aiguille, avec mesure des vitesses de conduction motrice et de l'amplitude des réponses musculaires de 5 nerfs ou plus sans étude de conduction proximale par électrode de surface, et mesure des vitesses de la conduction sensitive et de l'amplitude du potentiel sensitif de 5 nerfs ou plus.\n\nHAS / Service des recommandations professionnelles / Mai 2007",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 23,
+   "markdown": "# Méthode Recommandations pour la pratique clinique\n\nLes recommandations professionnelles sont définies comme « des propositions développées selon une méthode explicite pour aider le praticien et le patient à rechercher les soins les plus appropriés dans des circonstances cliniques données ».\n\nLa méthode Recommandations pour la pratique clinique (RPC) est l'une des méthodes utilisées par la Haute Autorité de santé (HAS) pour élaborer des recommandations professionnelles. Elle repose, d'une part, sur l'analyse et la synthèse critiques de la littérature médicale disponible, et, d'autre part, sur l'avis d'un groupe multidisciplinaire de professionnels concernés par le thème des recommandations.\n\n## Choix du thème de travail\n\nLes thèmes de recommandations professionnelles sont choisis par le Collège de la HAS. Ce choix tient compte des priorités de santé publique et des demandes exprimées par les ministres chargés de la santé et de la sécurité sociale. Le Collège de la HAS peut également retenir des thèmes proposés par des sociétés savantes, l'Institut national du cancer, l'Union nationale des caisses d'assurance maladie, l'Union nationale des professionnels de santé, des organisations représentatives des professionnels ou des établissements de santé, des associations agréées d'usagers.\n\nPour chaque thème retenu, la méthode de travail comprend les étapes suivantes.\n\n## Comité d'organisation\n\nUn comité d'organisation est réuni par la HAS. Il est composé de représentants des sociétés savantes, des associations professionnelles ou d'usagers, et, si besoin, des agences sanitaires et des institutions concernées. Il définit précisément le thème de travail, les questions à traiter, les populations de patients et les cibles professionnelles concernées. Il signale les travaux pertinents, notamment les recommandations, existants. Il propose des professionnels susceptibles de participer aux groupes de travail et de lecture. Ultérieurement, il participe au groupe de lecture.\n\n## Groupe de travail\n\nUn groupe de travail multidisciplinaire et multiprofessionnel est constitué par la HAS. Il est composé de professionnels de santé, ayant un mode d'exercice public ou privé, d'origine géographique ou d'écoles de pensée diverses, et, si besoin, d'autres professionnels concernés et de représentants d'associations de patients et d'usagers. Un président est désigné par la HAS pour coordonner le travail du groupe en collaboration avec le chef de projet de la HAS. Un chargé de projet est également désigné par la HAS pour sélectionner, analyser et synthétiser la littérature médicale et scientifique pertinente. Il rédige ensuite l'argumentaire scientifique des recommandations en définissant le niveau de preuve des études retenues. Ce travail est réalisé sous le contrôle du chef de projet de la HAS et du président.\n\n## Rédaction de la première version des recommandations\n\nUne première version des recommandations est rédigée par le groupe de travail à partir de cet argumentaire et des avis exprimés au cours des réunions de travail (habituellement deux réunions). Cette première version des recommandations est soumise à un groupe de lecture.\n\n## Groupe de lecture\n\nUn groupe de lecture est constitué par la HAS selon les mêmes critères que le groupe de travail. Il est consulté par courrier et donne un avis sur le fond et la forme de l'argumentaire et des recommandations, en particulier sur la lisibilité et l'applicabilité de ces dernières. Ce groupe de lecture externe est complété par des relecteurs de la commission spécialisée de la HAS en charge des recommandations professionnelles (commission Évaluation des stratégies de santé).\n\nHAS / Service des recommandations professionnelles / Mai 2007",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 24,
+   "markdown": "HAS / Service des recommandations professionnelles / Mai 2007\n\n# Version finale des recommandations\n\nLes commentaires du groupe de lecture sont ensuite analysés et discutés par le groupe de travail, qui modifie si besoin l'argumentaire et rédige la version finale des recommandations et leur synthèse, au cours d'une réunion de travail.\n\nLa version finale de l'argumentaire et des recommandations et le processus de réalisation sont discutés par la commission Évaluation des stratégies de santé. À sa demande, l'argumentaire et les recommandations peuvent être revus par le groupe de travail. La commission rend son avis au Collège de la HAS.\n\n# Validation par le Collège de la HAS\n\nSur proposition de la commission Évaluation des stratégies de santé, le Collège de la HAS valide le rapport final et autorise sa diffusion.\n\n# Diffusion\n\nLa HAS met en ligne gratuitement sur son site (www.has-sante.fr) l'intégralité de l'argumentaire, les recommandations et leur synthèse. La synthèse et les recommandations peuvent être éditées par la HAS.\n\n# Travail interne à la HAS\n\nUn chef de projet de la HAS assure la conformité et la coordination de l'ensemble du travail suivant les principes méthodologiques de la HAS.\n\nUne recherche documentaire approfondie est effectuée par interrogation systématique des banques de données bibliographiques médicales et scientifiques sur une période adaptée à chaque thème. En fonction du thème traité, elle est complétée, si besoin, par l'interrogation d'autres bases de données spécifiques. Une étape commune à toutes les études consiste à rechercher systématiquement les recommandations pour la pratique clinique, conférences de consensus, articles de décision médicale, revues systématiques, méta-analyses et autres travaux d'évaluation déjà publiés au plan national et international. Tous les sites Internet utiles (agences gouvernementales, sociétés savantes, etc.) sont explorés. Les documents non accessibles par les circuits conventionnels de diffusion de l'information (littérature grise) sont recherchés par tous les moyens disponibles. Par ailleurs, les textes législatifs et réglementaires pouvant avoir un rapport avec le thème sont consultés. Les recherches initiales sont réalisées dès le démarrage du travail et permettent de construire l'argumentaire. Elles sont mises à jour régulièrement jusqu'au terme du projet. L'examen des références citées dans les articles analysés permet de sélectionner des articles non identifiés lors de l'interrogation des différentes sources d'information. Enfin, les membres des groupes de travail et de lecture peuvent transmettre des articles de leur propre fonds bibliographique. Les langues retenues sont le français et l'anglais.\n\n# Gradation des recommandations\n\nChaque article sélectionné est analysé selon les principes de lecture critique de la littérature à l'aide de grilles de lecture, ce qui permet d'affecter à chacun un niveau de preuve scientifique. Selon le niveau de preuve des études sur lesquelles elles sont fondées, les recommandations ont un grade variable, coté de A à C selon l'échelle proposée par la HAS (cf. introduction des recommandations). En l'absence d'études, les recommandations sont fondées sur un accord professionnel au sein des groupes de travail, après consultation du groupe de lecture. Les recommandations qui apparaissent non gradées sont celles fondées sur un accord professionnel. L'absence de gradation ne signifie pas que les recommandations ne sont pas pertinentes et utiles. En revanche, elle doit inciter à engager des études complémentaires.\n\nPour en savoir plus sur la méthode d'élaboration des recommandations pour la pratique clinique, se référer au guide publié par l'Anaes en 1999 : « Les recommandations pour la pratique clinique - Base méthodologique pour leur réalisation en France ». Ce guide est téléchargeable gratuitement sur le site Internet de la HAS : www.has-sante.fr.\n\n- 23 -",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 25,
+   "markdown": "# Liste des participants\n\n## Sociétés savantes et associations professionnelles\n\nLes sociétés savantes et associations professionnelles et agences suivantes ont été sollicitées pour l'élaboration de ces recommandations :\n\n- Association de langue française pour l'étude du diabète et des maladies métaboliques (ALFEDIAM)\n- Collège national des généralistes enseignants (CNGE)\n- Agence française de sécurité sanitaire des produits de santé (Afssaps)\n- Société française de pharmacie clinique (SFPC)\n- Société française de neurologie (SFN)\n- Association des neurologues libéraux de langue française (ANLLF)\n- Société française d'alcoologie (SFA)\n- Association pédagogique nationale pour l'enseignement de la thérapeutique (APNET)\n\n## Comité d'organisation\n\n- D' Augusto FERNANDEZ, neurologue, Saint-Denis\n- D' Isabelle JOLIVET, pharmacienne, Paris\n- D' Thierry MAISONOBE, neurologue, Paris\n- D' Jean-Marie MUSSINI, neurologue, Nantes\n- P' Jean POUGET, neurologue, Marseille\n- P' François PAILLE, gériatre, Vandoeuvre-Lès-Nancy\n- D' Nadia VANDENBERGHE, neurologue, Lyon\n\n## Groupe de travail\n\n- P' Jean POUGET, neurologue, Marseille – Président du groupe de travail\n- D' Nadia VANDENBERGHE, neurologue, Lyon – Chargée de projet\n- M. Brice KITIO, chef de projet, HAS, Saint-Denis La Plaine\n- M. Frédéric DE BELS, adjoint au chef de service, HAS, Saint-Denis La Plaine\n- D' Guy CHAUPLANNAZ, neurologue, Lyon\n- D' Jean-Marie CUISSSET, neuropédiatre, Lille\n- P' Henri GIN, diabétologue, Bordeaux\n- P' Pierre GUIHENEUC, neurophysiologiste, Carquefou\n- D' Paul KIRITZE TOPOR, médecin généraliste, Beaupréau\n- D' Patrick LEBRUN, rhumatologue, Metz\n- D' Jean-Marc LEGER, neurologue, Paris\n- D' Jean-Michel ORIOL, médecin généraliste, Septèmes\n- D' Christophe RAPP, infectiologue, Saint-Mandé\n- D' Angèle ROPERT, neurologue, Paris\n- D' Elisabeth STEYER, médecin généraliste, Talange\n- P' Paul VALENSI, diabétologue, Bondy\n- P' Jean-Michel VALLAT, neurologue, Limoges\n- D' Didier VINCENT, neurologue, La Rochelle\n\n## Groupe de lecture\n\n- P' David ADAMS, neurologue, Le Kremlin-Bicêtre\n- P' Jean-Christophe ANTOINE, neurologue, Saint-Étienne\n- D' Marie ARNAUD-DUCLOS, rhumatologue, Limoges\n- D' Dominique AUDRY-CHABOUD, neurologue, Dijon\n- D' Yves BENCE, rhumatologue, Nice\n- D' Jacques BIRGE, médecin généraliste, Boulay\n- D' Jean-Claude BOURRIN, neurologue, Draguignan\n- D' Jean-Philippe CAMDESSANCHE, neurologue, Saint-Étienne\n- D' Jacques D'ANGLEJAN, neurologue, Versailles\n- D' Corinne DANO, médecin du travail, Angers\n- P' Frédéric DUBAS, neurologue, Angers\n- D' Marcel GALLOIS, rhumatologue, Sens\n- D' Isabelle GOT, diabétologue, Nancy\n\nHAS / Service des recommandations professionnelles / Mai 2007",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 26,
+   "markdown": "D' Michel GUGENHEIM, neurologue, Rambouillet\nP' Serge HALIMI, endocrinologue, Grenoble\nD' Françoise LE BRAS, neurologue, Niort\nD' Michel MAGISTRIS, Neurologue – neurophysiologiste, Genève - suisse\nD' Armelle MAGOT, neurologue, Nantes\nP' Josette MANCINI, neuropédiatre, Marseille\nD' Lucile MERCADAL, néphrologue, Paris\nD' Patrick NAMBOTIN, médecin généraliste, Dolomieu\nD' Guillaume NICOLAS, neurologue, Angers\nD' François OCHSNER, neurologue, La chaux-de-Fonds\nD' Philippe ORIOL, rhumatologue, Andrézieux-Bouthéon\n\nM. Michel PAPARAMBORDE, kinésithérapeute, Lille\nP' Yann PEREON, neurophysiologiste, Nantes\nD' Dominique RABATTU, neurologue, Sallanches\nP' Denis RACCAH, nutritionniste, Marseille\nD' Max-Louis REBOTIER, rhumatologue, Vierzon\nD' Bruno STANKOFF, neurologue, Paris\nD' Tanya STOJKOVIC, neurologue, Paris\nP' Franck STURTZ, biochimiste, Limoges\nD' François TABARAUD, neurologue, Limoges\nD' Christophe VIAL, neurologue, Bron\nD' Sylvie VILLAR-FIMBEL, endocrinologue, Bron\n\nHAS / Service des recommandations professionnelles / Mai 2007\n- 25 -",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 27,
+   "markdown": "# Fiche descriptive\n\n|  TITRE | Prise en charge diagnostique des neuropathies périphériques  |\n| --- | --- |\n|  Date de la mise en ligne | Octobre 2007  |\n|  Date d'édition | Uniquement disponible sous format électronique  |\n|  Méthode de travail | Recommandations pour la pratique clinique  |\n|  Objectif(s) | L'objectif général de ce travail est de diminuer les errances diagnostiques en cas de suspicion de neuropathie périphérique, notamment en : • facilitant l'orientation des patients ; • proposant aux patients une prise en charge diagnostique adaptée en fonction des différentes étiologies possibles.  |\n|  Professionnel(s) concerné(s) | Les cibles professionnelles sont, selon les questions abordées : • médecins de premier recours ; • diabétologues et endocrinologues ; • néphrologues (pratiquant la dialyse principalement) ; • neurologues spécialisés ou non en électromyographie.  |\n|  Demandeur | Association des neurologues libéraux de langue française (ANLLF)  |\n|  Promoteur | HAS (service des recommandations professionnelles)  |\n|  Financement | Fonds publics  |\n|  Pilotage du projet | Coordination : M. Frédéric De Bels, adjoint au chef de service, service des recommandations professionnelles de la HAS (chef de service : D' Patrice Dosquet) Secrétariat : Mme Catherine Solomon-Alexander Recherche documentaire : Mme Christine Devaud, avec l'aide de Mme Renée Cardoso, service de documentaation de la HAS (chef de service : Mme Frédérique Pagès)  |\n|  Participants | Sociétés savantes, comité d'organisation, groupe de travail (président : P' Jean Pouget, neurologue, Marseille), groupe de lecture : cf. liste des participants Les participants au comité d'organisation et au groupe de travail ont communiqué leur déclaration d'intérêts à la HAS.  |\n|  Recherche documentaire | Sans limite inférieure jusqu'à mars 2007 (cf. stratégie de recherche documentaire dans l'argumentaire). 725 références identifiées, 267 articles analysés, 113 articles cités.  |\n|  Auteurs de l'argumentaire | D' Nadia Vandenberghe, neurologue, Lyon M. Brice Kitio, chef de projet, et M. Frédéric De Bels, adjoint au chef de service, service des recommandations professionnelles de la HAS  |\n|  Validation | Avis de la commission évaluation des stratégies de santé de la HAS Validation par le Collège de la HAS en mai 2007  |\n|  Autres formats | Synthèse et argumentaire des recommandations téléchargeables sur www.has-sante.fr  |\n\nHAS / Service des recommandations professionnelles / Mai 2007",
+   "images": [],
+   "dimensions": {
+    "dpi": 93,
+    "height": 1023,
+    "width": 791
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  }
+ ],
+ "model": "mistral-ocr-latest",
+ "usage_info": {
+  "pages_processed": 28,
+  "doc_size_bytes": 184026
+ },
+ "document_annotation": null
+}

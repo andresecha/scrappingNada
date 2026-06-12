@@ -1,0 +1,405 @@
+{
+ "pages": [
+  {
+   "index": 0,
+   "markdown": "# LE SOIN DE BOUCHE\n\nTout ce que vous auriez voulu savoir !\n\n## SFAP CNASI\nGROUPE DE TRAVAIL\nSOIN DE BOUCHE:\n\n![img-0.jpeg](img-0.jpeg)",
+   "images": [
+    {
+     "id": "img-0.jpeg",
+     "top_left_x": 400,
+     "top_left_y": 894,
+     "bottom_right_x": 469,
+     "bottom_right_y": 979,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 1,
+   "markdown": "# Auteurs\n\nCollège national des acteurs en soins infirmiers\ngroupe de travail : soin de bouche\n\ncopilotes:\nCathy Chabanolle, infirmière\nSéverine Lamie, aide-soignante\n\nAnne Marie Colliot, cadre de santé\nIdriss Farota-Romejko, cadre de santé\nMarie-Thérèse Hillard, infirmière\n\nà la relecture : Cédric Chanat, pharmacien\n\n![img-1.jpeg](img-1.jpeg)",
+   "images": [
+    {
+     "id": "img-1.jpeg",
+     "top_left_x": 144,
+     "top_left_y": 621,
+     "bottom_right_x": 372,
+     "bottom_right_y": 805,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 2,
+   "markdown": "Il est important de prendre soin de la bouche car elle joue un rôle important dans notre quotidien. Elle sert aussi bien à nous maintenir en bonne santé qu'à nous permettre d'entretenir une vie sociale.\n\nElle nous permet de manger, de boire, de respirer mais aussi à communiquer, parler, rire, sourire, faire la moue, embrasser ...\n\nUn mauvais état buccal va atteindre toutes ces fonctions et peut entraîner de graves conséquences ; comme la douleur, la diminution voire l'arrêt de l'alimentation, l'isolement social, la diminution des moments de partage, d'échange et de tendresse, et enfin une mauvaise image et estime de soi.\n\nPour cela des soins de bouche préventifs quotidiens sont nécessaires.\n\nEn cas d'altération importante, des soins de bouche thérapeutiques doivent être mis en place au plus tôt, afin d'en améliorer l'état le plus rapidement possible.\n\nNous allons essayer de vous donner les clés indispensables au bon maintien de l'état buccal et les bonnes pratiques ; pour que la bouche devienne votre priorité.",
+   "images": [],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 3,
+   "markdown": "# LES CAUSES\n\n## Bouche sale\n- Manque d'hygiène bucco-dentaire\n- Vomissements\n\n## Bouche sèche\n- Bouche ouverte\n-  $\\succ$  hydratation et /ou alimentation\n- Traitements:\n- Morphiniques\n- Psychotropes\n- Benzodiazépines\n- Oxygène\n- Diurétiques\n- Radiothérapie\n- Anticholinergiques\n\n## Bouche lésée\n- Manque d'hygiène bucco-dentaire\n- Prothèse dentaire\n- Immunodépression : maladie/ traitements\n- Antiseptiques\n- Antibiotiques\n- Corticothérapie\n- Radiothérapie\n- Chimiothérapie",
+   "images": [],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 4,
+   "markdown": "L'ÉVALUATION\n\nNécessité d'évaluer, de tracer et de transmettre quotidiennement l'état buccal du patient, et ce, dès son entrée.\n\nPourquoi ?\n\n- Favorise la coopération du patient aux soins\n- Permet d'inclure les soins de bouche dans les habitudes de service et de soins, jusqu'à en devenir réflexe\n- Dépister un mauvais état buccal permet des soins précoces\n\nComment ?\n\n- Utiliser une grille d'évaluation buccale pour uniformiser les pratiques et la traçabilité\n- Interroger les habitudes du patient\n- Évaluer la douleur\n- Rechercher l'étiologie des symptômes\n- Vérifier la présence du matériel personnel permettant ses soins de bouche d'hygiène (brosse à dents, dentifrice ...)\n\nMatériel\nAbaisse langue / lampe\nGrille OAG",
+   "images": [],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 5,
+   "markdown": "# LA GRILLE OAG\n\n|  Grille OAG | Méthode | Evaluation  |   |   |\n| --- | --- | --- | --- | --- |\n|   |   |  0 | 1 | 2  |\n|  VOIX | Faire parler le patient | Normale | Rauque, Sèche | Difficulté à parler  |\n|  LEVRES | Observer Toucher | Roses humides | Sèches, Fissurées | Ulcérées avec saignements  |\n|  DENTS | Observer | Propres, sans débris | Plaque et débris localisés Prothèse sale | Plaque et Débris généralisés, Douleur, Prothèse sale et abimée  |\n|  GENCIVES | Observer | Roses, fermes, humides | Rougeurs, œdème, Dépôt blanchâtre | Saignement, dépôt blanchâtre épais  |\n|  LANGUE | Observer | Rose, humide Présence de papilles | Pâteuse, moins de papilles, moins colorée | Rougeur, fissure, boursouflure, coloration noire  |\n|  SALIVE | Observer | Aqueuse, transparente | Visqueuse, Epaisse | Absente, bouche sèche  |\n|  MUQUEUSES | Observer | Roses Humides | Rougeurs, Inflammation, Dépôts, Cloques Pas d'ulcérations | Ulcération avec ou sans douleur  |\n|  DEGLUTITION | Demander au patient d'avaler sa salive | Normale | Difficulté à déglutir, Douleur | Incapacité à déglutir, à s'alimenter  |\n|  GOÛT | Demander au patient | Normal | Altération du goût | Gout métallique  |\n|  ODEUR | Demander au patient de souffler Sentir | Pas d'odeur ou Non incommodante | Odeur franche ou modérément incommodante | Odeur fortement à extrêmement incommodante  |",
+   "images": [],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 6,
+   "markdown": "# LA COOPÉRATION DU PATIENT\n\nLe soin de bouche n'est pas un acte anodin, Il est important d'obtenir l'accord et la coopération du patient\n\n![img-2.jpeg](img-2.jpeg)\n\n## Comment l'obtenir ?\n\n- Importance de prévenir et d'informer du déroulé du soin\n- Technique et tact sont indispensables\n- La 1ère rencontre et la façon de proposer le soin conditionneront ensuite l'acceptation de celui-ci par le patient\n- Respecter le refus, proposer le soin de bouche ultérieurement\n- Ne pas abandonner : reproposer jour après jour\n- Préférer un soin partiel à un soin complet contraint, qui entraînerait un refus du patient par la suite\n- Savoir passer la main\n- Favoriser l'autonomie du patient pour une meilleure adhésion\n- Proposer des traitements antalgiques et/ou anxiolytiques préventifs\n\n## Cas particuliers\n\nChez les patients déments ou psychiatriques, il se peut que ce que nous vous proposons ne fonctionne pas. N'hésitez à faire preuve de créativité, c'est vous qui connaissez le mieux vos patients.\n\nPenser à utiliser le mimétisme (faire en même temps que lui ou le faire faire en groupe)\n\nLa relation de confiance et la réassurance sont indispensables",
+   "images": [
+    {
+     "id": "img-2.jpeg",
+     "top_left_x": 93,
+     "top_left_y": 235,
+     "bottom_right_x": 137,
+     "bottom_right_y": 296,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 7,
+   "markdown": "# LE MATÉRIEL\n\n![img-3.jpeg](img-3.jpeg)\n\n## La brosse à dents\n\nA privilégier en 1ère intention pour l'hygiène buccodentaire\n\n- Souple\n- Pédiatrique : plus fine, petite, à brins souples, et qui pour certaines s'enfilent au doigt\n- Chirurgicale : à brins très fins et ultra doux particulièrement adaptée aux gencives sensibles et sujettes aux blessures\n- Electrique : avec une tête de petite taille, qui produit des mouvements de rotation +/- verticaux +/- pulsations\n\n![img-4.jpeg](img-4.jpeg)\n\n## Les bâtonnets\n\nQuand le patient n'est plus en état d'utiliser une brosse à dents, il est pertinent d'utiliser des bâtonnets, à imprégner du produit adéquat\n\n- Bâtonnets à soins de bouche en coton, type badigeons (gros coton tiges)\n- Bâtonnets à soins de bouche en mousse : varient en taille, texture et forme selon l'objectif du soin : cône, étoile, Biface gratte-langue et mousse\n- Bâtonnets pré-imprégnés (au bicarbonate de sodium + menthol, ou à la glycérine + citron...) !!! la glycérine est un faux ami qui cartonne la bouche\n- La brosse à dent peut être enveloppée d'une compresse pour faire office de bâtonnet\n\nAutres\n\nOuvre bouche/ cale – mâchoires en mousse\n\npour soulager les gens qui ne peuvent\n\npas maintenir la bouche ouverte\n\nAppareils hydropulseurs – jets dentaires",
+   "images": [
+    {
+     "id": "img-3.jpeg",
+     "top_left_x": 70,
+     "top_left_y": 131,
+     "bottom_right_x": 124,
+     "bottom_right_y": 189,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-4.jpeg",
+     "top_left_x": 114,
+     "top_left_y": 461,
+     "bottom_right_x": 175,
+     "bottom_right_y": 515,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 8,
+   "markdown": "LE SOIN DE BOUCHE D'HYGIÈNE\n\nComment ?\n\n- Priorité à la brosse à dent souple avec dentifrice\n- Si gencives sensibles : brosse chirurgicale ou pédiatrique\n- Favoriser l'autonomie du patient\n- Vérifier la présence du matériel nécessaire et mise à disposition\n\nSi troubles de la déglutition ou inconscient :\n\n- L'eau est suffisante, c'est l'action mécanique qui décolle les débris\n- Récupérer les débris avec une compresse\n- Penser à l'installation (assis ou décubitus latéral)\n\nDurée min conseillée du brossage de dents : 2 mn\n\nQuand ?\n\n- Effectuer si possible un brossage de dents après les repas\n- Minimum 2 brossages de dents / jour\n- Le soin de bouche fait partie de la toilette\n- Tenir compte des habitudes du patient (ex: brossage ou soin de bouche supplémentaire avant un repas)\n- Soin de bouche à faire même si le patient ne mange pas, ou s'il est inconscient\n\nEntretien des prothèses dentaires\n\n- Brosser avec du savon neutre (pas de dentifrice: inactif) et une brosse adaptée (evite les micro-rayures)\n- Extérieur/intérieur dents + base\n- Trempage dans solution antiseptique (pendant 20 min 1x/sem) puis rincer et sécher\n- Remettre dans la bouche du patient même la nuit (sauf si ce n'est pas son habitude ou s'il ne les supporte pas ; dans ce cas les mettre dans une boîte au sec)",
+   "images": [],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 9,
+   "markdown": "LE SOIN DE BOUCHE : AFFAIRE DE TOUS\n\nPourquoi?\n\nle soin de bouche d'hygiène et le soin de bouche d'hydratation apportent sensation de bien-être et confort au patient.\n\nils permettent de:\n- Maintenir les caractéristiques de la bouche\n- Maintenir ses fonctions\n- Assurer la longévité de la prothèse\n\nCe sont donc des soins importants et indispensables.\n\nComment?\n\nTout le monde doit se mobiliser pour que ces soins soient effectués tous les jours et plusieurs fois par jour.\n\nSi le soin de bouche d'hygiène est apriori bien connu et maîtrisé, ce n'est pas le cas du soin de bouche d'hydratation:\n\n- Le soin de bouche d'hydratation est un soin court (1min) et simple\n- Il peut être effectué par tous car il ne demande pas de compétences complexes (infirmières, aides-soignantes, internes, médecins, cadres de santé ...)\n- Même la famille et les proches peuvent être sollicités et initiés, dans la mesure de leur compétence et de leur volonté, à participer aux soins (en accord avec le patient)\n- Si le patient est en capacité de faire, il est important de favoriser son autonomie.",
+   "images": [],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 10,
+   "markdown": "# BOUCHE SÈCHE\n\n- Langue : pâteuse, plissée, cartonnée (sensation de brûlure)\n- Salive : visqueuse, épaisse voir absente (soif intense)\n- Lèvres, muqueuses, gencives : sèches, craquelées, douloureuses\n- Dysphonie, dysphagie\n- Halitose (mauvaise haleine), altération du goût\n\n---\n\n## 08 Humidifier la cavité buccale\n\n### Boissons\n\nBoissons selon les goûts du patient : eau, thé, café, infusion, jus, sodas ... ⚠️ aux boissons acides en cas de lésions\n\n**Comment ?**\n\nSi patient conscient : stimulation à la boisson\nSi troubles de la déglutition : boissons épaissies ou adaptées\nSi abolition de la déglutition :\n- Tapisser la cavité buccale à l'aide de bâtonnets ou compresses imbibés du produit choisi\n- Vaporisateur\n- Brumisateur (⚠️ si utilisation trop fréquente, le gaz présent dans le flacon risque d'assécher la bouche)\n\n### Dispositifs médicaux humectants\n\n- Humectent et créent un film protecteur,\n- Jusqu'à 10 applications/j et surtout le soir\n- Sans boire, ni manger dans l'heure qui suit\n- En application sur gencives et muqueuse\n- Sprays endo-buccaux se pulvérisent sur les faces internes des joues, sont à étaler avec la langue\n\n### Exemples\n\nHydral® (agents hydratants: gel, spray, BDB, dentifrice)\nBioXtra® (enzymes, fluor: gel, spray, dentifrice, BDB)\nElgydium xeroleave spray® (contient de la glycérine)\nArtisial® spray (agents allergabants)",
+   "images": [],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 11,
+   "markdown": "Protéger et lubrifier muqueuses et lèvres\n\nPermet de limiter la perte en eau et restaure la viscoelasticité\nAvec un corps gras :\n\n- Vaseline liquide\n- Lansoyl® (en application locale, usage hors AMM)\n- Huile alimentaire aux goûts du patient (olive, noisette, tournesol...)\n- Beurre\n- Dispositif médical : Aequasyal® gel huileux lubrifiant\n\nSur les lèvres :\n\n- Vaseline pommade\n- Baume pour les lèvres ▲ à la présence de glycérine (qui assèche encore plus)\n\nÉviter les sticks pour raison d'hygiène\n\nStimuler la production salivaire\n\n- Glaçons ou bonbons acidulés, fruits frais\n- Eau pétillante\n- Pincement du bout de la langue\n\nTamponner le pH de la bouche\n\nL'absence ou la diminution de salive modifie le pH de la bouche et crée des mauvaises odeurs\n\nBain de bouche au bicarbonate 1.4% 3x/j sur bouche propre\nprescription médicale, existe sous plusieurs formes :\n\n- Solution toute prête\n- Bicarome®\n- Poudre (2.8g soit 1 c à c dans un verre d'eau)\n\nSi le patient est sous O2\n\n- Favoriser si possible le port des lunettes à O2 plutôt que le masque\n- Augmenter la fréquence des soins d'hydratation\n- Humidifier la bouche avec les produits aqueux : boisson, eau gélifiée, gel humectant, gel lubrifiant aqueux à usage détourné\nex : lubrifiant pour sonde urinaire (type Gelcat®, KY®...)\n- Si masque indispensable : Ne pas utiliser les corps gras car risque de brûlures",
+   "images": [],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 12,
+   "markdown": "# BOUCHE SALE\n\n- Langue : pâteuse, cartonnée, croûteuse\n- Salive : visqueuse, épaisse\n- Lèvres, muqueuses, gencives : sèches, craquelées, douloureuses\n- Halitose (mauvaise haleine), altération du goût\n\n---\n\n**Nettoyer la bouche**\n\nSoin de bouche d'hygiène\n\n**Nettoyer : déterson de la langue**\n\n- Mâcher de l'ananas frais ou en boite (action de la papaïne enzyme)\n- bain de bouche plusieurs fois / J soit :\n- Coca\n- Eau pétillante\n- Eau oxygénée (1cac dans 1 verre d'eau puis rincer / max pdt 2j)\n\n---\n\n**Ramollir les croûtes pour faciliter leur retrait**\n\n- Vaseline\n- Lansoyl®\n- Beurre\n- Huile alimentaire\n- Gels buccaux humectants\n\nà appliquer pendant 4-5mn sur les dépôts pour ramollir et faciliter leur retrait\n\nattention au risque de fausses routes",
+   "images": [],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 13,
+   "markdown": "6\n\n# Agir sur les mauvaises odeurs\n\nsur prescription 3 à 4 x/j :\n\n- **Bétadine®** bain de bouche\n(1 à 2 c à c, max 4 x/j)\n- **Paroex®** (sans alcool, s'utilise pur)\n- **Flagyl®** en bain de bouche\nsuspension buv. 4% pdt 7j max\n- **Gel de bucca®** ( Pranarom en officine)\n- Huile Essentielle de menthe ou citron\n(15 gouttes dans un verre d'eau)",
+   "images": [],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 14,
+   "markdown": "# BOUCHE MYCOSIQUE\n\n## Germe responsable = candidas albicans\n\n- Sensation de brûlure, modification du goût,\n- Bouche pâteuse, salive visqueuse et épaisse\n- Difficulté à la déglutition\n\n- Stade 1 : langue rouge framboisée, dépapillée (candidose érythémateuse)\n- Stade 2 : dépôt blanchâtre au niveau langue, gencives, joues, palais (candidose pseudo-membraneuse)\n- Stade 3 : langue noire ou villeuse\n\n## Nettoyer la bouche\n\nSoin de bouche d'hygiène après chaque repas afin de:\n\n- Faire les soins thérapeutiques sur une bouche propre et ainsi améliorer leur efficacité\n- Diminuer le risque de prolifération des champignons\n\n## Adapter l'alimentation\n\n- Eviter les aliments et boissons irritantes et acides\n\n## Surveillance de l'efficacité du traitement\n\n- Evaluer la bouche tous les 2 jours\n- Une amélioration doit être observée\n- Si la mycose est toujours présente au bout de 10 j, réévaluer les thérapeutiques et rechercher la possibilité d'un mésusage\n\n## Tamponner le pH de la bouche\n\n- Bain de bouche au bicarbonate de sodium\n- 4X/j après le repas et soin d'hygiène\n- Attendre au moins 20 min avant de boire, manger ou mettre un traitement local",
+   "images": [],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 15,
+   "markdown": "↑\n\nTraitement spécifique de la mycose\n\nFungizone® ou Mycostatine®\n- Suspension buvable\n- 3 à 4 c à c/j pdt 2 à 3 min en BDB puis avaler inconvénients :\n- Donne à la bouche une couleur orange\n- Le goût peut être déplaisant\n- Ne peut être avalé si troubles de la déglutition\n\nLoramyc®\n- Comprimé gingival muco-adhésif à placer sur la gencive au dessus d'une incisive\n- 1cp /J à appliquer pdt 6h : Ne pas avaler!\n\nInconvénients :\n- Patient doit être autonome et capable de remettre son comprimé en place\n- Bouche doit être humide pour une bonne diffusion\n\nDaktarin®\n- Pommade, 3x/j\n\nInconvénients :\n- Interactions médicamenteuses\n- Adapté en fin de vie (bouche ouverte)\n\nTriflucan®\n- Suspension buvable /Gélule/ IV\n- Traitement de la mycose récidivante ou réfractaire\n- A envisager en IV si accès à la bouche impossible ou mauvaise compliance aux soins de bouche\n- 400mg en dose de charge puis 100 a 200mg/j jusqu'à guérison\n\n⚠️ Ne pas oublier de traiter la prothèse dentaire (tremper dans solution antifongique)",
+   "images": [],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 16,
+   "markdown": "# MUCITES\n\n## Q9\n\nInflammation des muqueuses de la bouche ou du système digestif, qui se manifeste par une rougeur, une douleur et des aphtes plus ou moins nombreuses\n\n- Est un effet indésirable possible d'une chimiothérapie ou d'une radiothérapie qui induisent une modification dans le renouvellement de ces cellules épithéliales, ce qui contribue à altérer l'intégrité des muqueuses de la bouche.\n- Définie en 4 grades\n\n## Q8\n\nDiminuer le risque de mucites\n\n- Sucer des glaçons pendant les perfusions est susceptible de diminuer le risque de survenue des mucites\n\n### Adapter l'alimentation et les boissons\n\n- Repas légers et fréquents\n- Privilégier aliments ou boissons à température ambiante ou froides.\n- Proscrire les aliments durs, acides, les épices, l'alcool et le tabac\n- Utilisation d'une paille pour éviter le contact direct des boissons avec les muqueuses lésées.\n- Au stade 4 : alimentation per os impossible\n\nse reporter à la fiche sur la bouche douloureuse",
+   "images": [],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 17,
+   "markdown": "#\n\n# Grade 1\n\nAlimentation normale, douleur, érythème\n\n- Antalgiques palier 1 ou 2\n- Glaces\n- BDB bicarbonate de sodium 1,4 %\n\n# Grade 2\n\nAlimentation solide possible, douleur modérée, érythème, ulcères\n\n- Antalgiques palier 2 ou 3\n- Tamponnement avec sucralfate\n- BDB méthylprednisolone + lidocaine 1 %\n- Lidocaïne 2% en application locale\n\n# Grade 3\n\nAlimentation liquide possible, douleur sévère, ulcères\n\n- Antalgiques palier 3\n- Tamponnement avec sucralfate\n- BDB méthylprednisolone + lidocaine 1 %\n- Lidocaïne 2% en application locale\n- anti-infectieux IV\n- Corticoïdes IV\n- Discussion nutrition artificielle\n\n# Grade 4\n\nMise en jeu pronostic vital, alimentation per os impossible\n\n- Même traitement que le grade 3\n- Augmentation de la fréquence des soins locaux\n- Discussion RCP pour traitement de la douleur et nutrition artificielle",
+   "images": [],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 18,
+   "markdown": "# BOUCHE HÉMORRAGIQUE\n\nSur les lèvres, gencives, muqueuses, langue :\n- Présence de saignements/croûtes\n- +/- lésions\n- Douleur\n\n---\n\n**Nettoyage doux de la bouche**\n- Ne pas utiliser de brosse à dents\n- Utiliser des compresses (au doigt ou autour de la brosse à dents), des bâtonnets coton ou mousse\n- Possibilité de faire des bains de bouche ou gargarismes non alcoolisés\n- Eviter les prothèses\n- Ne pas frotter les croûtes\n- Utiliser les gels humectants pour ramollir les croûtes\n\n---\n\n**Adaptation de l'alimentation et les boissons**\n- Alimentation froide et non irritante, molle\n- Boissons froides non acides\n- Glaçons pour stopper le saignement",
+   "images": [],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 19,
+   "markdown": "3\n\nThérapeutiques permettant de nettoyer la bouche\n\n- Bain de bouche à l'eau oxygénée : 1 c à café dans un verre d'eau\n\nThérapeutiques visant à arrêter le saignement\n\n**Hémostatiques:**\n\n- Acide tranexamique : Exacyl® buvable en bain de bouche (peut être avalé) ou en tamponnement 4X/J\n- Compresses d'alginate : Coalgan® ou Algostéril® à appliquer sur le lieu du saignement\n\n**Vasoconstricteurs:**\n\n- Xylocaïne adrénaliné® bâtonnets en badigeonnage : attention aux fausses routes liées à l'utilisation de la xylocaïne",
+   "images": [],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 20,
+   "markdown": "# BOUCHE DOULOUREUSE\n\n## Evaluation\n- Evaluation de la douleur : localisation et description\n- Evaluation de la bouche : grille OAG\n- Tracer l'évaluation et le ressenti du patient avant et après le soin\n\n## Favoriser la coopération du patient et diminution de l'appréhension\n- Expliquer le déroulé du soin\n- Accompagner verbalement chaque geste pour éviter de le surprendre\n- Lui assurer que le soin sera arrêté en cas de douleur\n\n## Diminuer la sensation douloureuse\n- Faire les soins avec une compresse imbibée d'eau, en tapotant sur les zones sans frotter ou utiliser des bâtonnets doux\n- Toujours favoriser l'autonomie du patient pour une meilleure adhésion au soin, de sorte qu'il le réalise en fonction de ses sensations douloureuses\n- Distraction\n- Hypno-analgésie\n\n## Adapter de l'alimentation et boissons\n- Eviter les ingrédients épicés, acides et durs\n- Privilégier ceux à température ambiante ou froide",
+   "images": [],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 21,
+   "markdown": "Administrer le traitement avant les soins en tenant compte du délai d'action\n\n## A visée anesthésique\n\n- A utiliser à distance des repas : risque de fausse route. Attendre au moins 2h avant la prise alimentaire ou de boisson\n- Xylocaine® Spray 5% en pulvérisation (ne pas appliquer sur le palais en raison de la sensation d'étouffement que le produit procure)\n- Xylocaine visqueuse® 2% gel oral 1cc ou diluée dans 250 ml de d'eau\n\n## A visée avitalgique\n\n- Aspégic® 1gr dans 1 verre d'eau en bain de bouche 3x/j\n- Corticoïdes en bain de bouche à diluer dans 250 ml d'eau (préparation à maintenir au réfrigérateur ≤24 heures)\n- Morphine en bain de bouche",
+   "images": [],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 22,
+   "markdown": "# Bibliographie\n\n- Belloir MN, Riou F. Connaissances et attitudes des soignants à propos des soins de bouche préventifs pour des patients en soins palliatifs. Recherche en soins infirmiers, juin 2014 ; 117 :75-84\n- Belloir MN, Riou F, soin de bouche préventif en soins palliatifs : quelles représentations pour le cadre de santé de proximité, revue francophone de recherche en soins infirmiers, 2005.\n- Collège des acteurs en soins infirmiers SFAP, Recommandations pour la toilette buccale, http://www.sfap.org/rubrique/les-recommandations-sur-la-toilette-buccale, juin 2016\n- Collège des acteurs en soins infirmiers SFAP, L'infirmier(e) et les soins palliatifs, éd Masson, 4ème édition 2009. p152-160\n- Lacoste-Ferre MH, Saffon N., Et al., Les soins de bouche : de l'hygiène de base aux soins spécifiques. Médecine Palliative V10, N° 2, 2011, p.82-88.\n- Cerexhe F, Manuel des soins palliatifs, éd Dunod, 4ème édition, chapitre 51. P. 774-782.\n- AFSOS; référentiels inter régionaux en soins oncologiques de support. Mucites et candidoses. 2015",
+   "images": [],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 23,
+   "markdown": "![img-5.jpeg](img-5.jpeg)",
+   "images": [
+    {
+     "id": "img-5.jpeg",
+     "top_left_x": 13,
+     "top_left_y": 42,
+     "bottom_right_x": 501,
+     "bottom_right_y": 958,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 160,
+    "height": 1021,
+    "width": 518
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  }
+ ],
+ "model": "mistral-ocr-latest",
+ "usage_info": {
+  "pages_processed": 24,
+  "doc_size_bytes": 590107
+ },
+ "document_annotation": null
+}

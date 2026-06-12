@@ -1,0 +1,42 @@
+{
+ "pages": [
+  {
+   "index": 0,
+   "markdown": "Liberté • Égalité • Fraternité\nRÉPUBLIQUE FRANÇAISE\n\n# Ministère de la Santé et de la Protection Sociale\n\n## Direction de l'hospitalisation et de l'organisation des soins\n\nSous-direction de l'organisation du système de soins\nBureau de l'organisation de l'offre régionale\npopulations spécifiques - O2\nPersonne chargée du dossier :\nDr Aude Le Divenah\nTél. : 01 40 56 52 78\nFax : 01 40 56 41 89\nE-Mail : aude.ledivenah@sante.gouv.fr\n\nMonsieur le directeur de l'hospitalisation et de l'organisation des soins\n\nà\n\nMesdames et Messieurs les directeurs d'agences régionales de l'hospitalisation\n(pour diffusion aux établissements)\nMesdames et Messieurs les préfets de région\nDirections régionales des affaires sanitaires et sociales\n(pour information)\nMesdames et Messieurs les préfets de département\nDirections départementales des affaires sanitaires et sociales\n(pour information)\nMessieurs et Mesdames les directeurs\nd'établissements de santé (pour diffusion aux\nservices concernés)\n\nCIRCULAIRE N°DHOS/O2/2004/290 du 25 juin 2004 relative à la diffusion du guide pour l'élaboration du dossier de demande de lits identifiés en soins palliatifs.\nDate d'application : immédiate\nNOR : SANH0430328C (texte non paru au journal officiel)\nGrille de classement : SP 3 311\n\n|  **Résumé** : guide pour l'élaboration du dossier de demande de lits identifiés en soins palliatifs. Le nouveau concept des lits identifiés concerne tous les services ayant une activité importante de soins palliatifs. Il intègre un esprit de mutualisation des compétences et des moyens. Ce guide a pour but d'aider les professionnels de terrain à trouver les modalités d'identification de ces lits en soins palliatifs dans une dynamique domicile-établissement, lorsqu'ils existent dans le cadre de réseaux de santé. Des orientations seront définies pour l'hospitalisation à domicile. Il permet de préciser le service demandeur, son activité et ses besoins et ses compétences, les aménagements relatifs aux soins palliatifs et le projet de lits identifiés.  |\n| --- |\n|  **Mots-clés** : guide pour l'élaboration du dossier de demande de lits identifiés en soins palliatifs, établissements, schéma général de l'offre de soins, réseau de santé, service demandeur, activité, besoins, compétences, aménagements relatifs aux soins palliatifs, projet de lits identifiés, statistiques et activités des établissements (SAE).  |\n|  **Textes de référence** : Circulaire DHOS/02/DGS/SD5D/2002/n°2002/98 du 19 février 2002 relative à l'organisation des soins palliatifs et de l'accompagnement, en application de la loi 99-477 du 9 juin 1999, visant à garantir le droit à l'accès aux soins palliatifs. Guide pour l'élaboration du dossier de demande de lits identifiés en soins palliatifs.  |\n|  **Textes abrogés ou modifiés** : néant  |\n|  **Annexes** : Guide  |",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 719
+   },
+   "tables": [],
+   "hyperlinks": [
+    "mailto:aude.ledivenah%40sante.gouv.fr"
+   ],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 1,
+   "markdown": "Je vous prie de bien vouloir trouver ci-joint le guide pour l'élaboration du dossier en vue d'une demande de lits identifiés « soins palliatifs ».\n\nCe guide répond à la demande des équipes de terrain, des correspondants des Agences régionales de l'hospitalisation sur le dossier « soins palliatifs », et des membres du comité de suivi du programme national de développement des soins palliatifs 2002-2005. Ce document vise à aider les professionnels de terrain et cherche à faciliter l'identification des lits en soins palliatifs dans une dynamique domicile-établissement, et lorsqu'ils existent dans le cadre de réseaux de santé. Ce guide est complémentaire de la circulaire citée en référence pour réaliser le dossier de demande de lits identifiés en soins palliatifs.\n\nJe vous serais reconnaissant de bien vouloir assurer une large diffusion de ce document auprès des établissements publics et privés prenant en charge des malades recevant des soins palliatifs, ainsi qu'à l'ensemble des professionnels concernés : médecins référents, professionnels des secteurs sanitaires et médico-sociaux directement concernés.\n\nDes exemplaires sont à votre disposition en vous adressant au Dr Aude LE DIVENAH. Téléphone : 01 40 56 52 78\n\nCe guide sera également téléchargeable sur le site internet du ministère à l'adresse suivante : http://www.sante.gouv.fr/htm/dossiers/palliatif/index.htm\n\nLe directeur de l'hospitalisation\net de l'organisation des soins\nEdouard COUTY",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 719
+   },
+   "tables": [],
+   "hyperlinks": [
+    "http://www.sante.gouv.fr/htm/dossiers/palliatif/index.htm"
+   ],
+   "header": null,
+   "footer": null
+  }
+ ],
+ "model": "mistral-ocr-latest",
+ "usage_info": {
+  "pages_processed": 2,
+  "doc_size_bytes": 24251
+ },
+ "document_annotation": null
+}

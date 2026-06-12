@@ -1,0 +1,24 @@
+{
+ "pages": [
+  {
+   "index": 0,
+   "markdown": "SFAP\nAnnexe Fiche URGENCE PALLIA\n\nLa fiche URGENCE PALLIA se doit d'être synthétique pour une lecture rapide par les médecins régulateurs ou urgentistes. Cette fiche annexe vous permet de détailler les notions résumées dans la fiche.\n\nDate de rédaction de la fiche URGENCE PALLIA à laquelle cette fiche annexe se rapporte :\nSi différente, date de rédaction de cette fiche annexe :\nNom du rédacteur :\nStatut du rédacteur :\n\nCONCERNANT CE PATIENT : ☐ M. ☐ Mme Nom :\nPrénom : Né(e) le :\nPrécisions concernant la situation décrite dans la fiche URGENCE PALLIA :\n\nVersion 2017 06",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  }
+ ],
+ "model": "mistral-ocr-latest",
+ "usage_info": {
+  "pages_processed": 1,
+  "doc_size_bytes": 79219
+ },
+ "document_annotation": null
+}

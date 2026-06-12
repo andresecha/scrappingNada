@@ -1,0 +1,7 @@
+Loi Léonetti n°2005-370
+
+# ORGANIGRAMME D'AIDE À L'APPLICATION DE LA LOI LEONETTI EN GÉRIATRIE
+
+![img-0.jpeg](img-0.jpeg)
+
+Poursuite ou mise en œuvre de SOINS PALLIATIFS et d'ACCOMPAGNEMENT

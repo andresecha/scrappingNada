@@ -1,0 +1,24 @@
+{
+ "pages": [
+  {
+   "index": 0,
+   "markdown": "UNIVERSITY OF\nSt Andrews\n\n# Outil d'indicateurs de soins palliatifs et de support (SPICT-FR)\n\nLe SPICT-FR est utilisé pour identifier les personnes dont la santé est en voie de détérioration. Évaluez leurs besoins en termes de soins palliatifs et de support. Planifiez leurs soins.\n\n## Cherchez des indicateurs généraux de santé précaire ou en voie de détérioration.\n\n- Hospitalisation(s) non programmée(s)\n- Echelle de performance médiocre ou en voie de détérioration, avec réversibilité limitée (ex. la personne reste au lit ou au fauteuil plus de la moitié du temps de veille).\n- Dépend d'autrui pour les soins en raison de problèmes de santé physique et/ou mentale qui se majorent. Davantage d'aide et de soutien sont nécessaires pour le proche aidant.\n- Perte de poids progressive ; insuffisance pondérale persistante ; faible masse.\n- Symptômes persistants malgré le traitement optimal des maladies sous-jacentes.\n- La personne (ou sa famille) demande des soins palliatifs ; elle choisit de réduire, d'arrêter ou de ne pas commencer un traitement ; ou elle souhaite prioriser la qualité de vie.\n\n## Cherchez des indicateurs cliniques d'une ou plusieurs maladies limitant l'espérance de vie.\n\n|  Cancer | Maladie cardiaque / vasculaire | Maladie rénale  |\n| --- | --- | --- |\n|  L'état fonctionnel se détériore du fait d'un cancer progressif. | Insuffisance cardiaque ou maladie coronarienne étendue et non traitable, avec essoufflement ou douleur thoracique survenant au repos, ou pour un effort minime. | Insuffisance rénale chronique au stade 4 ou 5 (DFG < 30 ml/min) avec détérioration de la santé.  |\n|  Trop fragile pour le traitement spécifique du cancer ; l'objectif du traitement est le contrôle des symptômes. | Maladie vasculaire périphérique grave et inopérable. | Insuffisance rénale compliquant d'autres pathologies limitant l'espérance de vie, ou compliquant certains traitements.  |\n|  Démence / fragilité | Maladie respiratoire | Arrêt ou non mise en œuvre de la dialyse.  |\n|  Incapacité à s'habiller, marcher ou manger sans aide. | Insuffisance respiratoire chronique grave, avec essoufflement au repos ou pour un effort minime entre des décompensations aiguës. |   |\n|  La personne mange moins et boit moins ; difficultés à avaler. | Hypoxie persistante, nécessitant une oxygénothérapie au long cours. |   |\n|  Incontinence urinaire et fécale. | A eu besoin de ventilation pour une insuffisance respiratoire, ou la ventilation est contre-indiquée. |   |\n|  N'est plus capable de communiquer en parlant ; peu d'interactions sociales. |  |   |\n|  Chutes fréquentes ; fracture du fémur. |  |   |\n|  Épisodes fébriles récurrents ou infections ; pneumopathie d'inhalation. |  |   |\n|  Maladie neurologique | Autres maladies | Maladie du foie  |\n|  Détérioration progressive des fonctions physiques et/ou cognitives malgré une thérapie optimale. | Personnes dont l'état de santé se détériore, ou risquant de décéder, avec d'autres maladies ou complications qui ne sont pas réversibles ; les traitements disponibles auront des résultats médiocres. | Cirrhose avec au moins une complication au cours de l'année passée : • ascite résistante aux diurétiques • encéphalopathie hépatique • syndrome hépatorenal • péritonite bactérienne • hémorragies récurrentes de varices oesophagiennes  |\n|  Problèmes d'élocution avec difficulté progressive pour communiquer et/ou avaler. |  | Transplantation hépatique impossible.  |\n|  Pneumopathie d'inhalation récurrente ; essoufflement ou insuffisance respiratoire. |  |   |\n|  Paralysie persistant après un accident vasculaire cérébral, avec perte fonctionnelle importante et handicap permanent. |  |   |\n\n## Ré-évaluez la prise en charge actuelle, et discutez de la planification des soins.\n\n- Passez en revue les traitements actuels pour que la personne reçoive des soins optimaux ; réduisez la polymédication.\n- Envisagez une consultation spécialisée si les symptômes ou les besoins sont complexes et difficiles à gérer.\n- Mettez-vous d'accord sur la planification des soins actuels et futurs avec la personne et sa famille. Soutenez les proches-aidants.\n- Planifiez à l'avance et précocement si la perte de capacité décisionnelle est probable.\n- Consignez, communiquez et coordonnez le plan de soin.",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  }
+ ],
+ "model": "mistral-ocr-latest",
+ "usage_info": {
+  "pages_processed": 1,
+  "doc_size_bytes": 252816
+ },
+ "document_annotation": null
+}

@@ -1,0 +1,38 @@
+{
+ "pages": [
+  {
+   "index": 0,
+   "markdown": "|  Logo Hôpital | Fiche de SURVEILLANCE de PCA de MORPHINE  |\n| --- | --- |\n|  Étiquette ou Nom Prénom Date de naissance | Service :  |\n\n|  PARAMÈTRES DE REMPLISSAGE : Type de Pompe : ___________________________ N° : ___________________________ Concentration : ___________________________ mg/ml Voie d'administration : ☐ SC ☐ IV Mettre dans la cassette : morphine : ___________________________ amp. de ___________________________ mg ___________________________ amp. de ___________________________ mg Sérum physiologique : ___________________________ ml  |   |   |   |   |   |   |\n| --- | --- | --- | --- | --- | --- | --- |\n|   | J1 : | J2 : | J3 : | J4 : | J5 : | J6 :  |\n|  Débit Continu |  |  |  |  |  |   |\n|  Bolus en mg |  |  |  |  |  |   |\n|  Nbre bolus/h |  |  |  |  |  |   |\n|  Période réfractaire |  |  |  |  |  |   |\n|  EVA/EN/EVS |  |  |  |  |  |   |\n|  Sédation (Rudkin voir verso) |  |  |  |  |  |   |\n|  FR |  |  |  |  |  |   |\n|  Nbre Bolus reçus / 24h |  |  |  |  |  |   |\n|  Nbre Bolus demandés / 24h |  |  |  |  |  |   |\n|  Morphine reçue |  |  |  |  |  |   |\n|  Volume résiduel en ml |  |  |  |  |  |   |\n|  Heure de remise à zéro du compteur bolus Signature IDE |  |  |  |  |  |   |\n|  Heure de verrouillage Signature IDE |  |  |  |  |  |   |\n|  Heure changement : |  |  |  |  |  |   |\n|  Programmation |  |  |  |  |  |   |\n|  Réservoir |  |  |  |  |  |   |\n|  Tubulure |  |  |  |  |  |   |\n|  Piles |  |  |  |  |  |   |\n\nExtrait des recommandations du groupe de travail \"Pôle Qualité\" de la S.F.A.P.<br/>pour l'administration de morphine par PCA.<br/>Février 2006\n\nSociété Française d'Accompagnement et de Soins Palliatifs<br/>106 avenue Emile Zola • 75015 Paris • www.sfap.org",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 1,
+   "markdown": "# CONSIGNES DE SURVEILLANCE\n\n|  **DOULEUR** Échelles d'autoévaluation EVA/EN de 0 à 10 EVS de 0 à 4 Pas de douleur...0 Douleur légère...1 Douleur modérée...2 Douleur intense...3 Douleur très intense...4 | **SÉDATION** Patient éveillé-orienté...1 Somnolent...2 Yeux fermés répondant à l'appel...3 Yeux fermés répondant à une stimulation tactile légère (traction lobe oreille)...4 Yeux fermés ne répondant pas à une stimulation tactile légère...5 À partir du score 2, surveiller la fréquence respiratoire. | **SURDOSAGE** Si score de sédation >2 et FR<10 : appel du médecin. Si score de sédation >3 et FR<8 : appel du médecin et préparer une seringue de naloxone : 1 ampoule de 0,4 mg dans 1 ml + 9 ml de sérum physiologique. Réaliser la titration de naloxone : On injecte 1 ml toutes les 2 mn, soit 0,04 mg, jusqu'à récupération d'une fréquence respiratoire supérieure à 10/mn. Puis perfusion dose titration dans 250 ml sur 3 à 4 heures (Cf. Vidal)  |\n| --- | --- | --- |\n\n# CONSIGNES DE MAINTENANCE\n\n## AVANT TOUTE MANIPULATION, ARRÊTER LA POMPE :\n\n**POMPE LEGACY :**\nMaintenir marche/arrêt enfoncée jusqu'à l'apparition des trois traits, puis du mot \"arrêt\" à l'écran, idem pour la remise en route (disparition des trois traits ; puis apparition du mot \"marche\").\n\n**POMPE ABBOTT :**\nBoutons : FIN et DÉBUT.\n\n**PILES** : à changer toutes les 72 h.<br/>\n**NB** : le fait de remplacer les piles ne déprogramme pas la pompe, si celle-ci est bien en position arrêt.\n\n**TUBULURES** : s'assurer qu'il n'y a pas d'obstruction (coude, clamps).\n\n**POINT DE PONCTION** : à changer au moindre doute : érythème, induration, œdème, mauvaise diffusion du produit. S'il n'y a pas de problème local, on peut changer tous les 3 jours pour l'administration par voie SC (selon les protocoles propres à chaque institution, la durée peut aller jusqu'à 10 jours). Pour la voie IV, suivre les protocoles du CLIN.\n\n**SURVEILLANCE DU VOLUME RÉSIDUEL DE MORPHINE DANS LA CASSETTE** : affiché en millilitre à l'écran. Si il est bas, changer rapidement de réservoir.",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  }
+ ],
+ "model": "mistral-ocr-latest",
+ "usage_info": {
+  "pages_processed": 2,
+  "doc_size_bytes": 71599
+ },
+ "document_annotation": null
+}

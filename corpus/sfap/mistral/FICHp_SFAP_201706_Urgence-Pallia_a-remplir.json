@@ -1,0 +1,24 @@
+{
+ "pages": [
+  {
+   "index": 0,
+   "markdown": "SFAP\n\n# Fiche URGENCE PALLIA\n\nConcernant une personne en situation palliative ☐ ou palliative terminale ☐\n\nFiche destinée à informer un médecin intervenant lors d'une situation d'urgence. Celui-ci reste autonome dans ses décisions.\n\n|  RÉDACTEUR Nom : |   |   |   | Statut du rédacteur :  |   |   |\n| --- | --- | --- | --- | --- | --- | --- |\n|  Téléphone : |   |   |   | ou tampon :  |   |   |\n|  Fiche rédigée le :  |   |   |   |   |   |   |\n|  PATIENT ☐ M. ☐ Mme NOM : |   |   |   | Prénom :  |   |   |\n|  Rue : |   |   |   | Né(e) le :  |   |   |\n|  CP : Ville : |   |   |   | Téléphone :  |   |   |\n|  N° SS : Accord du patient pour la transmission des informations ☐ Oui ☐ Non ☐ Impossible  |   |   |   |   |   |   |\n|  Médecin traitant : |   |   | Joignable la nuit ☐ Oui ☐ Non ☐ NA¹ Tél :  |   |   |   |\n|  Médecin hospitalier référent : |   |   |   | Tél :  |   |   |\n|  Service hospitalier référent : |   |   |   | Tél :  |   |   |\n|  Lit de repli possible² : |   |   |   | Tél :  |   |   |\n|  Suivi par HAD : ☐ Oui ☐ Non ☐ NA |   |   |   | Tél :  |   |   |\n|  Suivi par EMSP : ☐ Oui ☐ Non ☐ NA |   |   |   | Tél :  |   |   |\n|  Suivi par réseau : ☐ Oui ☐ Non ☐ NA |   |   |   | Tél :  |   |   |\n|  Autres intervenants à domicile : (SSIAD, IDE libérale...) avec leur(s) numéro(s) de téléphone |   |   |   |   |   |   |\n|  Pathologie principale et diagnostics associés : |   |   |   |   |   |   |\n|  Le patient connaît-il son diagnostic ? ☐ Oui ☐ Non ☐ En partie ☐ NA Son pronostic ? ☐ Oui ☐ Non ☐ En partie ☐ NA L'entourage connaît-il le diagnostic ? ☐ Oui ☐ Non ☐ En partie ☐ NA Le pronostic ? ☐ Oui ☐ Non ☐ En partie ☐ NA Réflexion éthique collégiale sur l'orientation des thérapeutiques : ☐ Oui ☐ Non ☐ En partie ☐ NA  |   |   |   |   |   |   |\n|  Projet thérapeutique : |   |   |   |   |   |   |\n|  Symptômes et risques possibles : si extrême, l'écrire en majuscules |   | ☐ Douleur ☐ Dyspnée ☐ Vomissement ☐ Encombrement ☐ Anxiété majeure ☐ Agitation ☐ Convulsions ☐ Occlusion ☐ Autres (à préciser dans cette zone →)  |   |   |   |   |\n|  Produits disponibles au domicile : Prescriptions anticipées : ☐ Oui ☐ Non ☐ NA |   |   |   |   |   |   |\n|  DÉMARCHE PRÉVUE ☐ Avec accord patient le ☐ Projet d'équipe si accord patient impossible  |   |   |   |   |   |   |\n|  Hospitalisation : ☐ Souhaitée si aggravation ☐ Envisageable ☐ Refusée autant que possible ☐ NA  |   |   |   |   |   |   |\n|  Soins de confort exclusifs : ☐ Oui ☐ Non ☐ NA |   |   |   | Décès à domicile : ☐ Oui ☐ Non ☐ NA  |   |   |\n|  Réanimation en cas d'arrêt cardio-respiratoire : ☐ Oui ☐ Non ☐ NA |   |   |   | Massage cardiaque : ☐ Oui ☐ Non ☐ NA  |   |   |\n|  Ventilation non invasive : ☐ Oui ☐ Non ☐ NA |   |   |   | Intubation : ☐ Oui ☐ Non ☐ NA  |   |   |\n|  Usage d'amines vaso-actives : ☐ Oui ☐ Non ☐ NA |   |   |   | Trachéotomie : ☐ Oui ☐ Non ☐ NA  |   |   |\n|  Sédation en cas de détresse aigüe avec pronostic vital engagé : ☐ Oui ☐ Non ☐ NA |   |   |   | Remplissage : ☐ Oui ☐ Non ☐ NA  |   |   |\n|  Directives anticipées ☐ Oui ☐ Non ☐ NA Rédigées le ☐ Copie dans le DMP  |   |   |   |   |   |   |\n|  Personne de confiance |   |   | Lien : |   | Tél :  |   |\n|  Où trouver ces documents ?  |   |   |   |   |   |   |\n|  Autre personne à prévenir |   |   | Lien : |   | Tél :  |   |\n\n1) NA = Non Applicable ou inconnu\n\n2) Validé au préalable avec le service concerné\n\nVersion fiche 2017-06",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 719
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  }
+ ],
+ "model": "mistral-ocr-latest",
+ "usage_info": {
+  "pages_processed": 1,
+  "doc_size_bytes": 441120
+ },
+ "document_annotation": null
+}

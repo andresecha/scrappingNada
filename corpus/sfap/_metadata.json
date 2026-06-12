@@ -1,0 +1,906 @@
+[
+ {
+  "source": "SFAP",
+  "title": "Argumentaire AFSSAPS 2002/10 ; Utilisation des médicaments hors antalgiques(545,88 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/ARGU_AFSSAPS_200210_Utilisation-medicaments.pdf",
+  "file": "ARGU_AFSSAPS_200210_Utilisation-medicaments.pdf",
+  "pages": 107,
+  "chars": 291996
+ },
+ {
+  "source": "SFAP",
+  "title": "LISP – Argumentaires et problématiques - 2012(595,02 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/ARG_GT-LISP_2012_SFAP_LISP-argumentaire.pdf",
+  "file": "ARG_GT-LISP_2012_SFAP_LISP-argumentaire.pdf",
+  "pages": 32,
+  "chars": 65423
+ },
+ {
+  "source": "SFAP",
+  "title": "Article G.Cuchet - 2015 ; La mort annoncée des baby boomers, un possible tournant anthropologique(97,33 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/ART_Cuchet_2015_Argument_Mort.pdf",
+  "file": "ART_Cuchet_2015_Argument_Mort.pdf",
+  "pages": 14,
+  "chars": 31225
+ },
+ {
+  "source": "SFAP",
+  "title": "IMPaCCT - Recommandations pour les soins palliatifs pédiatriques en Europe - 2007(215,24 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/ART_EAPC_200706_EurJPalliatCare_Reco_SPP_Europe_Fr.pdf",
+  "file": "ART_EAPC_200706_EurJPalliatCare_Reco_SPP_Europe_Fr.pdf",
+  "pages": 8,
+  "chars": 29915
+ },
+ {
+  "source": "SFAP",
+  "title": "Présentation du recueil Psychologie en soins palliatifs – 12 fiches pour comprendre, 2021(114,91 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/ART_InPress_2021_Psy-SP.pdf",
+  "file": "ART_InPress_2021_Psy-SP.pdf",
+  "pages": 1,
+  "chars": 2704
+ },
+ {
+  "source": "SFAP",
+  "title": "Présentation du recueil Place du psychologue et complexités en soins palliatifs – 12 fiches pour comprendre, 2022(241,83 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/ART_InPress_2022_Place-psy-SP.pdf",
+  "file": "ART_InPress_2022_Place-psy-SP.pdf",
+  "pages": 1,
+  "chars": 2612
+ },
+ {
+  "source": "SFAP",
+  "title": "Article J.Jouquan 2002/02 ; Pédagogie Médicale ; formation médicale initiale(125,81 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/ART_Jouquan_200202_PedagogieMedicale_Evaluation-apprentissage.pdf",
+  "file": "ART_Jouquan_200202_PedagogieMedicale_Evaluation-apprentissage.pdf",
+  "pages": 15,
+  "chars": 69839
+ },
+ {
+  "source": "SFAP",
+  "title": "Article P Poulain 2014/06 ; Mise au point sur l'utilisation pratique de la méthadone dans le cadre des douleurs en Oncologie(463,08 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/ART_Poulain_201406_Douleurs_Recommandations-methadone.pdf",
+  "file": "ART_Poulain_201406_Douleurs_Recommandations-methadone.pdf",
+  "pages": 15,
+  "chars": 48872
+ },
+ {
+  "source": "SFAP",
+  "title": "Article Médecine Palliative - ML Viallard - 2010 ; Indication d'une sédation en phase terminale ou en fin de vie chez l'enfant ; synthèse de littérature(160,06 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/ART_Viallard_201001_Medecinepalliative_Sedation-pediatrique-litterature.pdf",
+  "file": "ART_Viallard_201001_Medecinepalliative_Sedation-pediatrique-litterature.pdf",
+  "pages": 7,
+  "chars": 38529
+ },
+ {
+  "source": "SFAP",
+  "title": "Article Médecine Palliative ; ML Viallard - 2010 ; Modalités pratiques d'une sédation en phase terminale ou en fin de vie en Pédiatrie(300,73 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/ART_Viallard_201001_Medecinepalliative_Sedation-pediatrique-modalites-1.pdf",
+  "file": "ART_Viallard_201001_Medecinepalliative_Sedation-pediatrique-modalites-1.pdf",
+  "pages": 11,
+  "chars": 55773
+ },
+ {
+  "source": "SFAP",
+  "title": "Plaquette Soins de bouche(576,28 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/BRO_CNASI_SFAP_Soin-bouche.pdf",
+  "file": "BRO_CNASI_SFAP_Soin-bouche.pdf",
+  "pages": 24,
+  "chars": 18583
+ },
+ {
+  "source": "SFAP",
+  "title": "Faire face à une demande d’euthanasie – 2004(314,37 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/BRO_GT-SFAP_200410_Guide-face-demande-euthanasie.pdf",
+  "file": "BRO_GT-SFAP_200410_Guide-face-demande-euthanasie.pdf",
+  "pages": 25,
+  "chars": 67420
+ },
+ {
+  "source": "SFAP",
+  "title": "Les soins palliatifs - 10 questions pour en savoir plus - Questionnaire(601,54 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/COM_SFAP_201505_Quizz-questions.pdf",
+  "file": "COM_SFAP_201505_Quizz-questions.pdf",
+  "pages": 2,
+  "chars": 1634
+ },
+ {
+  "source": "SFAP",
+  "title": "Les soins palliatifs - 10 questions pour en savoir plus - Réponses(715,21 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/COM_SFAP_201505_Quizz-reponses.pdf",
+  "file": "COM_SFAP_201505_Quizz-reponses.pdf",
+  "pages": 2,
+  "chars": 9357
+ },
+ {
+  "source": "SFAP",
+  "title": "Analgésie intrathécale - Congrès 2021(2,98 Mo)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/CONF_Abesse_202109_SFAP_Analgesie-intrathecale.pdf",
+  "file": "CONF_Abesse_202109_SFAP_Analgesie-intrathecale.pdf",
+  "pages": 33,
+  "chars": 11995
+ },
+ {
+  "source": "SFAP",
+  "title": "Présentation orale - HP Godeau - 2018/05 ; Faire face au sentiment d'impuissance(1,52 Mo)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/CONF_Godeau_201805_SFAP_Sentiment-impuissance.pdf",
+  "file": "CONF_Godeau_201805_SFAP_Sentiment-impuissance.pdf",
+  "pages": 28,
+  "chars": 14552
+ },
+ {
+  "source": "SFAP",
+  "title": "Présentation orale - JM.Gomas - 2016/03 ; Fiche-DECLIC, Décryptage clinique des cris(303,27 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/CONF_Gomas_201603_Fiche-DECLIC.pdf",
+  "file": "CONF_Gomas_201603_Fiche-DECLIC.pdf",
+  "pages": 28,
+  "chars": 12326
+ },
+ {
+  "source": "SFAP",
+  "title": "Echelle de vigilance-agitation de Richmond(97,04 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/EVAL_Chanques_201705_AnnFrAnesthesieReanimation_Echelle-RASS.pdf",
+  "file": "EVAL_Chanques_201705_AnnFrAnesthesieReanimation_Echelle-RASS.pdf",
+  "pages": 2,
+  "chars": 3777
+ },
+ {
+  "source": "SFAP",
+  "title": "SEDAPALL – Document détaillé – 2017(233,94 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/EVAL_Devalois_201705_SFAP_v01_Sedapall-detail.pdf",
+  "file": "EVAL_Devalois_201705_SFAP_v01_Sedapall-detail.pdf",
+  "pages": 6,
+  "chars": 12084
+ },
+ {
+  "source": "SFAP",
+  "title": "Echelle Algoplus(59,78 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/EVAL_Doloplus_201711_Echelle-Algoplus.pdf",
+  "file": "EVAL_Doloplus_201711_Echelle-Algoplus.pdf",
+  "pages": 2,
+  "chars": 3690
+ },
+ {
+  "source": "SFAP",
+  "title": "Echelle Doloplus(15,54 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/EVAL_Doloplus_201811_Echelle-DOLOPLUS.pdf",
+  "file": "EVAL_Doloplus_201811_Echelle-DOLOPLUS.pdf",
+  "pages": 1,
+  "chars": 5742
+ },
+ {
+  "source": "SFAP",
+  "title": "Grille d’évaluation qualitative de la prise en charge en soins palliatifs dans un service pourvu de LISP(273,20 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/EVAL_SFAP_201706_Eval-LISP.pdf",
+  "file": "EVAL_SFAP_201706_Eval-LISP.pdf",
+  "pages": 5,
+  "chars": 9977
+ },
+ {
+  "source": "SFAP",
+  "title": "SEDAPALL – Flyer - 2018(295,11 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/EVAL_SFAP_201902_Sedapall.pdf",
+  "file": "EVAL_SFAP_201902_Sedapall.pdf",
+  "pages": 2,
+  "chars": 2899
+ },
+ {
+  "source": "SFAP",
+  "title": "Evaluation comportementale de la douleur chez la personne âgée (ECPA)(29,96 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/EVAL_SFETD_201811_Echelle-ECPA.pdf",
+  "file": "EVAL_SFETD_201811_Echelle-ECPA.pdf",
+  "pages": 2,
+  "chars": 3814
+ },
+ {
+  "source": "SFAP",
+  "title": "Echelle FLACC modifiée pour les enfants polyhandicapés - en français(16,69 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/EVAL_Universite-Michigan_2006_Echelle-FLACC.pdf",
+  "file": "EVAL_Universite-Michigan_2006_Echelle-FLACC.pdf",
+  "pages": 3,
+  "chars": 5222
+ },
+ {
+  "source": "SFAP",
+  "title": "Cellule d'animation régionales de soins palliatifs - DGOS - 2022(355,43 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHp_DGOS_202204_Cellule-animation-regionale-SP.pdf",
+  "file": "FICHp_DGOS_202204_Cellule-animation-regionale-SP.pdf",
+  "pages": 4,
+  "chars": 3220
+ },
+ {
+  "source": "SFAP",
+  "title": "Gériatrie - Fiche pratique SFAP/SFGG - 2012/01 ; Il va mourir de faim, il va mourir de soif : que répondre ?(96,36 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHp_SFAP-SFGG_200706_SFAP_SP-Geriatrie-Nutrition_rev_201201.pdf",
+  "file": "FICHp_SFAP-SFGG_200706_SFAP_SP-Geriatrie-Nutrition_rev_201201.pdf",
+  "pages": 3,
+  "chars": 12356
+ },
+ {
+  "source": "SFAP",
+  "title": "Gériatrie - Fiche pratique SFAP/SFGG - 2007/06 : Réévaluation de l'indication d'une gastrostomie percutanée endoscopique(37,91 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHp_SFAP-SFGG_200706_SFAP_SP-Geriatrie-Reevaluation-GPE.pdf",
+  "file": "FICHp_SFAP-SFGG_200706_SFAP_SP-Geriatrie-Reevaluation-GPE.pdf",
+  "pages": 4,
+  "chars": 13814
+ },
+ {
+  "source": "SFAP",
+  "title": "Gériatrie - Fiche pratique SFAP/SFGG - 2007/06 : Le refus alimentaire chez la personne agée en fin de vie(25,16 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHp_SFAP-SFGG_200706_SFAP_SP-Geriatrie-Refus-alimentaire.pdf",
+  "file": "FICHp_SFAP-SFGG_200706_SFAP_SP-Geriatrie-Refus-alimentaire.pdf",
+  "pages": 3,
+  "chars": 9960
+ },
+ {
+  "source": "SFAP",
+  "title": "Gériatrie - Fiche pratique SFAP/SFGG - 2007/06 ; Sommaire des fiches(43,73 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHp_SFAP-SFGG_200706_SFAP_SP-Geriatrie-Sommaire.pdf",
+  "file": "FICHp_SFAP-SFGG_200706_SFAP_SP-Geriatrie-Sommaire.pdf",
+  "pages": 1,
+  "chars": 2339
+ },
+ {
+  "source": "SFAP",
+  "title": "Gériatrie - Fiche pratique SFAP/SFGG - 2007/06 ; Troubles de la déglutition chez le sujte âgé en situation palliative(48,44 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHp_SFAP-SFGG_200706_SFAP_SP-Geriatrie-Troubles-deglutition.pdf",
+  "file": "FICHp_SFAP-SFGG_200706_SFAP_SP-Geriatrie-Troubles-deglutition.pdf",
+  "pages": 4,
+  "chars": 14386
+ },
+ {
+  "source": "SFAP",
+  "title": "Annexe de la Fiche Urgence Pallia(77,36 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHp_SFAP_201706_Urgence-Pallia_annexe.pdf",
+  "file": "FICHp_SFAP_201706_Urgence-Pallia_annexe.pdf",
+  "pages": 1,
+  "chars": 725
+ },
+ {
+  "source": "SFAP",
+  "title": "Fiche Urgence Pallia avec annexe(190,07 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHp_SFAP_201706_Urgence-Pallia_fiche-et-annexe.pdf",
+  "file": "FICHp_SFAP_201706_Urgence-Pallia_fiche-et-annexe.pdf",
+  "pages": 2,
+  "chars": 3238
+ },
+ {
+  "source": "SFAP",
+  "title": "Fiche Urgence Pallia sans annexe(170,25 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHp_SFAP_201706_Urgence-Pallia_fiche.pdf",
+  "file": "FICHp_SFAP_201706_Urgence-Pallia_fiche.pdf",
+  "pages": 1,
+  "chars": 2508
+ },
+ {
+  "source": "SFAP",
+  "title": "Fiche repère SFAP- 2016 ; JM Gomas ; Fiche DECLIC, Décryptage des cris(102,14 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHr_Gomas_2015_SFAP_v16_Fiche-DECLIC.pdf",
+  "file": "FICHr_Gomas_2015_SFAP_v16_Fiche-DECLIC.pdf",
+  "pages": 2,
+  "chars": 6676
+ },
+ {
+  "source": "SFAP",
+  "title": "Fiche repère SFAP/CHUGA- Kantcheff 2016/10 ; Table pratique d'équiantalgie des opioides forts(183,84 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHr_Kantcheff_201610_SFAP_Equiantalgie-opioides.pdf",
+  "file": "FICHr_Kantcheff_201610_SFAP_Equiantalgie-opioides.pdf",
+  "pages": 2,
+  "chars": 9067
+ },
+ {
+  "source": "SFAP",
+  "title": "Gériatrie - Fiche repère SFAP/SFGG  - Fiche F, 2011 : Abstention thérapeutique chez un patient en état d'inconscience(14,37 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHr_SFAP-SFGG_2010_SFAP_Geriatrie-Abstention-therapeutique_Fiche-F.pdf",
+  "file": "FICHr_SFAP-SFGG_2010_SFAP_Geriatrie-Abstention-therapeutique_Fiche-F.pdf",
+  "pages": 2,
+  "chars": 3471
+ },
+ {
+  "source": "SFAP",
+  "title": "Gériatrie - Fiche repère SFAP/SFGG  - Fiche A, 2011 : Outil d'aide au questionnement éthique face à une situation gériatrique relevant de la Loi Leonetti ; prévention de l'obstination déraisonnable en gériatrie(26,91 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHr_SFAP-SFGG_2011_SFAP_Application-Loi-2005-Geriatrie_FicheA.pdf",
+  "file": "FICHr_SFAP-SFGG_2011_SFAP_Application-Loi-2005-Geriatrie_FicheA.pdf",
+  "pages": 2,
+  "chars": 6218
+ },
+ {
+  "source": "SFAP",
+  "title": "Gériatrie - Fiche repère SFAP/SFGG  - Fiche B, 2011 : Outil d'aide au questionnement éthique face à une situation gériatrique relevant de la Loi Leonetti ; Refus de traitement en situation de maladie grave incurable en phase avancée ou terminale(12,75 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHr_SFAP-SFGG_2011_SFAP_Application-Loi-2005-Geriatrie_FicheB.pdf",
+  "file": "FICHr_SFAP-SFGG_2011_SFAP_Application-Loi-2005-Geriatrie_FicheB.pdf",
+  "pages": 2,
+  "chars": 2736
+ },
+ {
+  "source": "SFAP",
+  "title": "Gériatrie - Fiche repère SFAP/SFGG  - Fiche C, 2011 : Outil d'aide au questionnement éthique face à une situation gériatrique relevant de la Loi Leonetti ; Refus de traitement maintenant artificiellement la vie(12,93 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHr_SFAP-SFGG_2011_SFAP_Application-Loi-2005-Geriatrie_FicheC.pdf",
+  "file": "FICHr_SFAP-SFGG_2011_SFAP_Application-Loi-2005-Geriatrie_FicheC.pdf",
+  "pages": 2,
+  "chars": 2934
+ },
+ {
+  "source": "SFAP",
+  "title": "Gériatrie - Fiche repère SFAP/SFGG  - Fiche D, 2011 : Outil d'aide au questionnement éthique face à une situation gériatrique relevant de la Loi Leonetti ; Refus de traitement d'un patient capable d'exprimer sa volonté(14,78 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHr_SFAP-SFGG_2011_SFAP_Application-Loi-2005-Geriatrie_FicheD.pdf",
+  "file": "FICHr_SFAP-SFGG_2011_SFAP_Application-Loi-2005-Geriatrie_FicheD.pdf",
+  "pages": 2,
+  "chars": 3922
+ },
+ {
+  "source": "SFAP",
+  "title": "Gériatrie - Fiche repère SFAP/SFGG  - Fiche E, 2011 : Outil d'aide au questionnement éthique face à une situation gériatrique relevant de la Loi Leonetti ; Abstention thérapeutique chez un patient conscient(14,36 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHr_SFAP-SFGG_2011_SFAP_Application-Loi-2005-Geriatrie_FicheE.pdf",
+  "file": "FICHr_SFAP-SFGG_2011_SFAP_Application-Loi-2005-Geriatrie_FicheE.pdf",
+  "pages": 2,
+  "chars": 3630
+ },
+ {
+  "source": "SFAP",
+  "title": "Gériatrie - Fiche repère SFAP/SFGG - 2011 : Outil d'aide au questionnement éthique face à une situation gériatrique relevant de la Loi Leonetti ; Organigramme d'aide à l'application de la Loi Leonetti en Gériatrie(42,79 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHr_SFAP-SFGG_2011_SFAP_Application-Loi-2005-Geriatrie_Organigramme.pdf",
+  "file": "FICHr_SFAP-SFGG_2011_SFAP_Application-Loi-2005-Geriatrie_Organigramme.pdf",
+  "pages": 1,
+  "chars": 2093
+ },
+ {
+  "source": "SFAP",
+  "title": "Gériatrie - Fiche repère SFAP/SFGG  - 2010/2011 : Outil d'aide au questionnement éthique face à une situation gériatrique relevant de la Loi Leonetti ; Sommaire des fiches(40,30 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHr_SFAP-SFGG_2011_SFAP_Application-Loi-2005-Geriatrie_Sommaire.pdf",
+  "file": "FICHr_SFAP-SFGG_2011_SFAP_Application-Loi-2005-Geriatrie_Sommaire.pdf",
+  "pages": 2,
+  "chars": 6007
+ },
+ {
+  "source": "SFAP",
+  "title": "Fiche repère SFAP 2012/01 ; Recommandation pour participer à un travail de recherche(105,40 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHr_SFAP_201201_Participation-recherche.pdf",
+  "file": "FICHr_SFAP_201201_Participation-recherche.pdf",
+  "pages": 2,
+  "chars": 6393
+ },
+ {
+  "source": "SFAP",
+  "title": "Guide d’utilisation personnalisable de la Fiche Urgence Pallia(68,18 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHr_SFAP_201704_Guide-Urgence-Pallia.pdf",
+  "file": "FICHr_SFAP_201704_Guide-Urgence-Pallia.pdf",
+  "pages": 1,
+  "chars": 4261
+ },
+ {
+  "source": "SFAP",
+  "title": "Evaluation du pronostic vital engagé à court terme – Fiche repère 2017(248,86 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHr_SFAP_201705_SPCMJD_Eval-pronostic-vital-court-terme.pdf",
+  "file": "FICHr_SFAP_201705_SPCMJD_Eval-pronostic-vital-court-terme.pdf",
+  "pages": 4,
+  "chars": 9671
+ },
+ {
+  "source": "SFAP",
+  "title": "Evaluation du caractère réfractaire de la souffrance – Fiche repère 2017(155,61 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHr_SFAP_201705_SPCMJD_Eval-souffrance-refractaire.pdf",
+  "file": "FICHr_SFAP_201705_SPCMJD_Eval-souffrance-refractaire.pdf",
+  "pages": 8,
+  "chars": 23217
+ },
+ {
+  "source": "SFAP",
+  "title": "Mise en œuvre médicamenteuse – Fiche repère 2017(257,13 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHr_SFAP_201705_SPCMJD_Mise-en-oeuvre-medicam.pdf",
+  "file": "FICHr_SFAP_201705_SPCMJD_Mise-en-oeuvre-medicam.pdf",
+  "pages": 10,
+  "chars": 25576
+ },
+ {
+  "source": "SFAP",
+  "title": "Les questions à se poser avant de mettre en place une sédation en situation palliative - 2019(352,18 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHr_SFAP_201904_Questions-avant-sedation-SP.pdf",
+  "file": "FICHr_SFAP_201904_Questions-avant-sedation-SP.pdf",
+  "pages": 2,
+  "chars": 6713
+ },
+ {
+  "source": "SFAP",
+  "title": "Instructions Faces Pain Scale - Dans toutes les langues(376,83 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/FICHr_vonBaeyer_200903_Instructions-FPS-R.pdf",
+  "file": "FICHr_vonBaeyer_200903_Instructions-FPS-R.pdf",
+  "pages": 19,
+  "chars": 42499
+ },
+ {
+  "source": "SFAP",
+  "title": "Echelle Profil de Douleur Pédiatrique (PDP)(281,37 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/GPPA_UETD_200909_Profil-Douleur-Pediatrique.pdf",
+  "file": "GPPA_UETD_200909_Profil-Douleur-Pediatrique.pdf",
+  "pages": 16,
+  "chars": 26898
+ },
+ {
+  "source": "SFAP",
+  "title": "Guide DHOS 2004/04 ; Bonnes pratiques d'une démarche palliative en établissements(132,02 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/GPS_200404_DHOS_Bonnes-pratiques-SP-etablissement-sante.pdf.pdf",
+  "file": "GPS_200404_DHOS_Bonnes-pratiques-SP-etablissement-sante.pdf",
+  "pages": 32,
+  "chars": 57317
+ },
+ {
+  "source": "SFAP",
+  "title": "Les personnes atteintes de SLA et la fin de vie : quels besoins ? Quelles attentes ? Quelle prise en charge ? - CNSPFV - 2021(680,31 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/GPS_CNSPFV_2021_Patients-SLA.pdf",
+  "file": "GPS_CNSPFV_2021_Patients-SLA.pdf",
+  "pages": 23,
+  "chars": 75395
+ },
+ {
+  "source": "SFAP",
+  "title": "Guide pour la PEC des personnes atteintes de la maladie de Parkinson en soins palliatifs - France Parkinson x SFAP - 2025(925,60 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/GPS_France-Parkinson-SFAP_202502_Guide-PEC-Parkinson-SP-FDV.pdf",
+  "file": "GPS_France-Parkinson-SFAP_202502_Guide-PEC-Parkinson-SP-FDV.pdf",
+  "pages": 24,
+  "chars": 48955
+ },
+ {
+  "source": "SFAP",
+  "title": "Comment mettre en œuvre une sédation profonde et continue maintenue jusqu’au décès ? – Rapport bibliographique - 2018(1,03 Mo)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/GPS_HAS_201802_SPCMJD_Bibliographie.pdf",
+  "file": "GPS_HAS_201802_SPCMJD_Bibliographie.pdf",
+  "pages": 93,
+  "chars": 291167
+ },
+ {
+  "source": "SFAP",
+  "title": "Différences entre la sédation profonde et continue maintenue jusqu’au décès et l’euthanasie - 2018(92,34 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/GPS_HAS_201802_SPCMJD_Fiche-repere.pdf",
+  "file": "GPS_HAS_201802_SPCMJD_Fiche-repere.pdf",
+  "pages": 1,
+  "chars": 1216
+ },
+ {
+  "source": "SFAP",
+  "title": "Comment mettre en œuvre une sédation profonde et continue maintenue jusqu’au décès ? – Guide du Parcours de soins - 2018(887,13 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/GPS_HAS_201802_SPCMJD_Guide-parcours-soins.pdf",
+  "file": "GPS_HAS_201802_SPCMJD_Guide-parcours-soins.pdf",
+  "pages": 44,
+  "chars": 108110
+ },
+ {
+  "source": "SFAP",
+  "title": "Comment mettre en œuvre une sédation profonde et continue maintenue jusqu’au décès ? – Synthèse du Guide du Parcours de soins - 2018(184,67 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/GPS_HAS_201802_SPCMJD_Synthese.pdf",
+  "file": "GPS_HAS_201802_SPCMJD_Synthese.pdf",
+  "pages": 8,
+  "chars": 22377
+ },
+ {
+  "source": "SFAP",
+  "title": "Approche Palliative Intégrée - Quand et Comment ? - Outil canadien(96,00 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/GPS_PCCC_2019_Approche-Palliative-Integree.pdf",
+  "file": "GPS_PCCC_2019_Approche-Palliative-Integree.pdf",
+  "pages": 6,
+  "chars": 23322
+ },
+ {
+  "source": "SFAP",
+  "title": "Le toucher au cœur des soins - 2007 - version courte(97,85 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/GPS_SFAP_2007_Toucher-au-coeur-des-soins.pdf",
+  "file": "GPS_SFAP_2007_Toucher-au-coeur-des-soins.pdf",
+  "pages": 8,
+  "chars": 21181
+ },
+ {
+  "source": "SFAP",
+  "title": "Adaptation raisonnée des thérapeutiques (ART en néphrologie) - SFNDT - 2024(328,33 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/GPS_SFNDT_2024_ART-Nephrologie.pdf",
+  "file": "GPS_SFNDT_2024_ART-Nephrologie.pdf",
+  "pages": 34,
+  "chars": 155039
+ },
+ {
+  "source": "SFAP",
+  "title": "Schéma de l'offre graduée de soins palliatifs en France - CNSPFV - 2023(327,77 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/MEMO_CNSPFV_2023_AtlasSoinsPall_Offre-graduee-SP.pdf",
+  "file": "MEMO_CNSPFV_2023_AtlasSoinsPall_Offre-graduee-SP.pdf",
+  "pages": 1,
+  "chars": 137
+ },
+ {
+  "source": "SFAP",
+  "title": "Fiche de surveillance de PCA de morphine(69,92 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/MEMO_SFAP_2006_Fiche-surveillance-PCA.pdf",
+  "file": "MEMO_SFAP_2006_Fiche-surveillance-PCA.pdf",
+  "pages": 2,
+  "chars": 4002
+ },
+ {
+  "source": "SFAP",
+  "title": "Vadémécum de l’utilisation du Midazolam à visée sédative(596,40 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/MEMO_SFAP_202111_Utilisation-Midazolam-sedation.pdf",
+  "file": "MEMO_SFAP_202111_Utilisation-Midazolam-sedation.pdf",
+  "pages": 10,
+  "chars": 24221
+ },
+ {
+  "source": "SFAP",
+  "title": "Glossaire pour comprendre le débat sur la fin de vie – 2024(118,42 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/MEMO_SFAP_2024_Definitions-debat.pdf",
+  "file": "MEMO_SFAP_2024_Definitions-debat.pdf",
+  "pages": 5,
+  "chars": 15265
+ },
+ {
+  "source": "SFAP",
+  "title": "Mon livret personnel – La boîte à outils de la pleine conscience au travail – 2016(412,74 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/MON_Labouesse_2016_Dunod_Pleine-conscience-travail.pdf",
+  "file": "MON_Labouesse_2016_Dunod_Pleine-conscience-travail.pdf",
+  "pages": 65,
+  "chars": 25826
+ },
+ {
+  "source": "SFAP",
+  "title": "Ministère de la Santé - Plan national des soins palliatifs 2015/2018(359,35 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/PLAN_Ministere-Sante_201512_SP-FDV.pdf",
+  "file": "PLAN_Ministere-Sante_201512_SP-FDV.pdf",
+  "pages": 30,
+  "chars": 69648
+ },
+ {
+  "source": "SFAP",
+  "title": "Version anglaise - Can giving death be considered as care? - 2023(358,71 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/RAP_Coll_202302_Debat-FDV_En.pdf",
+  "file": "RAP_Coll_202302_Debat-FDV_En.pdf",
+  "pages": 18,
+  "chars": 63469
+ },
+ {
+  "source": "SFAP",
+  "title": "Donner la mort peut-il être considéré comme un soin ? - Réflexion éthiques interprofessionnelles sur les perspectives de la légalisation de l’assistance au suicide et de l’euthanasie et leurs impacts possibles sur les pratiques soignantes – 2023(477,53 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/RAP_Coll_202302_Debat-FDV_Fr.pdf",
+  "file": "RAP_Coll_202302_Debat-FDV_Fr.pdf",
+  "pages": 27,
+  "chars": 61642
+ },
+ {
+  "source": "SFAP",
+  "title": "Les soins palliatifs, une offre de soins à renforcer - Cour des Comptes - 2023(3,28 Mo)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/RAP_Cour-Cptes_202307_Renforcement-offres-SP.pdf",
+  "file": "RAP_Cour-Cptes_202307_Renforcement-offres-SP.pdf",
+  "pages": 124,
+  "chars": 333076
+ },
+ {
+  "source": "SFAP",
+  "title": "Rapport Duhamel IGAS 2017/01 ; Les soins palliatifs et la fin de vie à domicile(1,01 Mo)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/RAP_Duhamel_201701_IGAS_SP-FDV-domicile.pdf",
+  "file": "RAP_Duhamel_201701_IGAS_SP-FDV-domicile.pdf",
+  "pages": 86,
+  "chars": 226234
+ },
+ {
+  "source": "SFAP",
+  "title": "Rapport d'expert - Conférence de consensus ANAES, Dr Fouassier - 2001/11 ; Escarre et soins palliatifs(243,58 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/RAP_Fouassier_200111_ANAES_Escarre-SP.pdf",
+  "file": "RAP_Fouassier_200111_ANAES_Escarre-SP.pdf",
+  "pages": 37,
+  "chars": 125203
+ },
+ {
+  "source": "SFAP",
+  "title": "Vers un modèle français des soins d'accompagnement - Stratégie décennale des soins palliatifs - 2023(1,65 Mo)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/RAP_Inst-reflex-strat_202311_Strat-decennale-SP.pdf",
+  "file": "RAP_Inst-reflex-strat_202311_Strat-decennale-SP.pdf",
+  "pages": 86,
+  "chars": 202143
+ },
+ {
+  "source": "SFAP",
+  "title": "Recommandation AFSSAPS 2002/10 ; Utilisation des médicaments hors antalgiques(165,90 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/RECO_AFSSAPS_200210_Utilisation-medicaments.pdf",
+  "file": "RECO_AFSSAPS_200210_Utilisation-medicaments.pdf",
+  "pages": 21,
+  "chars": 53440
+ },
+ {
+  "source": "SFAP",
+  "title": "Recommandation AFSSAPS 2009/07 ; Prise en charge de la Douleur chez l'enfant(1 008,51 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/RECO_AFSSAPS_200907_PEC-Douleur-aigue-ped.pdf",
+  "file": "RECO_AFSSAPS_200907_PEC-Douleur-aigue-ped.pdf",
+  "pages": 167,
+  "chars": 592320
+ },
+ {
+  "source": "SFAP",
+  "title": "Recommandation AFSSAPS 2010/06 ; Prise en charge de la douleur rebelle en soins palliatifs chez  l'adulte(129,91 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/RECO_AFSSAPS_201006_Douleur-rebelle-SP-Adulte.pdf",
+  "file": "RECO_AFSSAPS_201006_Douleur-rebelle-SP-Adulte.pdf",
+  "pages": 21,
+  "chars": 60988
+ },
+ {
+  "source": "SFAP",
+  "title": "Recommandation ANAES/SFAP 2004/01 ; Conférence de consensus - Accompagnement des personnes en fin de vie et de leurs proches(187,95 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/RECO_ANAES-SFAP_200401_SP-FDV.pdf",
+  "file": "RECO_ANAES-SFAP_200401_SP-FDV.pdf",
+  "pages": 54,
+  "chars": 146716
+ },
+ {
+  "source": "SFAP",
+  "title": "Recommandation ANAES 2002/12 ; Modalités de prise en charge de l'adulte nécessitant des soins palliatifs(519,23 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/RECO_ANAES_200212_PEC-adulte-SP.pdf",
+  "file": "RECO_ANAES_200212_PEC-adulte-SP.pdf",
+  "pages": 154,
+  "chars": 498162
+ },
+ {
+  "source": "SFAP",
+  "title": "Recommandation SFAP - CNASI - 2007/12 ; Toucher au cœur du soin - version longue(255,50 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/RECO_CNASI_200712_SFAP_Toucher-version-longue.pdf",
+  "file": "RECO_CNASI_200712_SFAP_Toucher-version-longue.pdf",
+  "pages": 32,
+  "chars": 80988
+ },
+ {
+  "source": "SFAP",
+  "title": "Recommandation SFAP - CNASI - 2016 ; Toilette-buccale ; soins de bouche(157,71 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/RECO_CNASI_201606_SFAP_Toilette-buccale.pdf",
+  "file": "RECO_CNASI_201606_SFAP_Toilette-buccale.pdf",
+  "pages": 2,
+  "chars": 6579
+ },
+ {
+  "source": "SFAP",
+  "title": "LISP - Recommandations de bonnes pratiques - 2012(170,30 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/RECO_GT-LISP_201204_SFAP_LISP-reco.pdf",
+  "file": "RECO_GT-LISP_201204_SFAP_LISP-reco.pdf",
+  "pages": 6,
+  "chars": 13521
+ },
+ {
+  "source": "SFAP",
+  "title": "Recommandation HAS - 2007/05 ; Prise en charge diagnostique des neuropathies périphériques(179,71 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/RECO_HAS_200705_Neuropathies-peripheriques.pdf",
+  "file": "RECO_HAS_200705_Neuropathies-peripheriques.pdf",
+  "pages": 28,
+  "chars": 67174
+ },
+ {
+  "source": "SFAP",
+  "title": "Code de déontologie des psychologues - 2021(446,88 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/REF_CEReDePsy_202109_Code-deontologie-psy.pdf",
+  "file": "REF_CEReDePsy_202109_Code-deontologie-psy.pdf",
+  "pages": 12,
+  "chars": 25977
+ },
+ {
+  "source": "SFAP",
+  "title": "Résumé du Référentiel des pratiques des psychologues en soins palliatifs - 2015(421,46 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/REF_COPSY_2015_SFAP_Psychologue-SP.pdf",
+  "file": "REF_COPSY_2015_SFAP_Psychologue-SP.pdf",
+  "pages": 4,
+  "chars": 16359
+ },
+ {
+  "source": "SFAP",
+  "title": "Référentiel sur le Deuil – AFSOS – ACORESCA – SFPO – UNR.santé – 2018(1,51 Mo)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/REF_SFPO_201910_Deuil.pdf",
+  "file": "REF_SFPO_201910_Deuil.pdf",
+  "pages": 101,
+  "chars": 82291
+ },
+ {
+  "source": "SFAP",
+  "title": "Référentiel des pratiques des psychologues en soins palliatifs - 2016(286,25 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/REF_vanLander_201606_SFAP_Psychologue-SP.pdf",
+  "file": "REF_vanLander_201606_SFAP_Psychologue-SP.pdf",
+  "pages": 66,
+  "chars": 132606
+ },
+ {
+  "source": "SFAP",
+  "title": "French referential of the clinical practices of psychologists in palliative care - 2019(567,09 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/REF_vanLander_2019_SFAP_Psychologue-SP_En.pdf",
+  "file": "REF_vanLander_2019_SFAP_Psychologue-SP_En.pdf",
+  "pages": 27,
+  "chars": 71905
+ },
+ {
+  "source": "SFAP",
+  "title": "Circulaire DHOS O2/2004/290 ; Guide du dossier de demande de LISP(23,68 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/TXTL_DHOS_200406_Circulaire-DHOS-O2-2004-290_Demande-LISP.pdf.pdf",
+  "file": "TXTL_DHOS_200406_Circulaire-DHOS-O2-2004-290_Demande-LISP.pdf",
+  "pages": 2,
+  "chars": 4152
+ },
+ {
+  "source": "SFAP",
+  "title": "Circulaire n°DHOS/O2/2008/99 - Organisation des soins palliatifs(126,59 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/TXTL_DHOS_200803_Circulaire-DHOS-O2-2008-99_Organisation-SP.pdf",
+  "file": "TXTL_DHOS_200803_Circulaire-DHOS-O2-2008-99_Organisation-SP.pdf",
+  "pages": 22,
+  "chars": 69672
+ },
+ {
+  "source": "SFAP",
+  "title": "Instruction ministérielle n°DGOS/R4/DGS/DGCS/2023/76 - Poursuite de la structuration des filières territoriales de soins palliatifs(703,59 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/TXTL_Gouv_202306_Struct-filieres-territ-SP.pdf",
+  "file": "TXTL_Gouv_202306_Struct-filieres-territ-SP.pdf",
+  "pages": 54,
+  "chars": 167330
+ },
+ {
+  "source": "SFAP",
+  "title": "Circulaire DGS-DH 98/586 ; Lutte contre la douleur - B Kouchner(25,92 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/TXTL_Kouchner_199809_DGS_Circulaire-DGS-DH-98-586_PEC-Douleur.pdf.pdf",
+  "file": "TXTL_Kouchner_199809_DGS_Circulaire-DGS-DH-98-586_PEC-Douleur.pdf",
+  "pages": 5,
+  "chars": 12576
+ },
+ {
+  "source": "SFAP",
+  "title": "Article YM Doublet, 2017/08 ; Modalités d'arrêt de traitement(726,04 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/05/article-ym-doublet-4-aout-2017-1.pdf",
+  "file": "article-ym-doublet-4-aout-2017-1.pdf",
+  "pages": 11,
+  "chars": 10
+ },
+ {
+  "source": "SFAP",
+  "title": "Le deuil, c'est quoi ? Outil clinique à destination des professionnels et bénévoles d'accompagnement - Fiche repère 1, 2025(379,73 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/06/FICHr_SFAP_202501_Deuil_1.pdf",
+  "file": "FICHr_SFAP_202501_Deuil_1.pdf",
+  "pages": 5,
+  "chars": 9129
+ },
+ {
+  "source": "SFAP",
+  "title": "Pallia 10 - Géronto(322,31 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/06/Fichp_SFAP_202504_PALLIA10_GERONTO.pdf",
+  "file": "Fichp_SFAP_202504_PALLIA10_GERONTO.pdf",
+  "pages": 2,
+  "chars": 7836
+ },
+ {
+  "source": "SFAP",
+  "title": "Pallia 10(315,76 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/06/Fichp_SFAP_202504_Pallia10.pdf",
+  "file": "Fichp_SFAP_202504_Pallia10.pdf",
+  "pages": 2,
+  "chars": 7193
+ },
+ {
+  "source": "SFAP",
+  "title": "L'accompagnement du Deuil - Outil clinique à destination des professionnels et bénévoles d'accompagnement - Fiche repère 2, 2025(300,38 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/07/FICHr_SFAP_202501_Deuil_2.pdf",
+  "file": "FICHr_SFAP_202501_Deuil_2.pdf",
+  "pages": 3,
+  "chars": 7263
+ },
+ {
+  "source": "SFAP",
+  "title": "Les démarches administratives après un décès - Outil clinique à destination des professionnels et bénévoles d'accompagnement - Fiche repère 3, 2025(545,29 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/07/FICHr_SFAP_202501_Deuil_3.pdf",
+  "file": "FICHr_SFAP_202501_Deuil_3.pdf",
+  "pages": 10,
+  "chars": 19276
+ },
+ {
+  "source": "SFAP",
+  "title": "La mort et le deuil dans les différentes religions - Outil clinique à destination des professionnels et bénévoles d'accompagnement - Fiche repère n° 4, 2025(234,20 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/07/FICHr_SFAP_202501_Deuil_4.pdf",
+  "file": "FICHr_SFAP_202501_Deuil_4.pdf",
+  "pages": 4,
+  "chars": 8959
+ },
+ {
+  "source": "SFAP",
+  "title": "Participation des proches à la toilette mortuaire en USP(1,62 Mo)",
+  "url": "https://www.sfap.org/app/uploads/2025/07/MEM_M-BROUCKE_201709_Memoire-M2_Proches-et-Toilette-mortuaire.pdf",
+  "file": "MEM_M-BROUCKE_201709_Memoire-M2_Proches-et-Toilette-mortuaire.pdf",
+  "pages": 183,
+  "chars": 511202
+ },
+ {
+  "source": "SFAP",
+  "title": "Pallia 10 Géronto(357,97 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/09/Fichp_SFAP_202509_PALLIA10_GERONTO.pdf",
+  "file": "Fichp_SFAP_202509_PALLIA10_GERONTO.pdf",
+  "pages": 2,
+  "chars": 7956
+ },
+ {
+  "source": "SFAP",
+  "title": "AIDE à la rédaction de RECITS CLINIQUES, Groupe de Réflexion Ethique(202,84 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/10/FICHr_SFAP_202505_GroupeEthique_1.pdf",
+  "file": "FICHr_SFAP_202505_GroupeEthique_1.pdf",
+  "pages": 1,
+  "chars": 2175
+ },
+ {
+  "source": "SFAP",
+  "title": "Antalgie des douleurs rebelles et pratiques sédatives chez l'adulte : prise en charge médicamenteuse en situations palliatives jusqu'en fin de vie - 2020(343,28 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/11/HAS_Reco_Antalgie-douleurs-rebelles-et-pratiques-sedatives-chez-adulte_2020.pdf",
+  "file": "HAS_Reco_Antalgie-douleurs-rebelles-et-pratiques-sedatives-chez-adulte_2020.pdf",
+  "pages": 34,
+  "chars": 87262
+ },
+ {
+  "source": "SFAP",
+  "title": "Outil de discussion équipe évolution PPL-FICHr_SFAP_202511_Ressource_1(413,02 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/11/Outil-de-discussion-equipe-evolution-PPL-FICHr_SFAP_202511_Ressource_1.pdf",
+  "file": "Outil-de-discussion-equipe-evolution-PPL-FICHr_SFAP_202511_Ressource_1.pdf",
+  "pages": 2,
+  "chars": 3512
+ },
+ {
+  "source": "SFAP",
+  "title": "Fiche pratique : Comment utiliser la PCA ?(510,54 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2025/12/Fichp_SFAP_202510_PCA.pdf",
+  "file": "Fichp_SFAP_202510_PCA.pdf",
+  "pages": 2,
+  "chars": 4027
+ },
+ {
+  "source": "SFAP",
+  "title": "Annexe Urgence Pallia(118,94 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2026/04/FICHp_SFAP_201706_Annexe-Urgence-Pallia_-a-remplir.pdf",
+  "file": "FICHp_SFAP_201706_Annexe-Urgence-Pallia_-a-remplir.pdf",
+  "pages": 1,
+  "chars": 633
+ },
+ {
+  "source": "SFAP",
+  "title": "Urgence Pallia avec annexe(497,00 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2026/04/FICHp_SFAP_201706_Urgence-Pallia-avec-annexe_a-remplir.pdf",
+  "file": "FICHp_SFAP_201706_Urgence-Pallia-avec-annexe_a-remplir.pdf",
+  "pages": 2,
+  "chars": 3367
+ },
+ {
+  "source": "SFAP",
+  "title": "Urgence Pallia(430,78 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2026/04/FICHp_SFAP_201706_Urgence-Pallia_a-remplir.pdf",
+  "file": "FICHp_SFAP_201706_Urgence-Pallia_a-remplir.pdf",
+  "pages": 1,
+  "chars": 2725
+ },
+ {
+  "source": "SFAP",
+  "title": "Pallia Ped 10(329,24 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2026/04/PALLIA-PED_032026.pdf",
+  "file": "PALLIA-PED_032026.pdf",
+  "pages": 2,
+  "chars": 8323
+ },
+ {
+  "source": "SFAP",
+  "title": "Protocole d'utilisation therapeutique PUT SP - cadre de prescription compassionnelle Methadone - AP-HP_ 20260518(1,15 Mo)",
+  "url": "https://www.sfap.org/app/uploads/2026/05/20260518-cpc-methadone-ap-hp-put-sp-2.pdf",
+  "file": "20260518-cpc-methadone-ap-hp-put-sp-2.pdf",
+  "pages": 58,
+  "chars": 123519
+ },
+ {
+  "source": "SFAP",
+  "title": "Courrier Cadre Prescription Compassionnelle Methadone 20260519(290,73 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2026/05/Courrier-PDS-CPC-Methadone-VF-20260519.pdf",
+  "file": "Courrier-PDS-CPC-Methadone-VF-20260519.pdf",
+  "pages": 3,
+  "chars": 6045
+ },
+ {
+  "source": "SFAP",
+  "title": "Avis n° 2026.0029/AC/SBP du 7 mai 2026 du Collège de la Haute Autorité de santé relatif au protocole de coopération national « Prise en charge des patients requérant des soins palliatifs par des infirmiers experts exerçant dans la filière soins palliatifs, en coopération avec les médecins exerçant dans cette filière(166,33 Ko)",
+  "url": "https://www.sfap.org/app/uploads/2026/06/20260507_HAS_Protocole-de-Cooperation-national.pdf",
+  "file": "20260507_HAS_Protocole-de-Cooperation-national.pdf",
+  "pages": 3,
+  "chars": 7835
+ },
+ {
+  "source": "SFAP",
+  "title": "Supportive and Palliative Care Indicators Tool SPICT",
+  "url": "https://www.spict.org.uk/wp-content/uploads/sites/74/2025/05/20250519-SPICT-2019-FR.pdf",
+  "file": "20250519-SPICT-2019-FR.pdf",
+  "pages": 1,
+  "chars": 4260
+ }
+]

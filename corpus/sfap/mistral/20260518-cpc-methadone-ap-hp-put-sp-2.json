@@ -1,0 +1,962 @@
+{
+ "pages": [
+  {
+   "index": 0,
+   "markdown": "# Modèle de protocole d'utilisation thérapeutique et de suivi des patients (PUT-SP)\n\nCadre de prescription compassionnelle – METHADONE AP-HP\ngélule, METHADONE AP-HP sirop en récipient unidose\n\nProtocole d'utilisation thérapeutique et de suivi des patients (PUT-SP)\n\n|  Le CPC  |   |\n| --- | --- |\n|  Spécialité(s) | - METHADONE AP-HP 1 mg, gélule - METHADONE AP-HP 5 mg, gélule - METHADONE AP-HP 10 mg, gélule - METHADONE AP-HP 20 mg, gélule - METHADONE AP-HP 40 mg, gélule - METHADONE AP-HP 5 mg/3,75 ml, sirop en récipient unidose - METHADONE AP-HP 10 mg/7,5 ml, sirop en récipient unidose - METHADONE AP-HP 20 mg/ 15 ml, sirop en récipient unidose - METHADONE AH-HP 40 mg/15 ml, sirop en récipient unidose - METHADONE AP-HP 60 mg/15 ml, sirop en récipient unidose  |\n|  DCI | CHLORHYDRATE DE METHADONE  |\n|  Indication du CPC | Traitement de fond de douleurs d'origine cancéreuse d'intensité modérée à sévère chez les patients adultes et adolescents à partir de 15 ans qui ne sont pas soulagés de façon adéquate par d'autres opioïdes, en raison d'une efficacité insuffisante et/ou d'effets indésirables excessifs.  |\n|  Date de décision du CPC¹ | 15 mai 2026  |\n|  Périodicité des rapports de synthèse | Annuelle  |\n|  Renseignements administratifs  |   |\n|  Laboratoire | Laboratoire titulaire ASSISTANCE PUBLIQUE-HOPITAUX DE PARIS - AP-HP 55, boulevard Diderot  |\n\n¹ NB : Le CPC entre en vigueur, le lendemain de sa publication sur le site internet de l'ANSM\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 1,
+   "markdown": "|   | 75012 Paris 12 France Laboratoire exploitant LABORATOIRES BOUCHARA RECORDATI Tour Hekla 52 avenue du Général de Gaulle 92800 PUTEAUX France reglementaire.lbr-@recordati.com  |\n| --- | --- |\n|  Contact à l'ANSM | cpc@ansm.sante.fr  |\n|  CRPV en charge du suivi du cadre de prescription compassionnelle, le cas échéant | CRPV de Marseille  |\n|  CEIP-A en charge du suivi du cadre de prescription compassionnelle, le cas échéant | CEIP-A de Marseille  |\n\nDernière mise à jour : 15 mai 2026\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]\nPage 2 sur 58",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 2,
+   "markdown": "# Sommaire\n\n1. LE(S) MEDICAMENT(S) ... 5\n2. MODALITES PRATIQUES DE SUIVI DES PATIENTS TRAITES ... 22\n3. ANNEXES ... 24\n\nANNEXE 1 : Argumentaire et Références bibliographiques ... 24\nANNEXE 2 : Note d'information destinée aux patients bénéficiant d'un médicament dans un cadre de prescription compassionnelle ... 25\nANNEXE 3 : Rappel des modalités de déclaration des effets indésirables ... 36\nANNEXE 4 : Disposition législatives et réglementaires relatives au CPC ... 38\nANNEXE 5 : Outil de réduction des risques : Guide pour les professionnels de santé ... 39\nANNEXE 6 : Outil de réduction des risques : Guide pour les patients et leur entourage ... 50\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 3,
+   "markdown": "# ABREVIATIONS\n\nAMM : autorisation de mise sur le marché\nANSM : Agence nationale de sécurité du médicament et des produits de santé\nBDPM : base de données publique des médicaments\nCPC : cadre de prescription compassionnelle\nCEIP : Centre d'Evaluation et d'Information sur la Pharmacodépendance - Addictovigilance\nCRPV : Centre régional de pharmacovigilance\nECG : électrocardiogramme\nPUT-SP : protocole d'utilisation thérapeutique et de suivi des patients\nRCP : résumé des caractéristiques du produit\nRGPD : règlement général sur la protection des données\nSNC : système nerveux central\nTUO : troubles de l'usage des opioïdes\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]\nPage 4 sur 58",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 4,
+   "markdown": "LE CADRE DE PRESCRIPTION COMPASSIONNELLE\n\nLe cadre de prescription compassionnelle (CPC) est une procédure dérogatoire exceptionnelle prévue à l'article L. 5121-12-1 III du code de la santé publique, qui permet de sécuriser une prescription d'un médicament dans une indication thérapeutique non conforme à son autorisation de mise sur le marché (AMM), afin de répondre à un besoin thérapeutique non couvert, dès lors que le rapport bénéfice/risque de ce médicament dans cette indication est présumé favorable par l'ANSM (cf. annexe 4 : Dispositions législatives et réglementaires relatives au CPC).\n\n1. LE(S) MEDICAMENT(S)\n\nSpécialité(s) concernée(s)\n- METHADONE AP-HP 1 mg, gélule\n- METHADONE AP-HP 5 mg, gélule\n- METHADONE AP-HP 10 mg, gélule\n- METHADONE AP-HP 20 mg, gélule\n- METHADONE AP-HP 40 mg, gélule\n- METHADONE AP-HP 5 mg/3,75 ml, sirop en récipient unidose\n- METHADONE AP-HP 10 mg/7,5 ml, sirop en récipient unidose\n- METHADONE AP-HP 20 mg/15 ml, sirop en récipient unidose\n- METHADONE AH-HP 40 mg/15 ml, sirop en récipient unidose\n- METHADONE AP-HP 60 mg/15 ml, sirop en récipient unidose\n\nCaractéristiques du médicament\n\nLa méthadone est un analgésique opioïde utilisé et recommandé depuis de nombreuses années dans la prise en charge de patients ayant des douleurs d'origine cancéreuse, notamment dans le cadre de rotation d'opioïde. La méthadone est un opioïde fort de synthèse principalement agoniste des récepteurs opioïdes mu, mais aussi des récepteurs delta et kappa. Deux autres activités (antagonisme du N-méthyl-d-aspartate (NMDA) et inhibition de la recapture des monoamines) contribuent à ses effets analgésiques tout en limitant le phénomène de tolérance. La pharmacocinétique de la méthadone fait l'objet d'une grande variabilité intra- et interindividuelle. L'antalgie induite par la méthadone est similaire à celle de la morphine. La méthadone entre dans le cadre d'un traitement symptomatique et représente une option thérapeutique non invasive dans le traitement de fond des douleurs d'intensité modérée à sévère chez les patients non soulagés de façon adéquate par d'autres opioïdes de palier III.\n\nIndication et conditions d'utilisation dans le CPC\n\nLe présent CPC vise à sécuriser l'utilisation de METHADONE AP-HP, dans le traitement de fond de douleurs d'origine cancéreuse d'intensité modérée à sévère chez les patients adultes et adolescents à partir de 15 ans qui ne sont pas soulagés de façon adéquate par d'autres opioïdes, en raison d'une efficacité insuffisante et/ou d'effets indésirables excessifs. En effet, dans cette population non couverte par des spécialités disponibles disposant d'une AMM et pour laquelle il existe un besoin thérapeutique, l'efficacité et la sécurité de METHADONE AP-HP sont établies compte tenu des autorisations de mise sur le marché (AMM) de ZORYON (méthadone) octroyées le 27 décembre 2018.\n\nOutre le présent protocole d'utilisation thérapeutique et de suivi, il est impératif que le médecin prescrivant METHADONE AP-HP dans le CPC prenne connaissance des résumés des caractéristiques du produit (RCP) annexés aux AMM (cf. http://base-donnees-publique.medicaments.gouv.fr), ainsi que du guide prescripteur remis par le laboratoire exploitant de l'AMM (annexe 5).\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [
+    "http://base-donnees-publique.medicaments.gouv.fr/"
+   ],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 5,
+   "markdown": "# Posologie et mode d'administration\n\nLe traitement doit être instauré par une équipe hospitalière spécialisée dans la prise en charge de la douleur ou des soins palliatifs et expérimentée dans l'utilisation de la méthadone.\n\n## Posologie\n\nLa posologie de chaque patient doit être déterminée individuellement, en fonction de la situation clinique (traitement antalgique antérieur, facteurs de risques d'addiction) et de l'objectif thérapeutique.\n\nPlusieurs protocoles de conversion d'un traitement opioïde vers la méthadone ont été étudiés et sont actuellement utilisés lors de l'instauration d'un traitement par méthadone dans les douleurs d'origine cancéreuses. Les deux protocoles utilisés dans l'étude clinique ayant évalué ZORYON (EQUIMETH2) n'ont pas démontré une supériorité d'efficacité l'un par rapport à l'autre.\n\nLe choix du protocole à utiliser lors de l'instauration du traitement est laissé à l'appréciation de l'équipe hospitalière.\n\n## Mode d'administration\n\nCe médicament est administré par voie orale.\n\nAvant d'instaurer le traitement par METHADONE AP-HP, une stratégie thérapeutique, incluant la durée et les objectifs du traitement, doit être convenue avec le patient, conformément aux recommandations de prise en charge de la douleur. Durant le traitement, le médecin doit contacter le patient fréquemment afin d'évaluer la nécessité de poursuivre le traitement et d'envisager l'arrêt du traitement ou un ajustement posologique s'il y a lieu. Si le traitement par METHADONE AP-HP n'est plus nécessaire, il est conseillé de réduire progressivement la dose afin de prévenir les symptômes de sevrage. Si la douleur n'est pas suffisamment contrôlée, la possibilité d'une accoutumance et d'une progression de la maladie sous-jacente doit être envisagée.\n\n### Surveillance particulière\n\nL'instauration et la titration du traitement nécessitent l'hospitalisation du patient.\n\nUne surveillance ECG doit être réalisée chez tous les patients avec un examen avant l'instauration de la méthadone et poursuivie si nécessaire tout au long du traitement.\n\n### Phase de titration\n\nLe patient doit être hospitalisé lors de la phase de titration, du fait d'une surveillance attentive nécessaire afin de détecter tout signe de surdosage, en particulier afin de prévenir et prendre en charge tout risque de dépression respiratoire. Ce risque est maximal durant les premiers jours après l'introduction de METHADONE AP-HP.\n\nUne fois que la posologie optimale a été obtenue, le traitement peut être poursuivi à domicile. Le patient et son entourage doivent être avertis des signes de surdosage qui doivent les amener à consulter un médecin en urgence.\n\nL'intérêt de la poursuite du traitement doit être régulièrement réévalué au regard des besoins antalgiques et des effets indésirables.\n\n### Ajustement de la posologie\n\nLa posologie doit être ajustée au cas par cas en fonction de l'utilisation moyenne quotidienne d'analgésiques jusqu'à ce qu'un équilibre entre efficacité analgésique et tolérance soit atteint. L'ajustement de la posologie peut être fait toutes les 24-48 heures. Toute augmentation de posologie présente un risque de surdosage qui doit être surveillé. En cas de mauvaise tolérance d'effets indésirables, la dose suivante peut être diminuée ou les intervalles modifiés (p.ex. toutes les 8 heures ou toutes les 12 heures).\n\n### Conversion de la méthadone vers d'autres opioïdes\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 6,
+   "markdown": "S'il s'avère nécessaire de remplacer METHADONE AP-HP par un autre opioïde, il convient de tenir compte de la durée et de la variabilité de la demi-vie de la méthadone.\n\n## Arrêt du traitement\n\nComme tout traitement analgésique opioïde, le traitement par METHADONE AP-HP doit être arrêté progressivement afin d'éviter les symptômes de sevrage.\n\n## Populations particulières\n\n### Enfants et adolescents de moins de 15 ans\n\nMETHADONE AP-HP est contre-indiqué chez l'enfant de moins de 15 ans en raison de l'absence de données d'efficacité et de sécurité dans cette population.\n\n### Patients âgés\n\nMETHADONE AP-HP doit être administré avec précaution chez le sujet âgé compte tenu du risque accru d'insuffisance hépatique, rénale ou cardiaque, de la présence d'affections concomitantes et de la prise d'autres médicaments.\n\nCes patients doivent être suivis de façon encore plus attentive pendant la titration, en particulier pour déceler tout signe de dépression respiratoire ou du système nerveux central.\n\n### Insuffisance rénale ou hépatique\n\nLa pharmacocinétique de la méthadone n'ayant pas été évaluée de façon approfondie chez des patients avec une insuffisance rénale ou hépatique, la prudence s'impose chez ces patients, notamment au moment de la titration, afin de détecter d'éventuels signes de dépression respiratoire ou du système nerveux central.\n\n## Contre-indications\n\n- Hypersensibilité à la substance active ou à l'un des excipients mentionnés dans la rubrique 6.1 du Résumé des Caractéristiques du Produit de Méthadone AP-HP\n- Enfants et adolescents de moins de 15 ans,\n- Douleurs chroniques non cancérueuses,\n- Situations à risque élevé de dépression respiratoire, en particulier :\n- Patients naïfs aux opioïdes, douleurs aiguë ou post-opératoire (pas de possibilité de titration lors d'une utilisation de courte durée), insuffisance respiratoire sévère décompensée (en l'absence de ventilation artificielle).\n- Patients présentant un iléus paralytique constitué,\n- En association avec un agoniste-antagoniste morphinique (buprénorphine, nalbuphine), avec un antagoniste partiel morphinique (naltrexone, nalméfène), avec le citalopram, l'escitalopram, la dompéridone, l'hydroxyzine, le millepertuis, l'oxybate de sodium ou la pipéraquine.\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 7,
+   "markdown": "APAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]\n\n# Mises en Garde/Précautions d'Emploi :\n\n## Mises en garde spéciales\n\n### Trouble de l'usage d'opioïde (abus et dépendance)\n\nLa méthadone est un antalgique opioïde narcotique et est intrinsèquement très addictive. Elle présente une longue demi-vie, et peut donc s'accumuler. Une dose unique permettant de soulager les symptômes peut, en cas de prise quotidienne, entraîner une accumulation et, potentiellement, le décès.\n\nComme avec les autres opioïdes, une accoutumance ainsi qu'une dépendance physique et/ou psychologique peuvent s'installer en cas d'administration répétée de méthadone.\n\nLorsqu'elle est utilisée comme antalgique, METHADONE AP-HP peut entraîner un trouble de l'usage d'opioïde (TUO) en cas d'administration répétée. Le risque de TUO augmente avec la dose et la durée du traitement.\n\nAvant d'instaurer un traitement par METHADONE AP-HP puis au cours du traitement, les objectifs thérapeutiques et un plan d'arrêt du traitement doivent être convenus avec le patient. Avant et pendant le traitement, le patient doit également être informé des risques de TUO et des signes associés. Il doit être conseillé au patient de contacter son médecin en cas de survenue de ces signes.\n\n### Syndrome de sevrage\n\nL'arrêt brutal du traitement peut entraîner un syndrome de sevrage pouvant se manifester par les symptômes suivants : agitation, larmoiement, éternuement, rhinorrhée, bâillements, sudation, frisson, tremblements, mydriase, irritabilité, anxiété, douleurs des extrémités, douleur dorsale, arthralgie, myalgie, contracture musculaire, spasme musculaire, faiblesse, crampes abdominales, insomnie, nausées, anorexie, vomissements, diarrhée, hausse de la tension artérielle, de la fréquence respiratoire ou de la fréquence cardiaque, piloérection, et fièvre.\n\nL'apparition de ce syndrome de sevrage sera évitée par une diminution progressive des doses.\n\n### Abus et mésusage\n\nL'abus ou le mésusage intentionnel de METHADONE AP-HP, gélule peut entraîner un surdosage et/ou le décès.\n\nLe risque d'apparition d'un trouble de l'usage d'opioïde est plus élevé chez les patients présentant des antécédents personnels et/ou familiaux (parent ou frère/sœur) de troubles liés à la consommation de substances (notamment d'un trouble de l'usage d'alcool), chez les fumeurs et chez les patients présentant des antécédents personnels d'autres troubles mentaux (p. ex., trouble dépressif majeur, anxiété et troubles de la personnalité).\n\nL'apparition de signes de conduite toxicophile (p. ex., demande précoce de renouvellement d'ordonnance) doit être surveillée. Cela inclut un examen de la consommation concomitante d'opioïdes et de médicaments psychoactifs (p. ex., benzodiazépines). Chez les patients présentant des signes et symptômes de TUO, une consultation avec un addictologue doit être envisagée.\n\n### Ingestion accidentelle\n\nLa dose létale de la méthadone est de l'ordre de 1 mg/kg pour les enfants et les personnes naïves ou peu dépendantes aux opioïdes. Afin d'éviter tout risque d'ingestion accidentelle, les patients doivent être avertis de mettre les plaquettes thermoformées ou les flacons en sûreté, de ne jamais sortir les gélules à l'avance de la plaquette thermoformée, de tenir les plaquettes thermoformées et les flacons hors de portée et de la vue des enfants et de ne pas prendre ce médicament devant des enfants.\n\nUn service d'urgence doit être contacté immédiatement en cas d'ingestion accidentelle ou de suspicion d'ingestion.\n\nPage 8 sur 58",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 8,
+   "markdown": "APAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]\n\n# Mise à disposition de naloxone\n\nLors de l'instauration, du renouvellement du traitement par méthadone, ou dans toute situation d'utilisation anormale (ingestion accidentelle, notamment par un enfant ou une personne naïve ou peu dépendante), il est recommandé de mettre systématiquement à la disposition des patients et de leur entourage un kit de naloxone prête à l'emploi disponible avec ou sans ordonnance. Ces personnes peuvent être exposées à un risque de surdosage d'opioïdes.\n\nLa co-prescription systématique de naloxone doit être associée à une éducation appropriée du patient et / ou de l'entourage en cas de surdosage : situations à risques, signes / symptômes, utilisation appropriée de naloxone pour la réanimation et instructions pour l'orientation vers les soins d'urgence.\n\n# Allongement de l'intervalle QT et torsades de pointe\n\nDes cas d'allongement de l'intervalle QT et des torsades de pointe ont été rapportés au cours de traitements par la méthadone, principalement pour des posologies élevées (&gt; 120 mg/j). La méthadone doit être administrée avec prudence, sous surveillance clinique, électrolytique et ECG. La surveillance ECG doit être réalisée chez tous les patients avant l'instauration de la méthadone, avec un autre test ECG à la stabilisation de la posologie.\n\nLa surveillance de l'ECG doit être poursuivie tout au long du traitement, et en particulier après chaque augmentation de posologie ou chez les patients présentant un risque d'allongement de l'intervalle QT, c'est-à-dire en cas :\n\n- d'antécédent connu d'allongement du QT (congénital ou acquis),\n- d'antécédents familiaux de mort subite,\n- de posologie élevée, supérieure à 120 mg/j,\n- de pathologie cardiaque évoluée,\n- de traitements médicamenteux susceptibles de donner des torsades de pointes : antiarythmiques de classe Ia (disopyramide, hydroquinidine, quinidine), antiarythmiques de classe III (amiodarone, dronédarone, sotalol), certains antiparasitaires (chloroquine, halofantrine, luméfantrine, pentamidine), arsénieux, cocaïne, certains macrolides (érythromycine IV, spiramycine), certains neuroleptiques (amilsupride, chlorpromazine, cyamémazine, dropéridol, flupentixol, fluphénazine, halopéridol, lévomépromazine, pimozide, pipampérone, pipotiazine, quétiapine, sulpiride, tiapride, zuclopenthixol), crizotinib, delamanide, hydroxychloroquine, méquitazine, moxifloxacine, prucalopride, sulfaméthaxazole + triméthoprine, torémifène, vandétanib, vincamine IV.\n- de traitements médicamenteux connus pour provoquer une hypokaliémie, ou pour entraîner une bradycardie, ou pour inhiber significativement le métabolisme de la méthadone.\n\n# Dépression du SNC\n\nLa surveillance et l'évaluation des patients pendant la première semaine sont primordiales. En effet lors de l'administration de méthadone, l'état d'équilibre est obtenu tardivement, avec en particulier un risque d'augmentation de la concentration plasmatique entre le 4ème et le 6ème jour, d'où une vigilance clinique accrue pendant cette période.\n\nDans ce contexte, pendant la première semaine de traitement, une évaluation de la douleur et des effets indésirables (surtout somnolence et fréquence respiratoire) devra être réalisée plusieurs fois par jour, associée à une surveillance cardiovasculaire (pouls, tension artérielle, ECG).\n\nSi les effets indésirables sont trop importants (somnolence en particulier), la dose doit être réduite de moitié.\n\nPage 9 sur 58",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 9,
+   "markdown": "La prise de méthadone avec de l'alcool ou des dépresseurs du système nerveux central (tels que tranquillisants, sédatifs, hypnotiques) peut augmenter le risque de dépression du système nerveux central.\n\nL'utilisation concomitante de méthadone et de médicaments sédatifs tels que les benzodiazépines ou des médicaments apparentés peut entraîner une sédation, une dépression respiratoire, un coma et le décès. Par conséquent, les patients recevant des dépresseurs du système nerveux central et de la méthadone doivent être encore plus étroitement surveillés pour détecter les signes de dépression respiratoire, sédation et hypotension.\n\nEn raison de ces risques, la prescription concomitante de ces médicaments sédatifs devrait être réservée aux patients pour lesquels il n'existe pas d'autres options thérapeutiques.\n\nDans le cas d'une décision de prescrire la méthadone en même temps que des médicaments sédatifs, la dose efficace la plus faible doit être utilisée et la durée du traitement doit être aussi courte que possible.\n\n## Insuffisance surrénalienne\n\nLes analgésiques opioïdes peuvent provoquer une insuffisance surrénalienne réversible nécessitant une surveillance et un traitement de substitution par glucocorticoïdes. Les symptômes de l'insuffisance surrénalienne peuvent inclure des nausées, des vomissements, une perte d'appétit, de la fatigue, une faiblesse, des vertiges ou une hypotension artérielle.\n\n## Diminution des hormones sexuelles et augmentation de la prolactine\n\nL'utilisation à long terme d'analgésiques opioïdes peut être associée à une diminution des taux d'hormones sexuelles et à une augmentation de la prolactine. Les symptômes peuvent inclure une diminution de la libido, une impuissance ou une aménorrhée.\n\n## Hypoglycémie\n\nUne hypoglycémie a été observée dans un contexte de surdosage en méthadone ou d'une augmentation de la dose. Une surveillance régulière de la glycémie est recommandée lors de l'augmentation de la dose.\n\nLa prise concomitante de méthadone avec des boissons alcoolisées ou des médicaments contenant de l'alcool est déconseillée.\n\n## Troubles respiratoires du sommeil\n\nLes opioïdes peuvent provoquer des troubles respiratoires du sommeil, notamment une apnée centrale du sommeil (ACS) et une hypoxémie du sommeil. L'utilisation d'opioïdes est associée à un risque dose-dépendant d'ACS. Il convient d'envisager de réduire la dose totale d'opioïdes chez les patients présentant une ACS.\n\n## Excipients à effet notoire\n\nPour METHADONE AP-HP, gélule\n\nCe médicament contient du lactose. Les patients présentant une intolérance au galactose, un déficit total en lactase ou un syndrome de malabsorption du glucose et du galactose (maladies héréditaires rares) ne doivent pas prendre ce médicament.\n\nLes gélules de METHADONE AP-HP contiennent moins de 1 mmol (23 mg) de sodium par gélule, c'est-à-dire qu'elles sont essentiellement « sans sodium ». Cependant, chez les patients contrôlant leur apport alimentaire en sodium, il faut tenir compte du nombre total de gélules de METHADONE AP-HP prises par jour, qui pourrait apporter une quantité de sodium journalière supérieure à 23 mg.\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 10,
+   "markdown": "Pour METHADONE AP-HP sirop\n\nL'utilisation de ces médicaments est dangereuse chez les sujets alcoolo-dépendants et doit être prise en compte chez les femmes enceintes ou allaitant et les groupes à haut risque tels que les insuffisants hépatiques ou les épileptiques.\n\nLes quantités d'alcool par flacon sont les suivantes :\n\n|  Dosage 5 mg/3,75 ml | Dosage 10 mg/7,5 ml | Dosage 20 mg/15 ml | Dosage 40 mg/15 ml | Dosage 60 mg/15 ml  |\n| --- | --- | --- | --- | --- |\n|  1,6% de volume d'éthanol (alcool), c'est-à-dire jusqu'à 50 mg par flacon, ce qui équivaut à 1,25 ml de bière ou 0,5 ml de vin par flacon. | Ce médicament contient 1,6% de volume d'éthanol (alcool), c'est-à-dire jusqu'à 100 mg par flacon, ce qui équivaut à 2,5 ml de bière ou 1 ml de vin par flacon. | Ce médicament contient 1,6% de volume d'éthanol (alcool), c'est-à-dire jusqu'à 200 mg par flacon, ce qui équivaut à 5 ml de bière ou 2 ml de vin par flacon.  |   |   |\n\nCes médicaments contiennent du saccharose. Leur utilisation est déconseillée chez les patients présentant une intolérance au fructose, un syndrome de malabsorption du glucose et du galactose ou de déficit en sucrase-isomaltase.\n\nLes quantités de saccharose par flacon sont les suivantes :\n\n|  Dosage 5 mg/3,75 ml | Dosage 10 mg/7,5 ml | Dosage 20 mg/15 ml | Dosage 40 mg/15 ml | Dosage 60 mg/15 ml  |\n| --- | --- | --- | --- | --- |\n|  2* g de saccharose par flacon | 4* g de saccharose par flacon | 9* g de saccharose par flacon | 9* g de saccharose par flacon | 9* g de saccharose par flacon  |\n\n*environ\n\nIl faut tenir compte de cette quantité dans la ration journalière en cas de régime pauvre en sucre ou de diabète.\n\n## Précautions d'emploi\n\nLa constipation est un effet indésirable connu de la méthadone. Il est impératif de rechercher et de prendre en charge une constipation pendant le traitement.\n\nUne perte de poids importante au cours du traitement doit conduire à une surveillance attentive pour déceler tout signe de surdosage qui pourrait être entraîné par un relargage soudain de la méthadone dans la circulation sanguine.\n\nLa méthadone est à utiliser avec précaution chez les sujets âgés, les femmes enceintes (voir rubrique Grossesse en Annexe 2 de ce document), les patients présentant une pathologie telle que : asthme, insuffisance respiratoire, rénale ou hépatique sévères et diabète.\n\nLes opioïdes peuvent provoquer une hypotension orthostatique chez les patients ambulatoires.\n\nLes opioïdes peuvent augmenter la pression du liquide céphalorachidien et entraîner des convulsions : ils doivent être utilisés avec précaution chez les patients présentant un traumatisme crânien, des lésions intracrâniennes, d'autres circonstances dans lesquelles la pression du liquide céphalo-rachidien peut être augmentée, ou en cas d'antécédents d'épilepsie.\n\nLes opioïdes doivent être également utilisés avec précaution chez les patients souffrant d'hypotension, d'hypovolémie, d'hypertrophie prostatique ou de sténose urétrale.\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 11,
+   "markdown": "Le myosis induit par les opioïdes, les changements de niveau de conscience, ou les changements dans la perception de la douleur comme symptôme d'une maladie peuvent interférer avec l'évaluation du patient ou modifier le diagnostic ou l'évolution d'une maladie concomitante.\n\nLes opioïdes doivent être utilisés avec prudence chez les patients atteints de myxœdème, d'hypothyroïdie, ou d'insuffisance cortico-surrénalienne (par exemple, maladie d'Addison).\n\nLes opioïdes pouvant augmenter la pression intra-cholédocienne, ils doivent être utilisés avec précaution chez les patients présentant une dysfonction des voies biliaires.\n\n## Interactions avec d'autres médicaments et autres formes d'interactions\n\n### Substances susceptibles de donner des torsades de pointe\n\nCe trouble du rythme cardiaque grave, susceptible d'entraîner des arythmies de type fibrillation ventriculaire, peut aboutir à une mort subite ou un arrêt cardiaque. Il peut être provoqué par un certain nombre de médicaments, antiarythmiques ou non. L'hypokaliémie est un facteur favorisant, de même que la bradycardie ou un allongement préexistant de l'intervalle QT, congénital ou acquis.\n\nLes médicaments à l'origine de cet effet indésirable sont notamment les antiarythmiques de classe Ia et III, certains neuroleptiques. D'autres substances n'appartenant pas à ces classes sont également en cause.\n\nPour l'érythromycine et la vincamine, seules les formes administrées par voie intraveineuse sont concernées par cette interaction.\n\nL'utilisation d'un médicament torsadogène avec un autre médicament torsadogène est contre-indiquée en règle générale. Toutefois, certains d'entre eux, en raison de leur caractère incontournable font exception à la règle en étant seulement déconseillés avec les autres torsadogènes. Il s'agit de la méthadone, de l'hydroxychloroquine, des antiparasitaires (chloroquine, halofantrine, luméfantrine, pentamidine), des arsenieux, du crizotinib, du cotrimoxazole et des neuroleptiques.\n\nCependant le citalopram, l'escitalopram, la dompéridone, l'hydroxyzine et la pipéraquine ne suivent pas cet assouplissement et sont contre-indiqués avec tous les torsadogènes.\n\n### Médicaments sédatifs\n\nL'utilisation concomitante de médicaments sédatifs avec la méthadone augmente le risque de sédation, de dépression respiratoire, de coma et de décès en raison de l'effet dépresseur additif sur le système nerveux central (SNC).\n\nParmi les médicaments sédatifs : les dérivés morphiniques (analgésiques, antitussifs et traitements de substitution), les neuroleptiques, les barbituriques, les benzodiazépines, les anxiolytiques autres que les benzodiazépines (par exemple, le méprobamate), les hypnotiques, les antidépresseurs sédatifs (amitriptyline, doxépine, miansérine, mirtazapine, trimipramine), les antihistaminiques H1 sédatifs, les antihypertenseurs centraux, le baclofène et le thalidomide.\n\nLa posologie et la durée de traitement en cas d'utilisation concomitante doivent être restreintes (voir rubrique Mises en garde spéciales et précautions d'emploi).\n\n### Médicaments sérotoninergiques\n\nLe syndrome sérotoninergique peut survenir lors de l'administration concomitante de méthadone avec de la péthidine, des inhibiteurs de la monoamine oxydase (MAO) et des agents sérotoninergiques tels que les inhibiteurs sélectifs de la recapture de la sérotonine (ISRS), les inhibiteurs de la recapture de la sérotonine et de la norépinephrine (IRSN) et les antidépresseurs tricycliques (ATC). Les symptômes du syndrome sérotoninergique peuvent inclure des changements de l'état mental, une instabilité du système nerveux autonome, des anomalies neuromusculaires et/ou des symptômes gastro-intestinaux.\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 12,
+   "markdown": "APAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]\n\n# Associations contre-indiquées\n\n(voir rubrique Contre-indications)\n\n+ Morphiniques agonistes-antagonistes : nalbuphine, buprénorphine\nDiminution de l'effet de la méthadone par blocage compétitif des récepteurs.\n+ Morphiniques antagonistes partiels : naltrexone, nalméfène\nRisque d'apparition d'un syndrome de sevrage.\n+ Citalopram, escitalopram\nRisque majoré de troubles du rythme ventriculaire, notamment de torsades de pointe.\n+ Dompéridone\nRisque majoré de troubles du rythme ventriculaire, notamment de torsades de pointe.\n+ Hydroxyzine\nRisque majoré de troubles du rythme ventriculaire, notamment de torsades de pointe.\n+ Millepertuis\nDiminution des concentrations de méthadone par le millepertuis, avec risque de syndrome de sevrage.\n+ Oxybate de sodium\nRisque majoré de dépression respiratoire, pouvant être fatale en cas de surdosage.\n+ Pipéraquine\nRisque majoré de troubles du rythme ventriculaire, notamment de torsades de pointe.\n\n# Associations déconseillées\n\n(voir rubrique Mises en garde spéciales et précautions d'emploi)\n\n+ Alcool (boisson ou excipient)\nMajoration par l'alcool de l'effet sédatif de la méthadone.\nL'altération de la vigilance peut rendre dangereuses la conduite de véhicules et l'utilisation de machines.\nÉviter la prise de boissons alcoolisées et de médicaments contenant de l'alcool.\n+ Apalutamide\nRisque de diminution très importante des concentrations de la méthadone et perte d'efficacité par augmentation de son métabolisme hépatique par l'apalutamide.\n+ Cocaïne\nRisque majoré de troubles du rythme ventriculaire, notamment de torsades de pointe, pouvant provoquer une mort subite ou un arrêt cardiaque.\n+ Cotrimoxazole (sulfaméthoxazole + triméthoprine)\nRisque de troubles ventriculaires, notamment de torsades de pointe.\nSi l'association ne peut être évitée, contrôle clinique et électrocardiographique régulier.\n+ Substances susceptibles de donner des torsades de pointe : Antiarythmiques de classe Ia (quinidine, hydroquinidine, disopyramide), antiarythmiques de classe III (amiodarone, dronédarone, sotalol), certains antiparasitaires* (halofantrine, luméfantrine, pentamidine, chloroquine), arsenieux, certains\n\nPage 13 sur 58",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 13,
+   "markdown": "macrolides (érythromycine IV, spiramycine), certains neuroleptiques (amisulpride, chlorpromazine, cyamémazine, dropéridol, flupentixol, fluphénazine, halopéridol, lévőmépromazine, pimozide, pipampérone, pipotiazine, quétiapine, sulpiride, tiapride, zuclopenthixol), crizotinib**, délamanid**, hydroxychloroquine, moxifloxacine, méquitazine, prucalopride, torémifène, vandétanib, vincamine IV.\n\nRisque majoré de troubles du rythme ventriculaire, notamment de torsades de pointe.\n\nSurveillance clinique et électrocardiographique pendant l'association.\n\n* Si cela est possible, interrompre l'un des 2 traitements. Si l'association ne peut être évitée, contrôle préalable du QT et surveillance ECG monitorée.\n** Si l'association ne peut être évitée, contrôle clinique et électrocardiographique réguliers.\n\n## Associations faisant l'objet de précautions d'emploi\n\n+ Anagréliide\nRisque majoré de troubles du rythme ventriculaire, notamment de torsades de pointe.\nSurveillance clinique et électrocardiographique pendant l'association.\n\n+ Azithromycine, clarithromycine, roxithromycine\nRisque majoré de troubles du rythme ventriculaire, notamment de torsades de pointe. Surveillance clinique et électrocardiographique pendant l'association.\n\n+ Bêta-bloquants dans l'insuffisance cardiaque : bisoprolol, carvédilol, métoprolol, nébivolol\nRisque majoré de troubles du rythme ventriculaire, notamment de torsades de pointe. Surveillance clinique et électrocardiographique pendant l'association.\n\n+ Bradycardisants : antiarythmiques de classe Ia, certains antiarythmiques de classe III, antagonistes du calcium bradycardisants (diltiazem, vérapamil), anticholinestérasiques, bêta-bloquants, digoxine, pilocarpine, etc...\nRisque majoré de troubles du rythme ventriculaire, notamment de torsades de pointe.\nSurveillance clinique et électrocardiographique pendant l'association.\n\n+ Cimétidine\nAugmentation des concentrations plasmatiques de méthadone avec surdosage et risque majoré d'allongement de l'intervalle QT et de troubles du rythme ventriculaire, notamment de torsades de pointe.\nSurveillance clinique et électrocardiographique renforcée : s'il y a lieu, adaptation de la posologie de la méthadone pendant le traitement par la cimétidine et après son arrêt.\n\n+ Ciprofloxacine, lévofloxacine, norfloxacine\nRisque majoré de troubles du rythme ventriculaire, notamment de torsades de pointe.\nSurveillance clinique et électrocardiographique pendant l'association.\n\n+ Fluconazole\nAugmentation des concentrations sériques de méthadone en raison d'une diminution du métabolisme de la méthadone.\n\n+ Fluvoxamine\nAugmentation des concentrations plasmatiques de méthadone avec surdosage et risque majoré d'allongement de l'intervalle QT et de troubles du rythme ventriculaire, notamment de torsades de pointe.\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 14,
+   "markdown": "Surveillance clinique et électrocardiographique renforcée : s'il y a lieu, adaptation de la posologie de la méthadone pendant le traitement par l'antidépresseur et après son arrêt.\n\n+ Hypokaliémiants : amphotéricine B voie IV, glucocorticoïdes, diurétiques hypokaliémiants seuls ou associés, laxatifs stimulants, réglisse, rhubarbe, ricin, tétracosactide\n\nRisque majoré de troubles du rythme ventriculaire, notamment de torsades de pointe.\n\nCorriger toute hypokaliémie avant d'administrer la méthadone et réaliser une surveillance clinique, électrolytique et électrocardiographique.\n\n+ Inducteurs enzymatiques : carbamazépine, phénobarbital, oxcarbazépine, primidone, phénytoïne, fosphénytoïne, rifabutine, rifampicine, efavirenz, névirapine, dabrafenib, enzalutamide, eslicarbamazépine, lumacaflor, pitolisant\n\nDiminution des concentrations plasmatiques de méthadone, avec risque d'apparition d'un syndrome de sevrage, par augmentation de son métabolisme hépatique.\n\nAugmenter la fréquence des prises de méthadone (2 à 3 fois par jour au lieu d'une fois par jour).\n\n+ Inhibiteurs de protéases boostés par ritonavir\n\nDiminution des concentrations plasmatiques de méthadone avec risque d'apparition d'un syndrome de sevrage par augmentation de son métabolisme hépatique par le ritonavir.\n\nSurveillance clinique régulière et adaptation éventuelle de la posologie de la méthadone.\n\n+ Ondansétron\n\nRisque majoré de troubles du rythme ventriculaire, notamment de torsades de pointes. Surveillance clinique et électrocardiographique pendant l'association.\n\n+ Voriconazole\n\nAugmentation des concentrations plasmatiques de méthadone avec risque de surdosage et risque majoré d'allongement du QT et de troubles du rythme ventriculaire, notamment de torsades de pointe.\n\nSurveillance clinique et électrocardiographique et adaptation éventuelle de la posologie de la méthadone.\n\n## Associations à prendre en compte\n\n+ Antitussifs morphine-like (dextrométhorphane, noscapine, pholcodine), antitussifs morphiniques vrais (codéine, éthylmorphine)\n\nRisque majoré de dépression respiratoire et augmentation du risque de sédation, de coma et de décès en raison de la potentialisation de l'effet dépresseur du système nerveux central. La dose et la durée de l'utilisation concomitante doivent être limitées (voir section 4.4 du RCP).\n\n+ Autres médicaments sédatifs\n\nMajoration de la dépression centrale : L'altération de la vigilance peut rendre dangereuses la conduite de véhicules et l'utilisation de machines (voir rubrique Effets sur l'aptitude à conduire des véhicules et à utiliser des machines).\n\n+ Barbituriques\n\nRisque majoré de sédation et de dépression respiratoire pouvant entraîner coma et décès, notamment chez le sujet âgé. Il convient de limiter autant que possible les doses et la durée de l'association.\n\n+ Benzodiazépines et apparentés\n\nRisque majoré de sédation et de dépression respiratoire pouvant entraîner coma et décès, notamment chez le sujet âgé. Il convient de limiter autant que possible les doses et la durée de l'association.\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 15,
+   "markdown": "+ Cannabidiol\n\nL'administration concomitante de cannabidiol peut augmenter les concentrations plasmatiques de méthadone.\n\n+ Gabapentinoïdes (gabapentine et prégabaline)\n\nL'utilisation concomitante d'opioïdes et de gabapentinoïdes (gabapentine et prégabaline) augmente le risque de surdosage d'opioïdes, de dépression respiratoire et de décès.\n\n+ Traitements de substitution nicotinique\n\nRisque de surdosage lors du remplacement du tabac par le traitement substitutif.\n\n+ Médicaments atropiniques\n\nRisque important d'akinésie colique, avec constipation sévère.\n\n+ Autres médicaments à l'origine d'un syndrome sérotoninergique (amitriptyline, bleu de méthylène, bupropion, citalopram, clomipramine, duloxétine, escitalopram, fluoxétine, fluvoxamine, imipramine, iproniazide, linézolide, lithium, millepertuis, milnacipran, moclobémide, oxitriptan, paroxétine, péthidine, sertraline, tramadol, trimipramine, tryptophane, venlafaxine)\n\nRisque d'apparition ou de majoration d'un syndrome sérotoninergique en cas d'association de ces médicaments.\n\n+ Quétiapine\n\nPossible augmentation des concentrations de méthadone, avec signes de surdosage.\n\n## Effets indésirables\n\nLes risques majeurs de METHADONE AP-HP sont la dépression respiratoire et les troubles du système nerveux central (somnolence, confusion, etc.). Bien que ces risques puissent survenir avec tout opioïde, la probabilité de survenue est élevée et maximale quelques jours après l'initiation du traitement pour la méthadone. Ces risques peuvent également être augmentés par les traitements concomitants.\n\nChez le sujet non dépendant physiquement aux opioïdes, la méthadone entraîne les mêmes effets que tous les opioïdes.\n\nChez le sujet physiquement dépendant aux opioïdes, les dépressions respiratoires et les troubles du système nerveux central sont très fréquents.\n\nDes cas fatals d'ingestion accidentelle, en particulier chez des enfants, ont été rapportés avec différentes formes de méthadone.\n\nLes effets indésirables ci-dessous sont classés par système organe et par fréquence. Les fréquences issues des essais cliniques sont classées en : très fréquent (≥1/10), fréquent (≥1/100 à &lt;1/10), peu fréquent (≥1/1 000 à &lt;1/100), rare (≥ 1/10 000 à &lt; 1/1 000), très rare (&lt; 1/10 000), indéterminé (la fréquence ne peut pas être estimée sur la base des données disponibles).\n\n## Utilisation de la méthadone dans les douleurs cancéreuses\n\nAu cours d'un essai clinique évaluant la méthadone dans les douleurs cancéreuses (N= 144), les effets indésirables les plus fréquemment observés, rapportés chez plus de 10% des patients ont été : somnolence (47,2%), constipation (18,1%), vomissements (17,4%), état confusionnel (16,0%), hyperhidrose (13,2%), nausées (12,5%), myoclonies (11,1%) et surdosage (11,1%).\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 16,
+   "markdown": "Le tableau ci-dessous présente les effets indésirables rapportés au cours de cet essai et considérés comme liés à la méthadone.\n\n|  Système Organe/Classe | Très fréquent | Fréquent | Peu fréquent  |\n| --- | --- | --- | --- |\n|  Infections et infestations |  |  | Infection à candida Mycose orale  |\n|  Troubles du métabolisme et de la nutrition |  | Appétit diminué | Hypokaliémie  |\n|  Affections psychiatriques | Etat confusionnel | Hallucination Anxiété Désorientation Ralentissement psychomoteur Agitation Hallucination visuelle Cauchemars Trouble du sommeil | Hallucination auditive  |\n|  Affections du système nerveux | Somnolence Myoclonie | Tremblement Céphalée Trouble cognitif Clonus Sensation vertigineuse Sédation Perturbation de l'attention Trouble de l'équilibre Présyncope | Altération de l'état de conscience Apraxie Coma Titubation de la tête Hypersomnie Contractions musculaires involontaires Paresthésie Syncope  |\n|  Affections oculaires |  | Myosis Trouble de l'accommodation | Sécheresse oculaire Augmentation de la sécrétion lacrymale Vision trouble  |\n|  Affections de l'oreille et du labyrinthe |  |  | Vertige  |\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]\nPage 17 sur 58",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 17,
+   "markdown": "APAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]\n\n|  Affections cardiaques |  | Fibrillation auriculaire | Arythmie Arrêt cardiaque  |\n| --- | --- | --- | --- |\n|  Affections vasculaires |  | Hypotension | Bouffée congestive Hypotension orthostatique  |\n|  Affections respiratoires, thoraciques et médiastinales |  | Bradypnée Rhinorrhée | Insuffisance respiratoire aiguë Anoxie Obstruction bronchique Dyspnée Hypoxie Sécheresse nasale Arrêt respiratoire  |\n|  Affections gastro-intestinales | Constipation Vomissements Nausées | Bouche sèche | Diarrhée  |\n|  Affections de la peau et du tissu sous-cutané | Hyperhidrose | Sueurs nocturnes Prurit | Rash  |\n|  Affections musculo-squelettiques et systémiques |  | Contractures musculaires | Douleurs osseuses Myalgie  |\n|  Affections du rein et des voies urinaires |  | Dysurie | Incontinence urinaire  |\n|  Troubles généraux et anomalies au site d'administration |  | Asthénie Douleur | Fatigue Détérioration générale de l'état de santé Malaise  |\n|  Investigations |  | Fréquence respiratoire diminuée Intervalle QT prolongé à l'électrocardiogramme Poids abaissé |   |\n|  Lésions, intoxications et complications liées aux procédures |  | Chutes |   |\n\nPage 18 sur 58",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 18,
+   "markdown": "Utilisation de la méthadone dans la substitution des pharmacodépendances majeures aux opioïdes (fréquence indéterminée)\n\n|  Système Organe/Classe | Effets indésirables  |\n| --- | --- |\n|  Affections hématologiques et du système lymphatique | Thrombopénie¹  |\n|  Affections endocriniennes | Hyperprolactinémie²  |\n|  Troubles du métabolisme et de la nutrition | Appétit diminué Hypoglycémie  |\n|  Affections psychiatriques | Humeur euphorique³ Insomnie Agitation Diminution de la libido Etat confusionnel Dépendance Désorientation Hallucination  |\n|  Affections du système nerveux | Somnolence³ Sédation³ Céphalée Sensation vertigineuse³ Syncope Convulsion  |\n|  Affections oculaires | Défauts visuels Myosis  |\n|  Affections cardiaques | Arrêt cardiaque⁴ Bradycardie Palpitations Torsade de pointes Tachycardie Arythmie  |\n|  Affections vasculaires | Hypotension⁴,⁶ Choc⁴ Bouffée congestive  |\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 19,
+   "markdown": "APAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]\n\n|  Affections respiratoires, thoraciques et médiastinales | Dépression respiratoire^{4} Arrêt respiratoire^{4} Syndrome d'apnée centrale du sommeil  |\n| --- | --- |\n|  Affections gastro-intestinales | Bouche sèche Nausées^{3,5} Vomissement^{3} Constipation^{3,5} Douleur abdominale  |\n|  Affections hépatobiliaires | Douleur biliaire  |\n|  Affections de la peau et du tissu sous-cutané | Hyperhidrose^{3,5} Prurit Rash Urticaire  |\n|  Affections du rein et des voies urinaires | Dysurie^{3} Rétention urinaire  |\n|  Affections des organes de reproduction et du sein | Gynécomastie Aménorrhée Dysménorrhée Dysérection Galactorrhée  |\n|  Troubles généraux et anomalies au site d'administration | Oedème^{3} Asthénie Fatigue Malaise Œdèmes périphériques  |\n|  Investigations | Intervalle QT prolongé à l'électrocardiogramme Poids augmenté  |\n|  1 : Des cas réversibles de thrombopénie ont été rapportés chez des patients dépendants aux opioïdes avec hépatite chronique 2 : Elévation de la prolactine lors de l'administration à long terme 3 : Effets indésirables les plus fréquents chez les sujets pharmacodépendants aux opioïdes lors de la mise en place du traitement par la méthadone 4 : Effets indésirables les plus sévères |   |\n\nPage 20 sur 58",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 20,
+   "markdown": "5 : Effets indésirables les plus fréquents chez les sujets pharmacodépendants aux opioïdes traités par la méthadone en phase d'entretien\n6 : Symptomatique\n\n## Déclaration des effets indésirables suspectés\n\nLa déclaration des effets indésirables suspectés est importante. Elle permet une surveillance continue du rapport bénéfice/risque du médicament. Les professionnels de santé déclarent tout effet indésirable suspecté via le système national de déclaration : Agence nationale de sécurité du médicament et des produits de santé (ANSM) et réseau des Centres Régionaux de Pharmacovigilance - Site internet : https://signalement.social-sante.gouv.fr/\n\n## Surdosage\n\nUn surdosage aux opioïdes peut survenir en cas de prise de quantités plus importantes que prescrites, lors d'association avec d'autres médicaments (voir la rubrique Interactions avec d'autres médicaments), ou dans toute anomalie d'utilisation des opioïdes. Une ingestion accidentelle ou volontaire par une personne naïve (entourage) peut également conduire à un surdosage.\n\n## Symptômes\n\nMyosis, bradypnée sévère, dépression respiratoire, somnolence sévère pouvant évoluer en stupeur voire coma, hypotension artérielle, bradycardie.\n\nEn cas d'intoxication sévère, apnée, collapsus circulatoire, arrêt cardiaque et décès peuvent survenir. Dans quelques cas, le coma peut être associé à une hypothermie.\n\nComme avec les autres opioïdes, des cas d'encéphalopathie ont été rapportés.\n\nDes cas d'hypoglycémie ont été rapportés.\n\nDes cas de leucoencéphalopathie toxique ont été observés dans le contexte d'un surdosage de méthadone.\n\n## Traitement\n\nAprès avoir contacté les services d'urgence, un surdosage aux opioïdes est traité par l'administration en urgence d'un antagoniste des récepteurs opioïdes, tel que la naloxone. La longue durée d'action de la méthadone (jusqu'à 48 heures) peut nécessiter une administration répétée d'antagoniste.\n\nLe traitement symptomatique de la dépression respiratoire et de l'hypotension doit faire appel aux mesures de réanimation habituelles.\n\nDes cas fatals d'ingestion accidentelle, en particulier chez des enfants, ont été rapportés.\n\n## Conditions de prescription et de délivrance du CPC\n\nMédicament soumis à prescription initiale hospitalière.\n\nMédicament nécessitant une surveillance particulière pendant le traitement.\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [
+    "https://signalement.social-sante.gouv.fr/"
+   ],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 21,
+   "markdown": "Stupéfiant. Prescription sur ordonnances sécurisées. Prescription limitée à 28 jours. Délivrance fractionnée par périodes de 7 jours maximum. Le prescripteur peut néanmoins préciser sur l'ordonnance la durée de chaque fraction, ou exclure le fractionnement en portant sur l'ordonnance la mention « délivrance en une seule fois », ou préciser que la dispensation doit se faire quotidiennement.\n\nEn complément des conditions de prescription et de délivrance, se rapporter au chapitre « Note d'information destinée aux professionnels de santé intervenant dans le CPC pour plus d'informations sur les mentions obligatoires à porter sur l'ordonnance.\n\n## 2. MODALITES PRATIQUES DE SUIVI DES PATIENTS TRAITES\n\nPatients traités sans collecte de données\n\n![img-0.jpeg](img-0.jpeg)\n\nAPAC_CPC_FOR10 v01\n\nPUT-SP\n\n[METHADONE AP-HP]\n\nPage 22 sur 58",
+   "images": [
+    {
+     "id": "img-0.jpeg",
+     "top_left_x": 101,
+     "top_left_y": 373,
+     "bottom_right_x": 674,
+     "bottom_right_y": 644,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 22,
+   "markdown": "Note d'information destinée aux professionnels de santé intervenant dans le CPC\n\nRôle du prescripteur\n\nLes patients qui auraient débuté le traitement par METHADONE AP-HP pour l'indication visée par le CPC avant son entrée en vigueur, doivent également être suivis au titre du CPC.\n\nLe CPC implique le strict respect des mentions définies figurant dans le présent PUT-SP, notamment les critères de prescription, les conditions de prescription et de délivrance, ainsi que l'information des patients traités.\n\nInitiation\n\nLe prescripteur :\n- prend connaissance du présent CPC et vérifie les critères de prescription de METHADONE AP-HP, sirop ou gélule dans ce cadre,\n- vérifie l'absence d'une contre-indication au traitement (se référer aux RCP),\n- informe le patient (ou son représentant légal ou la personne de confiance qu'il a désignée) de la non-conformité de la prescription par rapport à l'AMM, des risques encourus, des contraintes et des bénéfices susceptibles d'être apportés par ce médicament, et s'assure de la bonne compréhension de ces informations,\n- remet au patient (ou à son représentant légal ou à la personne de confiance qu'il a désignée) la note d'information destinée au patient (annexe 2), ainsi que le guide patient (annexe 6),\n- informe le patient des conditions de prise en charge du traitement par l'assurance maladie\n- porte sur l'ordonnance la mention « Prescription au titre d'un accès compassionnel en dehors du cadre d'une autorisation de mise sur le marché »,\n- informe, si possible, le médecin traitant du patient,\n- motive sa prescription dans le dossier médical du patient et inscrit la procédure suivie dans le dossier médical.\n\nSuivi\n\nEn cas de survenue d'un effet indésirable, le prescripteur le déclare dès que possible au Centre régional de Pharmacovigilance (CRPV), ou au Centre d'Evaluation et d'information sur la pharmacodépendance-addictovigilance (CEIP-A) pour les cas d'abus et de dépendance, dont il dépend géographiquement (voir modalités de déclaration des effets indésirables en annexe 3) en mentionnant que le patient est traité au titre du CPC.\n\nRôle du pharmacien\n\nLe pharmacien prend connaissance du CPC et assure la dispensation du médicament sur prescription du médecin.\n\nEn cas de survenue d'un effet indésirable, le pharmacien le déclare dès que possible, au Centre régional de Pharmacovigilance, ou au Centre d'Evaluation et d'information sur la pharmacodépendance-addictovigilance (CEIP-A) pour les cas d'abus et de dépendance, dont il dépend géographiquement (voir modalités de déclaration des effets indésirables en annexe 3) en mentionnant que le patient est traité au titre du CPC.\n\nModalités de collecte et exploitation des données\n\nDu fait de son utilisation bien établie depuis 1995 pour METHADONE AP-HP, sirop et 2007 pour METHADONE AP-HP, gélule dans le cadre de ses AMM, le profil de sécurité de la méthadone est bien connu. En conséquence, il n'est pas mis en place de collecte de données cliniques des patients traités.\n\nLes données de pharmacovigilance feront l'objet de rapports périodiques annuels et de leurs résumés rédigés par le laboratoire et transmis à l'ANSM ainsi qu'au CRPV de Marseille et au CEIP-A de Marseille. Les résumés de ces rapports, validés par l'ANSM sont publiés sur son site internet (www.ansm.sante.fr).\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 23,
+   "markdown": "# 3. ANNEXES\n\n## ANNEXE 1 : Argumentaire et Références bibliographiques\n\nLa sécurité et l'efficacité de METHADONE AP-HP dans la situation du CPC sont établies compte tenu des AMM nationales délivrées pour les spécialités Zoryon (méthadone) en décembre 2018 dans l'indication du traitement fond de douleurs d'origine cancérueuse d'intensité modérée à sévère chez les patients qui ne sont pas soulagés de façon adéquate par d'autres opioïdes de palier 3, en raison d'une efficacité insuffisante et/ou d'effets indésirables excessifs. A noter que la commercialisation de Zoryon a été arrêtée depuis novembre 2024. De plus, du fait de son utilisation bien établie depuis 1995 pour METHADONE AP-HP, sirop et 2007 pour METHADONE AP-HP, gélule dans le cadre de ses AMM, le profil de sécurité de la méthadone est bien connu.\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]\nPage 24 sur 58",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 24,
+   "markdown": "ANNEXE 2 : Note d'information destinée aux patients bénéficiant d'un médicament dans un cadre de prescription compassionnelle\n\nA remettre au patient avant toute prescription de METHADONE AP-HP Faisant l'objet d'un CADRE DE PRESCRIPTION COMPASSIONNELLE\n\nDans le cas où le patient serait dans l'incapacité de prendre connaissance de cette information, celle-ci sera remise à son représentant légal ou, le cas échéant, à la personne de confiance qu'il a désignée.\n\nVotre médecin vous a proposé un traitement par METHADONE AP-HP qui fait l'objet d'un cadre de prescription compassionnelle (CPC).\n\nCette note a pour but de vous informer afin de vous permettre d'accepter le traitement qui vous est proposé en toute connaissance de cause. Elle comprend :\n\n- des informations générales sur les CPC,\n- des informations sur le médicament, notamment sur ses effets indésirables,\n- les modalités de signalement des effets indésirables par le patient.\n\nIl est important que vous indiquiez à votre médecin ou à votre pharmacien si vous prenez ou si vous avez pris récemment un autre médicament, même s'il s'agit d'un médicament délivré sans ordonnance.\n\n# Informations générales sur les CPC\n\nLe CPC (procédure dérogatoire exceptionnelle prévue à l'article L. 5121-12-1 III du code de la santé publique) permet de sécuriser la prescription d'un médicament dans une indication thérapeutique non conforme à son autorisation de mise sur le marché (AMM).\n\nIl répond à un besoin thérapeutique non couvert, dès lors que le rapport bénéfice/risque de ce médicament dans cette indication est présumé favorable par l'Agence nationale de sécurité du médicament et des produits de santé (ANSM).\n\nDans ce cadre, METHADONE AP-HP est disponible pour le traitement des adultes et des adolescents à partir de 15 ans dans le traitement de fond de douleurs d'origine cancéreuse d'intensité modérée à sévère chez les patients qui ne sont pas soulagés de façon adéquate par d'autres opioïdes, en raison d'une efficacité insuffisante et/ou d'effets indésirables excessifs.\n\nL'utilisation de METHADONE AP-HP et la surveillance de tous les patients traités se fait en conformité avec le protocole d'utilisation thérapeutique et de suivi des patients validé par l'ANSM. http://www.ansm.sante.fr/\n\nLes données de pharmacovigilance feront l'objet de rapports envoyés à l'ANSM qui assure une surveillance nationale de l'utilisation de METHADONE AP-HP en collaboration avec le CRPV de Marseille et le CEIP-A de Marseille en charge du suivi national. Un résumé de ces rapports sera périodiquement publié par l'ANSM sur son site internet (www.ansm.sante.fr). Celui-ci ne comporte aucune donnée personnelle.\n\nL'ordonnance de METHADONE AP-HP dans ce cadre d'utilisation porte la mention « Prescription au titre d'un accès compassionnel en dehors du cadre d'une autorisation de mise sur le marché »,\n\nAPAC_CPC_FOR10 v01\n\nPUT-SP\n\n[METHADONE AP-HP]\n\nPage 25 sur 58",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [
+    "http://www.ansm.sante.fr/"
+   ],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 25,
+   "markdown": "Page 26 sur 58\n\n# Informations sur METHADONE AP-HP\n\nMETHADONE AP-HP dispose d'une AMM pour le traitement de substitution des pharmacodépendances majeures aux opioïdes dans le cadre d'une prise en charge médicale, sociale et psychologique.\n\nLe traitement est réservé aux adultes et adolescents de plus de 15 ans.\n\nIl est important de noter que, la sécurité et l'efficacité de METHADONE AP-HP dans la situation du CPC, sont établies compte tenu des AMM nationales délivrées pour les spécialités Zoryon (méthadone) en décembre 2018, dont la commercialisation a été arrêtée à partir de novembre 2024. Le but de ce CPC est de vous permettre de bénéficier de ce traitement.\n\n## 1. Quelles informations sont à connaître avant de prendre METHADONE AP-HP\n\nSi votre médecin vous a informé(e) d'une intolérance à certains sucres, contactez-le avant de prendre ce médicament.\n\n### Ne prenez jamais METHADONE AP-HP :\n\n- Si vous êtes allergique à la substance active ou à l'un des autres composants contenus dans ce médicament, mentionnés dans la rubrique 6 de la notice du médicament,\n- Si vous avez moins de 15 ans,\n- Si vous êtes atteint d'une insuffisance respiratoire (dépression respiratoire) grave,\n- Si vous présentez des dysfonctionnements intestinaux avec occlusion intestinale (iléus paralytique),\n- Si vous présentez des douleurs non cancéreuses.\n- Si vous prenez un traitement par la buprénorphine, le citalopram, la dompéridone, l'escitalopram, l'hydroxyzine, le millepertuis, la nalbuphine, le nalméfène, la naltrexone, l'oxybate de sodium ou la pipéraquine (voir Autres médicaments et METHADONE AP-HP).\n\n## Avertissements et précautions\n\n### Avertissements\n\nAdressez-vous à votre médecin ou pharmacien avant de prendre METHADONE AP-HP.\n\nEn cas d'ingestion accidentelle, il existe un risque mortel pour les enfants et les personnes non ou peu dépendantes aux opioïdes.\n\nNe sortez jamais les gélules à l'avance de la plaquette thermoformée, tenez les plaquettes thermoformées hors de portée des enfants et ne prenez pas ce médicament devant des enfants.\n\nN'ouvrez jamais les flacons à l'avance, tenez les flacons hors de portée des enfants.\n\nEn cas d'ingestion accidentelle de méthadone ou en cas de doute de surdosage, l'utilisation rapide de naloxone « prête-à-l'emploi » doit être initiée et peut être répétée en l'absence de réponse dans les 2 à 3 minutes. Des doses supplémentaires peuvent être administrées en cas de besoin, en respectant les recommandations du médicament utilisé. Un service d'urgence doit être immédiatement contacté pour que la personne ayant absorbé de la méthadone soit conduite immédiatement au service des urgences le plus proche.\n\nChez certains patients, METHADONE AP-HP peut être à l'origine de problèmes du rythme cardiaque, qui peuvent, dans de rares cas, mettre en jeu le pronostic vital. Les symptômes comprennent des malaises, des palpitations (sentir un rythme cardiaque rapide, plus fort ou\n\nAPAC_CPC_FOR10 v01\n\nPUT-SP\n\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 26,
+   "markdown": "irrégulier) ou un évanouissement. Votre médecin pourra être amené à vous prescrire un électrocardiogramme.\n\nComme d'autres opioïdes, METHADONE AP-HP peut affecter la production normale d'hormones dans le corps, comme le cortisol ou les hormones sexuelles, en particulier si vous prenez des doses élevées pendant de longues périodes.\n\nLa prise concomitante de ce médicament est déconseillée avec les boissons alcoolisées ou les médicaments contenant de l'alcool, avec la cocaïne, avec des médicaments pouvant provoquer des troubles du rythme cardiaque, avec des médicaments dérivés de l'arsenic, avec certains médicaments agissant sur le système nerveux central, avec certains antiparasitaires, avec certains anti-infectieux, avec crizotinib, méquitazine, prucalopride, torémifène, vandétanib, vincamine par voie intraveineuse (voir Autres médicaments et la méthadone AP-HP).\n\nL'utilisation concomitante de METHADONE AP-HP et de médicaments sédatifs (médicaments agissant sur le système nerveux central) tels que les benzodiazépines ou médicaments apparentés peut augmenter le risque de somnolence, de difficultés à respirer (dépression respiratoire), de coma et peut entraîner la mise en jeu du pronostic vital. En raison de ces risques, la prescription concomitante de ces médicaments sédatifs devrait être réservée aux patients pour lesquels il n'existe pas d'autres options thérapeutiques.\n\nSi votre médecin décide de prescrire METHADONE AP-HP en même temps que des médicaments sédatifs, la dose et la durée du traitement concomitant devront être limitées.\n\nMerci d'informer votre médecin en cas de prise de médicaments sédatifs, et de suivre les recommandations de votre médecin concernant la dose. Il serait utile, d'informer vos proches, vos amis et votre entourage pour qu'ils soient au courant de ces symptômes mentionnés ci-dessus.\n\n## Insuffisance surrénalienne\n\nConsultez votre médecin ou votre pharmacien si vous ressentez l'un des symptômes suivants pendant que vous prenez de la méthadone :\n\n- Faiblesse, fatigue, manque d'appétit, nausées, vomissements ou pression artérielle basse.\n- Ces symptômes peuvent indiquer une production insuffisante de l'hormone cortisol par les surrénales, et vous pourriez avoir besoin de prendre une supplémentation hormonale.\n\n## Diminution des hormones sexuelles et augmentation de la prolactine\n\nUne utilisation à long terme peut entraîner une diminution des niveaux d'hormones sexuelles et une augmentation des niveaux de l'hormone prolactine. Contactez votre médecin si vous présentez des symptômes tels qu'une baisse de la libido, une impuissance ou une absence de menstruation (aménorrhée).\n\n## Accoutumance, dépendance et addiction\n\nCe médicament contient une substance opioïde appelée méthadone. L'utilisation répétée d'opioïdes peut entraîner une perte d'efficacité du médicament (risque d'accoutumance, c.-à-d que votre organisme s'habitue au médicament). L'utilisation répétée de METHADONE AP-HP peut également conduire à une dépendance, à un usage abusif et à une addiction, qui peuvent provoquer un surdosage pouvant menacer le pronostic vital. Le risque de survenue de ces effets indésirables augmente avec la dose et la durée d'utilisation.\n\nLa dépendance ou l'addiction peut entraîner une perte de contrôle de la quantité de médicament utilisée ou de la fréquence des prises. Si vous utilisez ce médicament comme antalgique, vous pourriez ressentir le besoin de poursuivre le traitement même s'il ne soulage pas vos douleurs.\n\nLe risque de dépendance ou d'addiction varie d'une personne à l'autre. Le risque de développer une dépendance ou une addiction à METHADONE AP-HP peut être plus élevé si :\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 27,
+   "markdown": "- Vous ou un membre de votre famille présentez des antécédents d'abus d'alcool, de médicaments sur ordonnance ou de drogues illicites ou des antécédents de dépendance à ces produits (« addiction »).\n- Vous fumez.\n- Vous présentez des antécédents de troubles de l'humeur (dépression, anxiété ou trouble de la personnalité) ou avez été suivi(e) par un psychiatre pour toute autre maladie mentale.\n\nSi vous remarquez l'apparition des signes suivants pendant le traitement avec METHADONE AP-HP, cela pourrait être un signe que vous présentez une dépendance ou une addiction.\n\n- Vous ressentez le besoin de dépasser la durée de traitement recommandée par votre médecin.\n- Vous ressentez le besoin de dépasser la dose recommandée.\n- Vous utilisez ce médicament à d'autres fins que celles pour lesquelles il vous a été prescrit (p. ex., pour rester calme ou vous aider à dormir).\n- Vous avez essayé plusieurs fois d'arrêter de prendre ce médicament ou de contrôler votre consommation, sans succès.\n- Vous vous sentez mal lorsque vous vous arrêtez de prendre ce médicament, et vous vous sentez mieux lorsque vous recommencez à le prendre (symptômes de sevrage).\n\nSi vous remarquez l'un de ces signes, parlez-en à votre médecin pour déterminer les modalités de traitement les mieux adaptées à votre cas, notamment pour savoir quand arrêter votre traitement et comment l'arrêter sans risque (voir rubrique 3 de la notice « Si vous arrêtez de prendre METHADONE AP-HP »).\n\n## Symptômes de sevrage\n\nL'utilisation chronique de METHADONE AP-HP peut entraîner une dépendance psychologique et physique et des symptômes de sevrage peuvent apparaître si l'arrêt du traitement est soudain. Lorsqu'il n'y a plus besoin de traitement par METHADONE AP-HP, il est conseillé de réduire progressivement la posologie afin d'éviter les symptômes de sevrage.\n\n## Troubles respiratoires liés au sommeil\n\nMETHADONE AP-HP peut entraîner des troubles respiratoires du sommeil tels qu'une apnée du sommeil (pauses respiratoires pendant le sommeil) et une hypoxémie du sommeil (faible taux d'oxygène dans le sang). Cela peut se traduire par des pauses respiratoires pendant le sommeil, des réveils nocturnes dus à un souffle court, des difficultés à rester endormi ou une somnolence excessive pendant la journée. Si vous, ou une autre personne, observez ces symptômes, contactez votre médecin. Il pourra envisager de réduire la dose.\n\n## Excipients\n\nPour METHADONE AP-HP, gélule\n\nCe médicament contient du lactose. Si votre médecin vous a informé(e) d'une intolérance à certains sucres, contactez-le avant de prendre ce médicament.\n\nCe médicament contient moins de 1 mmol (23 mg) de sodium par gélule, c'est-à-dire qu'il est essentiellement « sans sodium ». Tenir compte de la quantité totale de gélules prise par jour.\n\nPour METHADONE AP-HP, sirop\n\nSi votre médecin vous a informé(e) que vous avez une intolérance à certains sucres, contactez votre médecin avant de prendre ce médicament. Ce médicament peut être nocif pour les dents.\n\nCe médicament contient du saccharose (sucre) dont il faut tenir compte, si besoin, dans la ration journalière en cas de diabète ou de régime pauvre en sucre :\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 28,
+   "markdown": "|  Sirop | 5 mg/3,75 ml | 10 mg/7,5 ml | 20 mg/15 ml | 40 mg/15 ml | 60 mg/15 ml  |\n| --- | --- | --- | --- | --- | --- |\n|  Quantité de saccharose par flacon | 2 g | 4 g | 9 g | 9 g | 9 g  |\n\nCe médicament contient 1,6% de volume d'éthanol (alcool), c'est à dire jusqu'à :\n\n|  Sirop | 5 mg/3,75 ml | 10 mg/7,5 ml | 20 mg/15 ml | 40 mg/15 ml | 60 mg/15 ml  |\n| --- | --- | --- | --- | --- | --- |\n|  Quantité d'alcool par flacon | 50 mg | 100 mg | 200 mg | 200 mg | 200 mg  |\n|  Equivalence par flacon | 1,25 ml de bière ou 0,5 ml de vin | 2,5 ml de bière ou 1 ml de vin | 5 ml de bière ou 2 ml de vin | 5 ml de bière ou 2 ml de vin | 5 ml de bière ou 2 ml de vin  |\n\nL'utilisation de ce médicament est dangereuse chez les sujets alcoolo-dépendants et doit être prise en compte chez les femmes enceintes ou allaitant, les enfants et les groupes à haut risque tels que les insuffisants hépatiques ou les épileptiques.\n\n## Précautions\n\nPrévenez votre médecin avant de prendre METHADONE AP-HP :\n\n- si vous avez des troubles du rythme cardiaque, un ralentissement des battements du cœur, des antécédents de syncope ou des antécédents familiaux de mort subite,\n- si vous êtes atteint d'asthme,\n- si vous êtes atteint d'insuffisance respiratoire, rénale ou hépatique grave,\n- si vous êtes atteint d'insuffisance des glandes surrénales (maladie d'Addison),\n- si vous êtes atteint de myxœdème ou hypothyroïdie (maladies de la glande thyroïde),\n- si vous êtes atteint d'hypertrophie prostatique (augmentation du volume de la prostate),\n- si vous êtes atteint d'épilepsie ou de tendance aux crises épileptiques,\n- si vous êtes atteint de diabète,\n- si vous êtes enceinte.\n\nLa constipation est un effet indésirable connu de la méthadone. En cas de constipation pendant l'utilisation de METHADONE AP-HP, prévenez votre médecin, qui pourra vous proposer un traitement.\n\n## Enfants et adolescents\n\nLa méthadone est contre-indiquée chez l'enfant et l'adolescent de moins de 15 ans. Depuis la commercialisation des gélules de METHADONE AP-HP, des cas fatals d'ingestion accidentelle, en particulier chez des enfants, ont été rapportés.\n\n## Autres médicaments et METHADONE AP-HP\n\nInformez votre médecin ou pharmacien si vous prenez, avez récemment pris ou pourriez prendre tout autre médicament.\n\nCe médicament NE DOIT PAS ÊTRE UTILISÉ avec de la buprénorphine, du citalopram, de la\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 29,
+   "markdown": "dompéridone, de l'escitalopram, de l'hydroxyzine, du millepertuis, de la nalbuphine, du nalméfène, de la naltrexone, de l'oxybate de sodium ou de la pipéraquine (voir Ne prenez jamais METHADONE AP-HP).\n\nLes associations aux substances/médicaments suivants SONT A EVITER :\n\n- alcool et médicaments contenant de l'alcool,\n- médicaments pouvant provoquer des troubles du rythme cardiaque (amiodarone, disopyramide, dronédarone, hydroquinidine, quinidine, sotalol),\n- médicaments dérivés de l'arsenic,\n- certains médicaments agissant sur le système nerveux central (amisulpride, chlorpromazine, cyamémazine, dropéridol, flupentixol, fluphénazine, halopéridol, lévomépromazine, pimozide, pipampérone, pipotiazine, quétiapine, sulpiride, tiapride, zuclopenthixol),\n- certains antiparasitaires (chloroquine, halofantrine, luméfantrine, pentamidine, hydroxychloroquine),\n- certains anti-infectieux (cotrimoxazole, delamanide, érythromycine par voie intraveineuse, moxifloxacine, spiramycine),\n- crizotinib, méquitazine, prucalopride, torémifène, vandétanib, vincamine par voie intraveineuse (voir Avertissements et précautions),\n- cannabidiol (médicament utilisé pour traiter les convulsions),\n- la gabapentine et la prégabaline (médicaments utilisés pour traiter l'épilepsie, les douleurs d'origine nerveuse ou l'anxiété) peuvent augmenter le risque de surdosage d'opioïdes, de dépression respiratoire (difficultés à respirer) et menacer le pronostic vital.\n\nLe risque d'effets indésirables augmente si vous utilisez la méthadone en même temps que des antidépresseurs (tels que citalopram, duloxétine, escitalopram, fluoxétine, fluvoxamine, paroxétine, sertraline, venlafaxine, amitriptyline, clomipramine, imipramine, nortriptyline).\n\nContactez votre médecin si vous présentez les symptômes suivants :\n\n- des changements d'état mental (par exemple agitation, hallucinations, coma),\n- des battements rapides du cœur, une tension artérielle instable, de la fièvre,\n- une exagération des réflexes, des troubles de la coordination, une raideur musculaire,\n- des symptômes gastro-intestinaux (par exemple nausées, vomissements, diarrhées).\n\n## METHADONE AP-HP avec de l'alcool\n\nLa prise concomitante de boissons alcoolisées est déconseillée avec ce médicament (voir Avertissements et précautions).\n\n## Grossesse, allaitement et fertilité\n\nSi vous êtes enceinte ou que vous allaitez, si vous pensez être enceinte ou planifiez une grossesse, demandez conseil à votre médecin ou pharmacien avant de prendre ce médicament.\n\n## Grossesse\n\nL'utilisation de la méthadone, si elle est nécessaire et après avis de votre médecin, est possible pendant la grossesse.\n\nEn raison du passage de ce médicament dans la circulation sanguine du fœtus, son utilisation en cours de grossesse peut entraîner un syndrome de sevrage et une détresse respiratoire chez le nouveau-né. Une surveillance particulière de l'enfant est nécessaire.\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 30,
+   "markdown": "APAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]\n\n# Allaitement\n\nConsultez votre médecin si vous allaitez ou envisagez d'allaiter pendant que vous prenez de la méthadone car cela pourrait affecter votre enfant.\n\nSurveillez votre enfant afin de détecter des signes et des symptômes anormaux tels qu'une somnolence accrue (plus importante que d'habitude), des difficultés respiratoires ou une diminution du tonus musculaire. Consultez immédiatement votre médecin si vous constatez l'un de ces symptômes.\n\n# Fertilité\n\nL'utilisation à long terme des médicaments opioïdes peut entraîner une réduction de la fertilité chez les patients en âge de procréer.\n\nConcernant la fertilité masculine, la méthadone peut diminuer la testostérone dans le sang et abaisser le volume de l'éjaculat et la motilité des spermatozoïdes.\n\n# Conduite de véhicules et utilisation de machines\n\nLa vigilance et la réactivité peuvent être altérées de telle manière que l'aptitude à conduire des véhicules et à utiliser des machines en serait affectée voire complètement défaillante.\n\nPour consulter les effets secondaires éventuels affectant les compétences motrices et la concentration, voir la rubrique 4 de la notice du médicament.\n\nLorsque la posologie est stable, une interdiction totale de conduire des véhicules n'est pas nécessaire. Le médecin traitant doit évaluer la situation individuelle.\n\nVeuillez voir avec votre médecin si, ou dans quelles conditions, vous pouvez conduire un véhicule.\n\nMETHADONE AP-HP, gélule contient du lactose. METHADONE AP-HP, sirop en récipient unidose contient du saccharose et de l'alcool.\n\nL'utilisation de ce médicament est dangereuse chez les sujets alcoolo-dépendants et doit être prise en compte chez les femmes enceintes ou allaitant, les enfants et les groupes à haut risque tels que les insuffisants hépatiques ou les épileptiques.\n\n# 2. Comment prendre METHADONE AP-HP\n\nVeillez à toujours prendre ce médicament en suivant exactement les indications de votre médecin ou pharmacien. Vérifiez auprès de votre médecin ou pharmacien en cas de doute.\n\nLes doses sont individuelles.\n\nLe médicament est administré par voie orale.\n\nAvant de commencer votre traitement puis régulièrement pendant le traitement, votre médecin discutera avec vous de ce que vous attendez de l'utilisation de METHADONE AP-HP, du moment des prises et de la durée du traitement, des situations dans lesquelles vous devez le contacter, du moment où vous devrez arrêter le traitement.\n\n# Pour les gélules :\n\nNE SORTEZ JAMAIS LES GELULES A L'AVANCE DE LEUR PLAQUETTE THERMOFORMEE.\n\nTENEZ LA PLAQUETTE THERMOFORMEE HORS DE LA PORTEE ET DE LA VUE DES ENFANTS.\n\nNE PRENEZ PAS CE MEDICAMENT DEVANT DES ENFANTS.\n\nDécouper une unité de la plaquette thermoformée.\n\nPage 31 sur 58",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 31,
+   "markdown": "Peler chaque unité à partir du coin non scellé pour accéder à la feuille d'aluminium qui peut être percée afin de libérer la gélule.\n\nLes gélules doivent être avalées immédiatement après la sortie la plaquette thermoformée.\n\nSi vous avez l'impression que l'effet de METHADONE AP-HP, gélule est trop fort ou trop faible, consultez votre médecin ou votre pharmacien.\n\nSi vous avez pris plus de METHADONE AP-HP, gélule que vous n'auriez dû :\n\nUn surdosage en produits morphiniques constitue un DANGER VITAL, nécessitant un traitement immédiat par naloxone « prête à l'emploi » qui peut être répété en l'absence de réponse dans les 2 à 3 minutes. APPELEZ IMMEDIATEMENT LES SECOURS pour une prise en charge en urgence sous surveillance médicale.\n\nCela peut entraîner une hypoglycémie (diminution du taux de sucre dans le sang), un trouble cérébral (connu sous le nom de leucoencéphalopathie toxique).\n\nConsultez immédiatement votre médecin ou un centre antipoison.\n\nSi vous oubliez de prendre METHADONE AP-HP, gélule\n\nNe prenez pas de dose double pour compenser la dose que vous avez oublié de prendre.\n\nSi vous arrêtez de prendre METHADONE AP-HP, gélule\n\nN'arrêtez pas votre traitement sans en informer votre médecin.\n\nLorsqu'il n'y a plus besoin du traitement par METHADONE AP-HP, gélule, il est conseillé de réduire progressivement la posologie afin d'éviter les symptômes de sevrage.\n\nSi vous avez d'autres questions sur l'utilisation de ce médicament, demandez plus d'informations à votre médecin ou à votre pharmacien.\n\nPour les flacons unidoses :\n\nN'OUVREZ JAMAIS LE FLACON A L'AVANCE.\n\nTENEZ LE FLACON HORS DE LA PORTEE ET DE LA VUE DES ENFANTS.\n\nNE PRENEZ PAS CE MEDICAMENT DEVANT DES ENFANTS.\n\nPour ouvrir le flacon : posez-le sur un plan dur, puis appuyez sur le bouchon en le dévissant dans le sens indiqué par la flèche. Le sirop doit être entièrement bu immédiatement après ouverture du flacon.\n\n![img-1.jpeg](img-1.jpeg)\n\nNe pas conserver de flacon unidosе ouvert ou à demi-consommé.\n\nSi vous avez l'impression que l'effet de METHADONE AP-HP, sirop en récipient unidosе est trop fort ou trop faible, consultez votre médecin ou votre pharmacien.\n\nSi vous avez pris plus de METHADONE AP-HP, sirop en récipient unidosе que vous n'auriez dû :\n\nAPAC_CPC_FOR10 v01\n\nPUT-SP\n\n[METHADONE AP-HP]\n\nPage 32 sur 58",
+   "images": [
+    {
+     "id": "img-1.jpeg",
+     "top_left_x": 292,
+     "top_left_y": 664,
+     "bottom_right_x": 426,
+     "bottom_right_y": 795,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 32,
+   "markdown": "Un surdosage en produits morphiniques constitue un DANGER VITAL, nécessitant un traitement immédiat par naloxone « prête à l'emploi » qui peut être répété en l'absence de réponse dans les 2 à 3 minutes. APPELEZ IMMÉDIATEMENT LES SECOURS pour une prise en charge en urgence sous surveillance médicale.\n\nCela peut entraîner une hypoglycémie (diminution du taux de sucre dans le sang), un trouble cérébral (connu sous le nom de leucoencéphalopathie toxique).\n\nConsultez immédiatement votre médecin ou un centre antipoison.\n\n## Si vous oubliez de prendre METHADONE AP-HP, sirop en récipient unidose\n\nNe prenez pas de dose double pour compenser la dose que vous avez oubliée de prendre.\n\n## Si vous arrêtez de prendre METHADONE AP-HP, sirop en récipient unidose\n\nN'arrêtez pas votre traitement sans en informer votre médecin.\n\nLorsqu'il n'y a plus besoin du traitement par METHADONE AP-HP, sirop en récipient unidose, il est conseillé de réduire progressivement la posologie afin d'éviter les symptômes de sevrage.\n\nSi vous avez d'autres questions sur l'utilisation de ce médicament, demandez plus d'informations à votre médecin ou à votre pharmacien.\n\n## 3. Quels sont les effets indésirables éventuels de METHADONE AP-HP\n\nComme tous les médicaments, ce médicament peut provoquer des effets indésirables, mais ils ne surviennent pas systématiquement chez tout le monde.\n\nLes manifestations les plus graves sont : dépression ou arrêt respiratoire, hypotension sévère, troubles du rythme voire arrêt cardiaque.\n\nDes cas fatals d'ingestion accidentelle, en particulier chez des enfants ont été rapportés.\n\n## Effets indésirables très fréquents\n\nCes effets peuvent concerner plus de 1 personne sur 10 traitée par METHADONE AP-HP.\n\nConfusion, somnolence, contractions musculaires, constipation, vomissements, nausées, transpiration excessive.\n\n## Effets indésirables fréquents\n\nCes effets peuvent concerner jusqu'à 1 personne sur 100 traitée par METHADONE AP-HP.\n\nAppétit diminué, hallucination, anxiété, désorientation, ralentissement psychomoteur, agitation, cauchemars, trouble du sommeil, tremblement, céphalées, troubles de mémoire, sédation, perturbation de l'attention, troubles de l'équilibre, sensations d'étourdissement et de vertiges, rétrécissement pupillaire, troubles de l'accommodation, troubles du rythme cardiaque avec possibles anomalies à l'électrocardiogramme, hypotension, respiration lente, écoulement nasal, bouche sèche, sueurs nocturnes, démangeaisons, difficulté à la miction, fatigue, douleur, fréquence respiratoire diminuée, poids abaissé, chute.\n\n## Effets indésirables peu fréquents\n\nCes effets peuvent concerner jusqu'à 1 personne sur 1000 traitée par la méthadone AP-HP.\n\nInfections par des champignons, diminution du taux de potassium dans le sang, hallucination auditive, altération de l'état de conscience pouvant aller jusqu'à une perte de conscience brutale et brève et un coma, difficulté à effectuer un mouvement, titubation de la tête, hypersomnie, fourmillement, sécheresse oculaire et nasale, augmentation de la sécrétion lacrymale, vision trouble, vertige, troubles du rythme cardiaque pouvant aller jusqu'à un arrêt cardiaque, rougeur de peau avec sensation de chaleur,\n\nAPAC_CPC_FOR10 v01\n\nPUT-SP\n\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 33,
+   "markdown": "diminution de la pression artérielle lors du passage de la position couchée à la position debout, difficulté à respirer pouvant aller jusqu'à une insuffisance respiratoire aiguë et un arrêt respiratoire, diarrhée, éruption cutanée, incontinence urinaire, détérioration générale de l'état de santé, malaise.\n\n## Fréquence indéterminée :\n\nVous pourriez développer une dépendance à la méthadone AP-HP (pour plus d'informations, voir « Avertissements et précautions » à la rubrique 2 de la notice du médicament).\n\nHypoglycémie (diminution du taux de sucre dans le sang).\n\nApnée du sommeil (pauses respiratoires pendant le sommeil).\n\n## Déclaration des effets secondaires\n\nSi vous ressentez un quelconque effet indésirable, parlez-en à votre médecin ou votre pharmacien. Ceci s'applique aussi à tout effet indésirable qui ne serait pas mentionné dans cette notice. Vous pouvez également déclarer les effets indésirables directement via le système national de déclaration : Agence nationale de sécurité du médicament et des produits de santé (ANSM) et réseau des Centres Régionaux de Pharmacovigilance - Site internet : https://signalement.social-sante.gouv.fr\n\nEn signalant les effets indésirables, vous contribuez à fournir davantage d'informations sur la sécurité du médicament.\n\n## 4. Comment conserver METHODONE AP-HP\n\nTenir ce médicament hors de la vue et de la portée des enfants.\n\nConservez ce médicament dans un endroit sûr et sécurisé auquel personne d'autre que vous n'a accès. La prise de ce médicament par des personnes auxquelles il n'a pas été prescrit peut entraîner un risque grave pour leur santé et leur décès.\n\nN'utilisez pas ce médicament après la date de péremption indiquée pour les gélules sur la boîte et les plaquettes et pour les sirops en récipients unidose, sur la boîte et le flacon, après EXP. La date de péremption fait référence au dernier jour de ce mois.\n\nMETHADONE AP-HP, gélule : A conserver à une température ne dépassant pas 30°C.\n\nMETHADONE AP-HP, sirop : A conserver à une température ne dépassant pas 25°C.\n\nNe jetez aucun médicament au tout-à-l'égout ou avec les ordures ménagères. Demandez à votre pharmacien d'éliminer les médicaments que vous n'utilisez plus. Ces mesures contribueront à protéger l'environnement.\n\nVous trouverez dans chaque boîte de médicament, la notice destinée au patient laquelle ne mentionne pas l'indication du présent CPC mais vous informe notamment des contre-indications, mises en garde et effets indésirables. Elle est également consultable sur la base de données publique des médicaments : http://base-donnees-publique.medicaments.gouv.fr/.\n\nIl est indispensable que vous la lisiez attentivement. En effet, cette notice contient des informations importantes pour votre traitement et vous devez la montrer ainsi que la présente note d'information à tous les médecins que vous pouvez être amené à consulter.\n\n## Modalités de signalement des effets indésirables par le patient\n\nSi vous ressentez un quelconque effet indésirable, parlez-en à votre médecin ou à votre pharmacien.\n\nVous avez également la possibilité de signaler directement tout effet indésirable susceptible d'être lié au médicament via le portail de signalement : signalement.social-sante.gouv.fr\n\nVotre déclaration doit préciser que vous êtes pris en charge dans le contexte d'un CPC. En signalant les effets indésirables, vous contribuez à fournir davantage d'informations sur la sécurité de ce médicament.\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [
+    "https://signalement.social-sante.gouv.fr/",
+    "http://base-/",
+    "https://urldefense.com/v3/__https%3A/signalement.social-sante.gouv.fr/__%3B%21%21AoaiBx6H%21yxpDNFCdhn2RrTaapIgX4QXHdHf_wSc0hKuNMSvPZTxNAlljXlA0r-XzVyTgaFbu29lbqORdiJOp5dT6-3onDV-uGkQt-rBWU8Y%24"
+   ],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 34,
+   "markdown": "Bien sûr, votre décision d'accepter un traitement par METHADONE AP-HP est totalement libre et vous pouvez refuser le traitement si vous le souhaitez.\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]\nPage 35 sur 58",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 35,
+   "markdown": "Page 36 sur 58\n\n# ANNEXE 3 : Rappel des modalités de déclaration des effets indésirables\n\n## Qui déclare ?\n\nTout médecin, chirurgien-dentiste, sage-femme, infirmier ou pharmacien ayant eu connaissance d'un effet indésirable susceptible d'être dû au médicament, doit en faire la déclaration.\n\nLes autres professionnels de santé peuvent également déclarer tout effet indésirable suspecté d'être dû au médicament, dont ils ont connaissance.\n\nEn outre, les professionnels de santé sont encouragés à déclarer toute situation particulière (cf. paragraphe ci-dessous « Que déclarer ? »).\n\nLe patient ou son représentant légal ou la personne de confiance qu'il a désignée ou les associations agréées que pourrait solliciter le patient peut déclarer les effets indésirables/situations particulières (cf. paragraphe ci-dessous « Que déclarer ? ») qu'il, ou son entourage, suspecte d'être liés à l'utilisation du médicament.\n\n## Que déclarer ?\n\nTous les effets indésirables, graves et non graves, survenant dans des conditions d'utilisation conformes ou non conformes aux termes de l'autorisation, y compris en cas de surdosage, de mésusage, d'usage détourné, d'abus, d'erreur médicamenteuse, d'exposition professionnelle, d'interaction médicamenteuse, d'un défaut de qualité d'un médicament ou de médicaments falsifiés, d'une exposition en cours de grossesse (maternelle ou via le sperme), d'une exposition paternelle (altération potentielle des spermatozoïdes), d'une exposition au cours de l'allaitement.\n\nEn outre, il convient également de déclarer toute situation particulière :\n\n- toute erreur médicamenteuse sans effet indésirable, qu'elle soit avérée, ou interceptée en précisant la relation avec le médicament impliqué ainsi que tout risque d'erreur identifié,\n- toute suspicion d'inefficacité thérapeutique (partielle ou totale), en dehors des progressions naturelles de la maladie sous-jacente (en particulier avec les vaccins, les contraceptifs, les traitements de pathologies mettant en jeu le pronostic vital, les résistances inattendues à des traitements médicamenteux ou toute autre situation jugée cliniquement pertinente),\n- toute suspicion de transmission d'agents infectieux liée à un médicament ou à un produit,\n- toute exposition à un médicament au cours de la grossesse ou de l'allaitement sans survenue d'effet indésirable ;\n- toute situation jugée pertinente de déclarer.\n\n## Quand déclarer ?\n\nTous les effets indésirables/situations particulières doivent être déclarés dès que le professionnel de santé ou le patient en a connaissance.\n\n## Comment et à qui déclarer ?\n\n✓ Pour les professionnels de santé :\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 36,
+   "markdown": "La déclaration se fait préférentiellement directement sur le portail de signalement : signalement.social-sante.gouv.fr. La déclaration doit clairement indiquer que la prescription a été faite dans le contexte d'un cadre de prescription compassionnelle (CPC).\n\nD'autres supports de déclaration peuvent être utilisés, tels qu'un courrier, un compte rendu d'hospitalisation, un fax, un courriel ou un appel téléphonique, adressés directement au CRPV (Centre Régional de Pharmacovigilance) et au CEIP-A (Centre d'Evaluation et d'Information sur la Pharmacodépendance – Addictovigilance, pour les cas d'abus et de pharmacodépendance) du territoire duquel dépend le professionnel de santé. La liste indiquant l'adresse et les départements couverts par chaque CRPV et CEIP-A est disponible sur le site Internet de l'ANSM.\n\nPour les patients et/ou les associations de patients\n\nLa déclaration se fait auprès du médecin, du pharmacien ou de l'infirmier ou de tout autre professionnel de santé. Il est également possible de déclarer les effets indésirables/situations particulières directement via le portail de signalement : signalement.social-sante.gouv.fr en précisant que le traitement est administré dans le contexte d'un cadre de prescription compassionnelle (CPC).\n\nD'autres supports de déclaration peuvent être utilisés, tels qu'un courrier, un courriel, ou un appel téléphonique, adressés directement au CRPV ou au CEIP-A dont la personne ayant présenté l'effet indésirable dépend géographiquement. La liste indiquant l'adresse et les départements couverts par chaque CRPV ou CEIP-A est disponible sur le site Internet de l'ANSM.\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]\nPage 37 sur 58",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 37,
+   "markdown": "ANNEXE 4 : Disposition législatives et réglementaires relatives au CPC\n\n## Généralités\n\nL'article L.5121-12-1 III du code de la santé publique permet à l'Agence nationale de sécurité du médicament et des produits de santé (ANSM) d'élaborer un cadre de prescription compassionnelle (CPC) afin de sécuriser la prescription d'une spécialité pharmaceutique disposant d'une autorisation de mise sur le marché (AMM) en France, dans une indication non conforme à son AMM.\n\nIl s'agit d'une procédure dérogatoire exceptionnelle, d'une durée limitée à 3 ans, renouvelable.\n\nLe CPC permet de répondre à un besoin thérapeutique dès lors que le rapport bénéfice/risque du médicament est présumé favorable. Précisément, une spécialité pharmaceutique peut faire l'objet d'une prescription au titre d'un CPC en l'absence de spécialité de même principe actif, de même dosage et de même forme pharmaceutique disposant d'une AMM ou d'une autorisation d'accès précoce (AAP) dans l'indication ou les conditions d'utilisation considérées. Le prescripteur peut ainsi recourir au médicament dans le CPC pour répondre aux besoins spéciaux de son patient, appréciés à l'issue d'un examen effectif de ce dernier, et en se fondant sur les considérations thérapeutiques qui lui sont propres.\n\nIl peut s'accompagner le cas échéant d'un suivi des patients traités dans l'indication considérée, permettant de recueillir davantage d'informations sur l'efficacité, les effets indésirables, les conditions réelles d'utilisation ou les caractéristiques de la population de patients concernée.\n\n## Engagement des professionnels de santé\n\nLes professionnels de santé en charge de la prescription et de la délivrance d'une spécialité dans l'indication faisant l'objet d'un CPC s'engagent à respecter le protocole d'utilisation thérapeutique et de suivi des patients joint au CPC (cf. Chapitre 2 « Note d'information destinée aux professionnels de santé intervenant dans le CPC ») et le cas échéant à participer à la collecte de données.\n\n## Protocole d'utilisation thérapeutique et de suivi des patients\n\nLe protocole d'utilisation thérapeutique et de suivi des patients définit les critères de prescription, de dispensation et d'administration du médicament ainsi que les modalités de surveillance des patients traités.\n\nIl décrit également le cas échéant les modalités de collecte des données issues de ce suivi et les conditions réelles d'utilisation du médicament.\n\nLe protocole d'utilisation thérapeutique et de suivi des patients comporte les documents suivants :\n\n- Un argumentaire sur les données relatives à l'efficacité et à la sécurité de METHADONE AP-HP dans le CPC (cf. annexe 1).\n- Une note d'information à destination des patients sur les conditions d'utilisation du médicament dans le CPC (cf. annexe 2). Le patient peut également consulter la notice annexée à l'AMM, présente dans les boîtes et également consultable sur le site internet suivant : https://base-donnees-publique.medicaments.gouv.fr/\n- Une information à destination des professionnels de santé sur les conditions d'utilisation du médicament dans le CPC. Les prescripteurs sont par ailleurs invités à consulter le Résumé des Caractéristiques du Produit (RCP) annexé à l'AMM, consultable sur le site internet suivant : https://base-\n\nAPAC_CPC_FOR10 v01\n\nPUT-SP\n\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [
+    "https://base-donnees-publique.medicaments.gouv.fr/",
+    "https://base-donnees-publique.medicaments.gouv.fr/",
+    "https://base-donnees-publique.medicaments.gouv.fr/"
+   ],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 38,
+   "markdown": "donnees-publique.medicaments.gouv.fr/\n\n- un guide pour les professionnels de santé (cf Annexe 5),\n- une brochure pour les patients (cf Annexe 6),\n- Un rappel des modalités de déclaration des effets indésirables (cf. Annexe 3).\n- Un rappel des dispositions législatives et réglementaires relatives au CPC (cf. Annexe 4)\n\nLe PUT-SP et ses annexes sont disponibles sur le site Internet de l'ANSM (documents de référence – accès compassionnel/accès précoce – Référentiel des spécialités en accès dérogatoire - CPC en cours). Il est également mis à la disposition des professionnels de santé concernés, par le laboratoire.\n\n## Rôle du laboratoire\n\nLe titulaire de l'AMM du médicament ou l'entreprise en charge de son exploitation :\n\n- prend en charge le coût du suivi du médicament ;\n- met à disposition des professionnels de santé, les documents de bon usage suivants : un guide pour les professionnels de santé et une brochure pour les patients ;\n- établit un rapport de synthèse portant sur les informations relatives à la sécurité (données de pharmacovigilance et d'addictovigilance) de METHADONE AP-HP ainsi qu'un projet de résumé qu'il transmet à l'ANSM tous les 12 mois.\n\nLa période de suivi couvre la période comprise entre la date de début du CPC et la date d'anniversaire correspondante. Le délai de transmission du rapport par les laboratoires exploitants ne doit pas excéder deux mois.\n\nL'ANSM assure une surveillance nationale de l'utilisation de METHADONE AP-HP en collaboration, le avec le CRPV de Marseille et le CEIP-A de Marseille en charge du suivi national. Les données seront collectées et envoyées jusqu'à la fin de traitement du dernier patient inclus dans le CPC.\n\nLes résumés de ces rapports validés par l'ANSM sont publiés sur son site Internet : www.ansm.sante.fr.\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [
+    "https://base-donnees-publique.medicaments.gouv.fr/",
+    "https://ansm.sante.fr/documents/reference/referentiel-des-specialites-en-acces-derogatoire?checked%5B%5D=cpc+en+cours",
+    "https://ansm.sante.fr/documents/reference/referentiel-des-specialites-en-acces-derogatoire?checked%5B%5D=cpc+en+cours",
+    "https://ansm.sante.fr/documents/reference/referentiel-des-specialites-en-acces-derogatoire?checked%5B%5D=cpc+en+cours",
+    "http://www.ansm.sante.fr/"
+   ],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 39,
+   "markdown": "ANNEXE 5 : Outil de réduction des risques : Guide pour les professionnels de santé\n\n# 1. INDICATIONS DE METHADONE AP-HP DANS LE CADRE DU CPC\n\nDans le cadre du CPC mis en place par l'ANSM, METHADONE AP-HP est indiqué chez les adultes et les adolescents à partir de 15 ans, dans le traitement de fond de douleurs d'origine cancéreuse d'intensité modérée à sévère chez les patients qui ne sont pas soulagés de façon adéquate par d'autres opioïdes de palier III, en raison d'une efficacité insuffisante et/ou d'effets indésirables excessifs.\n\nLe traitement doit être initié par une équipe hospitalière spécialisée dans la prise en charge de la douleur d'origine cancéreuse ou une structure de soins palliatifs, et expérimentée dans l'utilisation de la méthadone. Après stabilisation, le traitement peut être poursuivi à domicile dans des conditions permettant de garantir la sécurité du patient.\n\nMETHADONE AP-HP ne doit pas être utilisé pour traiter d'autres types de douleur que celles mentionnées dans le CPC.\n\n# 2. LES CONTRE-INDICATIONS DE METHADONE AP-HP\n\n- Hypersensibilité à la méthadone ou à l'un des excipients,\n- Enfants et adolescents de moins de 15 ans,\n- Douleurs chroniques non cancéreuses,\n- Situations à risque élevé de dépression respiratoire, en particulier : patients naïfs aux opioïdes, douleurs aiguë ou post-opératoire (pas de possibilité de titration lors d'une utilisation de courte durée), insuffisance respiratoire sévère décompensée (en l'absence de ventilation artificielle),\n- Patients présentant un iléus paralytique constitué,\n- En association avec un agoniste-antagoniste morphinique (buprénorphine, nalbuphine), avec un antagoniste partiel morphinique (naltrexone, nalméfène), avec le citalopram, l'escitalopram, la dompéridone, l'hydroxyzine, le millepertuis, l'oxybate de sodium ou la pipéraquine.\n\n# 3. INFORMATIONS IMPORTANTES POUR LA SÉCURITÉ DE VOS PATIENTS\n\nMÉTHADONE AP-HP (chlorhydrate de méthadone) peut avoir des effets qui mettent en danger la vie du patient notamment :\n\n## 1. SURDOSAGE ET DEPRESSION RESPIRATOIRE\n\nUn surdosage d'opioïdes peut être identifié par l'association de trois symptômes communément désignés sous le terme de \" triade de l'overdose aux opioïdes \" :\n\n- myosis,\n- somnolence sévère,\n- bradypnée sévère.\n\nEn cas d'intoxication sévère, apnée, collapsus circulatoire, arrêt cardiaque et décès peuvent survenir. Dans quelques cas, le coma peut être associé à une hypothermie.\n\nAPAC_CPC_FOR10 v01\n\nPUT-SP\n\n[METHADONE AP-HP]\n\nPage 40 sur 58",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 40,
+   "markdown": "Comme avec les autres opioïdes, des cas d'encéphalopathie ont été rapportés.\n\nLa surveillance et l'évaluation des patients pendant la première semaine sont primordiales. En effet, lors de l'administration de méthadone, l'état d'équilibre est obtenu tardivement, avec en particulier un risque d'augmentation de la concentration plasmatique entre le 4ème et le 6ème jour, d'où une vigilance clinique accrue pendant cette période.\n\nDans ce contexte, pendant la première semaine de traitement, une évaluation de la douleur et des effets indésirables (surtout somnolence et fréquence respiratoire) devra être réalisée plusieurs fois par jour, associée à une surveillance cardiovasculaire (pouls, tension artérielle, ECG).\n\nSi les effets indésirables sont trop importants (somnolence en particulier), la dose doit être réduite de moitié.\n\nLa prise de méthadone avec de l'alcool ou des dépresseurs du système nerveux central (tels que tranquillisants, sédatifs, hypnotiques) peut augmenter le risque de dépression du système nerveux central.\n\nL'utilisation concomitante de méthadone et de médicaments sédatifs tels que les benzodiazépines ou des médicaments apparentés peut entraîner une sédation, une dépression respiratoire, un coma et le décès.\n\nPar conséquent, les patients recevant des dépresseurs du système nerveux central et de la méthadone doivent être encore plus étroitement surveillés pour détecter les signes de dépression respiratoire, sédation et hypotension.\n\nEn raison de ces risques, la prescription concomitante de ces médicaments sédatifs devrait être réservée aux patients pour lesquels il n'existe pas d'autres options thérapeutiques.\n\nDans le cas d'une décision de prescrire la méthadone en même temps que des médicaments sédatifs, la dose efficace la plus faible doit être utilisée et la durée du traitement doit être aussi courte que possible.\n\nL'initiation du traitement doit être réalisée au cours d'une hospitalisation avec une prescription initiale hospitalière et par une équipe hospitalière spécialisée dans la prise en charge de la douleur ou des soins palliatifs, et expérimentée dans l'utilisation de la méthadone.\n\nLe patient doit être hospitalisé lors de la phase de titration, du fait d'une surveillance attentive nécessaire afin de détecter tout signe de surdosage, en particulier afin de prévenir et prendre en charge tout risque de dépression respiratoire.\n\nCe risque est maximal durant les premiers jours après l'introduction de MÉTHADONE AP-HP.\n\nL'état d'équilibre est obtenu tardivement avec en particulier un risque de relargage des tissus vers le compartiment sanguin entre le 4ème et le 6ème jour d'où une vigilance accrue pendant cette période.\n\nUne perte de poids importante au cours du traitement doit conduire à une surveillance attentive pour déceler tout signe de surdosage qui pourrait être entraîné par un relargage soudain de la méthadone dans la circulation sanguine.\n\n## Conduite à tenir en cas de suspicion de surdosage ou d'ingestion accidentelle\n\nAprès avoir contacté immédiatement un service d'urgence, l'utilisation rapide de naloxone « prête à l'emploi » doit être initiée en cas de suspicion de surdosage.\n\nLe traitement symptomatique de la dépression respiratoire et de l'hypotension doit faire appel aux mesures de réanimation habituelles.\n\nUn surdosage aux opioïdes est traité par l'administration d'un antagoniste des récepteurs opioïdes, telle que la naloxone.\n\nCet antidote est disponible avec ou sans ordonnance sous forme de kit prêt à l'emploi. Si la personne\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 41,
+   "markdown": "en surdosage ne répond pas à la première dose de naloxone dans les 2 à 3 minutes, une seconde dose doit être administrée. Des doses supplémentaires peuvent être administrées en cas de besoin, en respectant les recommandations de la spécialité utilisée.\n\nLa méthadone ayant une durée d'action plus longue (jusqu'à 47h) que celle de la naloxone (20 minutes à 2h environ selon la voie d'administration), les symptômes d'un surdosage peuvent réapparaître à distance d'une première amélioration et peuvent nécessiter une administration répétée de la naloxone. Une surveillance de la personne est donc nécessaire dans l'attente des secours qui doivent être systématiquement alertés.\n\nAprès la prise en charge médicale, une surveillance de l'état de sédation et de dépression respiratoire du patient est nécessaire et doit être adaptée au contexte clinique de chaque patient.\n\n## 2. ALLONGEMENT DE L'INTERVALLE QT ET TORSADES DE POINTE\n\nDes cas d'allongement de l'intervalle QT et des torsades de pointe pouvant aboutir à une mort subite d'origine cardiaque ont été rapportés au cours de traitements par la méthadone, principalement pour des posologies élevées (&gt; 120 mg/j). La méthadone doit être administrée avec prudence, sous surveillance clinique, électrolytique (surveillance étroite de la kaliémie et de la magnésémie) et ECG. La surveillance ECG doit être réalisée chez tous les patients avant l'instauration de la méthadone, avec un autre ECG à la stabilisation de la posologie. La surveillance de l'ECG doit être poursuivie tout au long du traitement, et en particulier après chaque augmentation de posologie ou chez les patients présentant un risque d'allongement de l'intervalle QT.\n\nLa surveillance de l'ECG doit être poursuivie tout au long du traitement, et en particulier après chaque augmentation de posologie ou chez les patients présentant un risque d'allongement de l'intervalle QT, c'est-à-dire en cas :\n\n- d'antécédent connu d'allongement du QT (congénital ou acquis),\n- d'antécédents familiaux de mort subite,\n- de posologie élevée, supérieure à 120 mg/j,\n- de pathologie cardiaque évoluée,\n- de traitements médicamenteux connus pour provoquer une hypokaliémie, ou pour entraîner une bradycardie, ou pour inhiber significativement le métabolisme de la méthadone\n- de traitements médicamenteux susceptibles de donner des torsades de pointe : antiarythmiques de classe Ia (disopyramide, hydroquinidine, quinidine), antiarythmiques de classe III (amiodarone, dronédarone, sotalol), certains antiparasitaires (chloroquine, halofantrine, luméfantrine, pentamidine), arsénieux, certains macrolides (érythromycine IV, spiramycine), certains neuroleptiques (amilsupride, chlorpromazine, cyamémazine, dropéridol, flupentixol, fluphénazine, halopéridol, lévőmépromazine, pimozide, pipampérone, pipotiazine, quétiapine, sulpiride, tiapride, zuclopenthixol), crizotinib, délamanid, hydroxychloroquine, moxifloxacine, méquitazine, prucalopride, sulfaméthoxazole + triméthoprime, torémifène, vandétanib, vincamine IV.\n\nLa consommation de cocaïne pendant le traitement par méthadone est déconseillée car elle expose à un risque majoré de troubles du rythme ventriculaire notamment de torsades de pointe, pouvant provoquer une mort subite ou un arrêt cardiaque.\n\nPour les patients présentant un allongement marqué de l'intervalle QT (&gt; 500 ms) ou un autre trouble de la conduction, l'avis d'un cardiologue est recommandé avant l'instauration du traitement. Si cette anomalie est découverte pendant le traitement sous méthadone, une réévaluation du rapport bénéfice/risque doit être envisagée. Une diminution de la dose de méthadone, une modification du\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 42,
+   "markdown": "traitement associé susceptible de donner des torsades de pointe, ainsi que la suppression des autres facteurs de risque pourraient être nécessaires.\n\n## 3. INTOXICATIONS AVEC LA METHADONE ET INGESTION ACCIDENTELLE\n\nLa dose létale de la méthadone est de l'ordre de 1 mg/kg pour les enfants et les personnes naïves ou peu dépendantes aux opioïdes.\n\nAfin d'éviter tout risque d'ingestion accidentelle, les patients doivent être avertis de mettre les flacons ou les plaquettes thermoformées en sûreté, de ne jamais ouvrir les flacons à l'avance ou de sortir les gélules à l'avance de la plaquette thermoformée, de tenir les flacons ou les plaquettes hors de portée et de la vue des enfants et de ne pas prendre ce médicament devant les enfants.\n\nUn service d'urgence doit être contacté immédiatement en cas d'ingestion accidentelle ou de suspicion d'ingestion.\n\n## Mise à disposition de naloxone\n\nLors de l'instauration, du renouvellement du traitement par méthadone, en cas d'arrêt programmé (en raison de la perte de tolérance pharmacodynamique) ou de reprise de méthadone ou dans toute situation d'utilisation anormale (ingestion accidentelle, notamment par un enfant ou une personne naïve ou peu dépendante), il est recommandé de mettre systématiquement à la disposition des patients et de leur entourage un kit de naloxone prêt à l'emploi disponible avec ou sans ordonnance. Ces personnes peuvent être exposées à un risque de surdosage d'opioïdes.\n\nLa co-prescription systématique de naloxone doit être associée à une éducation appropriée du patient et / ou de l'entourage en cas de surdosage : situations à risques, signes / symptômes, utilisation appropriée de naloxone pour la réanimation et instructions pour l'orientation vers les soins d'urgence.\n\n## 4. DEPENDANCE, MESUSAGE, UTILISATION HORS AMM, ABUS ET USAGE DETOURNE DE MÉTHADONE AP-HP (spécifiques à la classe thérapeutique des opioïdes) ou Addiction / Accoutumance / Dépendance / Trouble de l'usage d'opioïdes (abus et dépendance)\n\nLa méthadone est un antalgique opioïde et est intrinsèquement très addictive. Elle présente une longue demi-vie, et peut donc s'accumuler. Une dose unique permettant de soulager les symptômes peut, en cas de prise quotidienne, entraîner une accumulation et, potentiellement, le décès.\n\nComme avec les autres opioïdes, une accoutumance ainsi qu'une dépendance physique et/ou psychologique peuvent s'installer en cas d'administration répétée de méthadone.\n\nL'abus ou le mésusage intentionnel de METHADONE AP-HP peut entraîner un surdosage et/ou le décès.\n\nLe risque d'apparition d'un trouble de l'usage d'opioïde est plus élevé chez les patients présentant des antécédents personnels et/ou familiaux (parent ou frère/sœur) de troubles liés à la consommation de substances (notamment d'un trouble de l'usage d'alcool), chez les fumeurs et chez les patients présentant des antécédents personnels d'autres troubles mentaux (p. ex., trouble dépressif majeur, anxiété et troubles de la personnalité).\n\nL'apparition de signes de conduite toxicophile (p. ex., demande précoce de renouvellement d'ordonnance) doit être surveillée. Cela inclut un examen de la consommation concomitante d'opioïdes et de médicaments psychoactifs (p. ex. benzodiazépines). Chez les patients présentant des signes et symptômes de TUO, une consultation avec un addictologue doit être envisagée.\n\n## 5. ABUS ET MESUSAGE\n\nLa méthadone est un stupéfiant qui peut donner lieu à un mésusage et un usage abusif. L'usage\n\nAPAC_CPC_FOR10 v01\n\nPUT-SP\n\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 43,
+   "markdown": "détourné peut entraîner des effets indésirables graves pouvant être fatals. La méthadone doit être utilisée avec précaution chez les patients présentant ou ayant présenté des troubles d'usage de substance, y compris d'alcool.\n\nMETHADONE AP-HP ne doit pas être utilisé pour traiter d'autres types de douleur que celles d'origine cancéreuse d'intensité modérée à sévère (comme traitement de fond).\n\n## EN RESUME AVANT L'INITIATION, VERIFIEZ LES ELEMENTS SUIVANTS :\n\n|  - Le patient souffre de douleurs cancéreuses | ✓  |\n| --- | --- |\n|  - Le patient a eu au préalable un traitement opioïde de niveau III | ✓  |\n|  - Le patient ne présente pas de contre-indication | ✓  |\n|  - Les co-prescriptions ont été prises en compte dans le calcul de la dose | ✓  |\n|  - Le risque éventuel d'allongement du QT a été évalué | ✓  |\n|  - Le schéma de titration a été défini | ✓  |\n\n## 4. INITIATION DU TRAITEMENT PAR METHADONE AP-HP DANS LE CADRE DU CPC\n\n### 1. TITRATION\n\nPlusieurs protocoles peuvent être utilisés pour initier un traitement par MÉTHADONE AP-HP parmi lesquels deux protocoles ont été utilisés dans l'étude clinique ayant évalué la méthadone dans les douleurs cancéreuses (EQUIMETH2) sans supériorité d'efficacité de l'un par rapport à l'autre.\n\nLe choix du protocole à utiliser lors de l'instauration du traitement est laissé à l'appréciation de l'équipe hospitalière.\n\nLa dose unitaire de MÉTHADONE AP-HP lors de l'initiation ne doit pas dépasser 30 mg par prise.\n\nLa posologie doit être ajustée au cas par cas en fonction de l'utilisation moyenne quotidienne d'analgésiques jusqu'à ce qu'un équilibre entre efficacité analgésique et tolérance soit atteint. L'ajustement de la posologie peut être fait toutes les 24-48 heures. Toute augmentation de posologie présente un risque de surdosage qui doit être surveillé. En cas de mauvaise tolérance d'effets indésirables, la dose suivante peut être diminuée ou les intervalles modifiées (p.ex. toutes les 8 heures ou toutes les 12 heures).\n\nLa forme gélule ou sirop sera privilégiée en fonction des possibilités de prise par le patient.\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 44,
+   "markdown": "LE CHOIX DU PROTOCOLE DÉPEND DE LA SITUATION CLINIQUE DU PATIENT ET EST LAISSÉ À L'APPRECIATION DE L'ÉQUIPE HOSPITALIÈRE.\n\nAUTOCONTROLE DE LA DOSE PAR LE PATIENT PROTOCOLE \"À LA DEMANDE\" (DEM)⁴\n\nEquilibration par administration à la demande par le patient lui-même : pas de prise imposée par un horaire régulier et le patient ne prendra une dose que s'il a mal.\n\nLe délai d'action rapide de la méthadone (15 minutes) permet la réalisation de cette antalgie autocontrôlée et autorise l'arrêt de l'opioïde précédent avec un relais d'emblée par méthadone sans prise concomitante.\n\nDÉTERMINATION DE LA DOSE D'INITIATION\n\n|  Opiode précédent | Morphine Equivalent Oral (MEO) | Dose unitaire  |\n| --- | --- | --- |\n|   |  | 10% MEO 30 mg max par prise  |\n\nUn calculateur en ligne est disponible pour la conversion de la posologie de l'opioïde précédent en MEO : https://opioconvert.fr\n\n![img-2.jpeg](img-2.jpeg)\n\nPoursuite du traitement avec 2 doses par jour + interdoses si nécessaire\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]\nPage 45 sur 58",
+   "images": [
+    {
+     "id": "img-2.jpeg",
+     "top_left_x": 156,
+     "top_left_y": 444,
+     "bottom_right_x": 534,
+     "bottom_right_y": 812,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 45,
+   "markdown": "# CONVERSION À DOSE FIXE AVEC CHEVAUCHEMENT AVEC LE TRAITEMENT OPIOÏDE ANTÉRIEUR (3DS)\n\nRelais progressif pour éviter un syndrome de sevrage lié à l'arrêt de l'opioïde antérieur et pour laisser le temps à la méthadone de saturer les graisses.\n\n![img-3.jpeg](img-3.jpeg)\n\nUn calculateur en ligne est disponible pour la conversion de la posologie de l'opioïde précédent en MEO : https://opioconvert.fr\n\n![img-4.jpeg](img-4.jpeg)\n\n## VI. SUIVI DU TRAITEMENT\n\nAprès stabilisation du patient, le relais du traitement peut être réalisé par un médecin traitant.\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [
+    {
+     "id": "img-3.jpeg",
+     "top_left_x": 149,
+     "top_left_y": 275,
+     "bottom_right_x": 495,
+     "bottom_right_y": 357,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-4.jpeg",
+     "top_left_x": 128,
+     "top_left_y": 402,
+     "bottom_right_x": 511,
+     "bottom_right_y": 783,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 46,
+   "markdown": "Une attention toute particulière doit être suivie concernant les interactions médicamenteuses qui peuvent conduire à des surdosages, des dépressions respiratoires et ou à des torsades de pointe.\n\n## A la sortie du patient, vérifiez les éléments suivants :\n\n|  - Les doses de MÉTHADONE AP-HP® sont stables et la douleur est bien contrôlée. | ✓  |\n| --- | --- |\n|  - Le patient (et son entourage) - a pris connaissance de la brochure patient. | ✓  |\n|  - est formé à l'ouverture des flacons/blisters sécurisés. | ✓  |\n|  - est informé des risques vitaux encourus en cas de prise par un patient naïf et en particulier un enfant et de la nécessité de conserver MÉTHADONE AP-HP® en dehors de la vue et de la portée des enfants. | ✓  |\n|  - Le patient et son entourage sont informés des signes de surdosage de MÉTHADONE AP-HP® et de la nécessité de demander une aide médicale immédiate (appeler les secours 15 ou 112). | ✓  |\n|  - Le patient et son entourage connaissent la disponibilité d'un antidote au surdosage : la naloxone. | ✓  |\n|  - Le patient et son entourage sont informés des risques cardiaques et de la nécessité d'un suivi régulier ECG | ✓  |\n|  - Les médecins référents du patient sont informés de la mise en route d'un traitement par MÉTHADONE AP-HP® chez leur patient et des modalités de surveillance. | ✓  |\n\n## Arrêt du traitement\n\nComme tout traitement analgésique opioïde, le traitement par MÉTHADONE AP-HP doit être arrêté progressivement afin d'éviter les symptômes de sevrage.\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 47,
+   "markdown": "# GRILLE DE SUIVI DU TRAITEMENT\n\nDate : ___/___/____  Jour de titration : J____\n\n|  HOPITAL : | GRILLE DE SURVEILLANCE PENDANT LA TITRATION DE MÉTHADONE AP-HP®  |\n| --- | --- |\n|  Etiquette | SERVICE :  |\n\n|  OPIOIDE A REMPLACER | MÉTHADONE AP-HP  |\n| --- | --- |\n|  NOM | EQUIVALENT MEO A J0  |\n|  |   |\n|  DOSE PAR PRISE | SCHEMA DE TITRATION  |\n|   | Autocontrôle Dose Fixe  |\n|  DOSE MAXIMUM | DOSE PAR PRISE  |\n|   | Posologie  |\n|   |  |\n|   |  Nombre de prises  |\n|   |  |\n|   |  INTERDOSES  |\n|   |  Posologie  |\n|   |  |\n|   |  Nombre maximum  |\n|   |  |\n|   |  Intervalle de sécurité  |\n|   |  |\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]\nPage 48 sur 58",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 48,
+   "markdown": "ECHELLE DE SEDATION DE RUDKIN\n\n|  SCORE | ETAT DU PATIENT  |\n| --- | --- |\n|  1 | Eveillé, orienté ☐  |\n|  2 | Somnolent ☐  |\n|  3 | Yeux fermés, répondant à l'appel ☐  |\n|  4 | Yeux fermés, répondant à une stimulation tactile légère* ☐  |\n|  5 | Yeux fermés, ne répondant pas à une stimulation tactile légère* ☐  |\n\n*Pincement ferme, mais non douloureux, du lobe de l'oreille.\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]\nPage 49 sur 58",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 49,
+   "markdown": "|  HEURE | — ¹ — | — ¹ — | — ¹ — | — ¹ — | — ¹ — | — ¹ — | — ¹ —  |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n|  DOULEUR EVA/EN |  |  |  |  |  |  |   |\n|  ACCÈS DOULOUREUX PAROXYSTIQUES NOMBRE/HEURE |  |  |  |  |  |  |   |\n|  PRESSION ARTÉRIELLE |  |  |  |  |  |  |   |\n|  PRÉQUENCE CARDIAGUE |  |  |  |  |  |  |   |\n|  PRÉQUENCE RESPIRATOIRE |  |  |  |  |  |  |   |\n|  SCORE DE RUOKIN' |  |  |  |  |  |  |   |\n|  TRAITEMENT ZORYON (SI OUI, DOSE RECUE) |  |  |  |  |  |  |   |\n|  TRAITEMENT ADJUVANT - NOM - DOSE - HEURE |  |  |  |  |  |  |   |\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]\nPage 50 sur 58",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 50,
+   "markdown": "ANNEXE 6 : Outil de réduction des risques : Guide pour les patients et leur entourage\n\n# FICHE MÉMO\n\nCOORDONNÉES DU MÉDECIN\nINITIATEUR DU TRAITEMENT\n\nNOM :\n\nSERVICE :\n\nTÉLÉPHONE :\n\nCOORDONNÉES DU MÉDECIN TRAITANT\n\nNOM :\n\nTÉLÉPHONE :\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]\nPage 51 sur 58",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 51,
+   "markdown": "APAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]\n\n# CE QUE VOUS DEVEZ SAVOIR\n\nVous venez de débuter un traitement par METHADONE AP-HP pour soulager vos douleurs liées au cancer.\n\nCe traitement appartient à la famille des opioïdes, comme la morphine, et possède, à ce titre, des propriétés antalgiques permettant de soulager efficacement des douleurs intenses quelquefois résistantes aux autres opioïdes.\n\nTout comme les autres opioïdes, il est nécessaire d'ajuster précisément et individuellement les doses en fonction du niveau de votre douleur et en prenant en compte votre tolérance au traitement.\n\nComme tout autre médicament, METHADONE AP-HP peut également entraîner des effets indésirables et est susceptible d'interagir avec vos autres traitements.\n\nEnfin, ce traitement vous a été spécifiquement prescrit et ne peut en aucun cas être donné à une autre personne, même en cas de symptômes douloureux. En effet, une dose, même faible, peut être mortelle ou provoquer un surdosage grave chez toute personne qui n'aurait jamais pris METHADONE AP-HP, en particulier chez l'enfant.\n\nCe guide reprend les informations essentielles que vous devez connaître pour utiliser METHADONE AP-HP en toute sécurité. Elle ne remplace pas la notice dans laquelle vous trouverez l'ensemble des informations relatives à votre traitement et que vous devez lire attentivement, ni même la prescription de votre médecin que vous devez suivre notamment pour la posologie.\n\n# Qui peut me prescrire METHADONE AP-HP ?\n\nVotre traitement par METHADONE AP-HP est initié par un médecin hospitalier, dans le cadre d'une hospitalisation et a pour objectif de soulager les douleurs d'origine cancéreuse.\n\nCette initiation en milieu hospitalier permet de procéder à la « titration » de votre traitement, c'est-à-dire de définir la dose optimale et détecter tout signe de surdosage, en particulier de prévenir et, le cas échéant, de prendre en charge tout risque de dépression respiratoire.\n\nCe traitement pourra, par la suite, être renouvelé par votre médecin traitant ou tout autre médecin spécialiste référent après que la posologie optimale ait été obtenue.\n\n# Comment prendre METHADONE AP-HP ?\n\nMETHADONE AP-HP existe en plusieurs dosages et sous 2 formes : sirop et gélule, à prendre par voie orale. La forme la plus adaptée vous sera prescrite par votre médecin.\n\nVeuillez toujours prendre ce médicament en suivant exactement les indications de votre médecin ou de votre pharmacien, en respectant les doses utilisées et le nombre de prises par jour.\n\nLes prises seront généralement espacées sur la journée. Vérifiez auprès de votre médecin ou pharmacien en cas de doute.\n\nEn cas d'inefficacité ou de problème de tolérance, ne modifier jamais les doses vous-mêmes. Contactez le médecin en charge du traitement de vos douleurs pour envisager l'adaptation de votre traitement.\n\nPage 52 sur 58",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 52,
+   "markdown": "N'arrêtez et ne modifiez pas votre traitement sans avis médical. Votre médecin vous indiquera comment arrêter METHADONE AP-HP.\n\nSi vous avez d'autres questions sur l'utilisation de ce médicament, demandez plus d'informations à votre médecin ou à votre pharmacien.\n\n## Quels effets indésirables peuvent survenir ?\n\nVotre traitement par méthadone peut provoquer des effets indésirables.\n\n## Les effets indésirables les plus fréquents sont :\n\n- La somnolence, dans ce cas, vous ne devez pas conduire ou utiliser des machines\n- La transpiration excessive,\n- La constipation, en cas de constipation pendant l'utilisation de METHADONE AP-HP, prévenez votre médecin, qui pourra vous proposer un traitement,\n- Les nausées,\n- Les vomissements,\n- La confusion,\n- Les myoclonies.\n\nDans tous les cas, là aussi, n'hésitez pas à en discuter avec votre médecin traitant, avec votre pharmacien qui délivre votre traitement, aux membres de l'équipe du centre ou à tous les professionnels de santé que vous rencontrez.\n\n## Les manifestations les plus graves sont :\n\n- dépression ou arrêt respiratoire,\n- hypotension sévère,\n- trouble du rythme voire arrêt cardiaque, nécessitant une surveillance tout le long du traitement.\n- choc (effondrement de la pression sanguine)\n\nL'initiation du traitement par METHADONE AP-HP au cours d'une hospitalisation dans un service spécialisé et un suivi adapté ont pour objectif de trouver la bonne posologie et de prévenir les risques de dépression respiratoire et de troubles du rythme.\n\nChez certains patients, ce traitement peut affecter le rythme cardiaque, parfois de manière grave, mettant ainsi leur vie en danger.\n\nAPPELEZ\nIMMÉDIATEMENT\n\n![img-5.jpeg](img-5.jpeg)\n\nSi vous ressentez des malaises ou un rythme cardiaque plus rapide ou irrégulier, il est crucial d'en informer directement votre médecin.\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]\nPage 53 sur 58",
+   "images": [
+    {
+     "id": "img-5.jpeg",
+     "top_left_x": 303,
+     "top_left_y": 804,
+     "bottom_right_x": 413,
+     "bottom_right_y": 845,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 53,
+   "markdown": "Page 54 sur 58\n\n# Quelles sont les associations pouvant entraîner des conséquences graves pour votre santé ?\n\nLorsque vous avez un traitement avec de la méthadone l'association est contre indiqué avec les médicaments suivants : la buprénorphine, le citalopram, la dompéridone, l'escitalopram, l'hydroxyzine, le millepertuis, la nalbuphine, le nalméfène, la naltrexone, l'oxybate de sodium ou la pipéraquine.\n\nLa prise concomitante de METHADONE AP-HP est déconseillée avec les boissons alcoolisées ou les médicaments contenant de l'alcool, avec la cocaïne, avec des médicaments pouvant provoquer des troubles du rythme cardiaque, avec des médicaments dérivés de l'arsenic, avec certains médicaments agissant sur le système nerveux central, avec certains antiparasitaires, avec certains anti-infectieux, avec le crizotinib, la méquitazine, le prucalopride, le torémifène, le vandétanib, la vincamine par voie intraveineuse.\n\nL'utilisation concomitante de METHADONE AP-HP et de médicaments sédatifs (médicaments agissant sur le système nerveux central) tels que les benzodiazépines ou médicaments apparentés peut augmenter le risque de somnolence, de difficultés à respirer (dépression respiratoire), de coma et peut entraîner la mise en jeu du pronostic vital.\n\nIl est donc IMPORTANT de signaler à votre prescripteur tous les traitements que vous prenez y compris ceux à base de plantes.\n\nIl est aussi important que vous informiez tous les médecins que vous consultez, que vous prenez un traitement par METHADONE AP-HP.\n\n# Comment reconnaître un surdosage ?\n\n![img-6.jpeg](img-6.jpeg)\nDifficultés à respirer\n\n![img-7.jpeg](img-7.jpeg)\nPerte de connaissance\n\n![img-8.jpeg](img-8.jpeg)\nPupilles rétrécies*\n\nSi plusieurs de ces signes sont présents en même temps, ils vous exposent à un risque de décès par surdosage (aussi appelée overdose).\n\n# D'autres signes peuvent apparaître :\n\n- Difficultés à parler\n- Mal de tête\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [
+    {
+     "id": "img-6.jpeg",
+     "top_left_x": 230,
+     "top_left_y": 511,
+     "bottom_right_x": 320,
+     "bottom_right_y": 600,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-7.jpeg",
+     "top_left_x": 357,
+     "top_left_y": 511,
+     "bottom_right_x": 447,
+     "bottom_right_y": 600,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-8.jpeg",
+     "top_left_x": 295,
+     "top_left_y": 645,
+     "bottom_right_x": 384,
+     "bottom_right_y": 734,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 54,
+   "markdown": "- Hallucinations ou délires\n- Lèvres / ongles bleus\n- Transpiration excessive\n- Pâleur\n- Battements de cœur irréguliers\n- Convulsions\n\n* Attention la pupille rétrécie peut ne pas être présente, même en cas de surdosage, car la consommation d'autres substances peut masquer ce signe. Le rétrécissement de la pupille trouvé seul peut simplement indiquer une imprégnation en opioïde (méthadone ou autre opioïde).\n\n## Comment réagir à un surdosage d'opioïdes ?\n\nSi vous pensez vous trouvez devant une personne en train de faire un surdosage de METHADONE AP-HP, appelez immédiatement les secours (15, 112 ou 18).\n\n![img-9.jpeg](img-9.jpeg)\n\nUn surdosage constitue toujours une urgence vitale.\n\nPour pouvoir réagir rapidement à un surdosage d'opioïde, votre médecin vous a prescrit l'antidote de la méthadone et des autres opioïdes : la NALOXONE.\n\nVous devrez avoir reçu une formation sur les signes d'un surdosage aux opioïdes et le mode d'administration de la naloxone.\n\n![img-10.jpeg](img-10.jpeg)\n\nAPAC_CPC_FOR10 v01\n\nPUT-SP\n\n[METHADONE AP-HP]\n\nPage 55 sur 58",
+   "images": [
+    {
+     "id": "img-9.jpeg",
+     "top_left_x": 306,
+     "top_left_y": 372,
+     "bottom_right_x": 408,
+     "bottom_right_y": 411,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-10.jpeg",
+     "top_left_x": 121,
+     "top_left_y": 577,
+     "bottom_right_x": 485,
+     "bottom_right_y": 862,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 55,
+   "markdown": "Informez votre entourage que vous avez un KIT de NALOXONE « prêt à l'emploi » qui pourra être utilisée en cas de surdosage et rendez le kit accessible.\n\n![img-11.jpeg](img-11.jpeg)\n\nSon administration rapide peut combattre temporairement les effets d'un surdosage et permettre d'attendre l'arrivée des secours.\n\nLes effets de la naloxone peuvent se dissiper avant que la personne ne se soit complètement remise du surdosage. Par conséquent, même après une période d'amélioration, les symptômes du surdosage peuvent réapparaître. Plusieurs doses de naloxone peuvent être administrées toutes les 2 à 3 minutes si aucune amélioration n'est observée ou si les symptômes réapparaissent. Appelez les secours dans tous les cas.\n\n## Qu'est-ce que le phénomène de dépendance à METHADONE AP-HP ?\n\nLorsque METHADONE AP-HP est utilisé sur une longue durée, une dépendance psychologique et physique peut apparaître, c'est-à-dire une utilisation de METHADONE AP-HP en l'absence de symptômes ou de façon non adaptée.\n\nUn usage abusif de votre traitement peut être dangereux et potentiellement mortel en cas de surdosage (= overdose).\n\n## Comment évaluer et suivre votre risque de dépendance ?\n\nIl est important de reconnaître les signes de dépendance pour minimiser ces risques :\n\n- Ressentez-vous le besoin de dépasser la dose recommandée par votre médecin ?\n- Ressentez-vous le besoin de prolonger la durée de traitement recommandée par votre médecin ?\n- Utilisez-vous la méthadone à d'autres fins que celles prescrites, comme rester calme ou vous aider à dormir ?\n- Avez-vous essayé d'arrêter de prendre ce médicament ou de contrôler votre consommation plusieurs fois mais sans succès ?\n- Vous sentez-vous mal lorsque vous arrêtez de prendre votre méthadone et mieux lorsque vous la reprenez (symptômes de sevrage) ?\n\nVotre médecin modifiera votre traitement si vous avez de tels signes.\n\nMETHADONE AP-HP doit être utilisé avec une précaution particulière chez les patients présentant des antécédents d'abus d'alcool ou d'autres substances ou de consommation de drogues.\n\n## Que faire si j'oublie de prendre METHADONE AP-HP ?\n\nNe prenez surtout pas de dose double pour compenser la dose que vous avez oubliée de prendre. N'hésitez pas à contacter votre médecin qui vous a prescrit METHADONE AP-HP.\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [
+    {
+     "id": "img-11.jpeg",
+     "top_left_x": 118,
+     "top_left_y": 128,
+     "bottom_right_x": 194,
+     "bottom_right_y": 204,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 56,
+   "markdown": "Page 57 sur 58\n\n# OU DOIS-JE RANGER METHADONE AP-HP ?\n\nMETHADONE AP-HP doit être rangé dans un endroit sûr, fermé et hors de la vue et de la portée des enfants.\n\n- CONSERVEZ VOS MEDICAMENTS DANS UN ENDROIT FERMÉ, SI POSSIBLE EN HAUTEUR ET SOUS CLÉ.\n- NE LAISSEZ PAS CE MEDICAMENT À LA VUE ET À LA PORTÉE DES ENFANTS.\n- NE PRENEZ PAS CE MEDICAMENT DEVANT DES ENFANTS.\n- N'OUVREZ JAMAIS LE FLACON À L'AVANCE OU NE SORTEZ JAMAIS LES GÉLULES À L'AVANCE.\n\n# SURDOSAGE ET PRISE ACCIDENTELLE DE METHADONE AP-HP\n\nMÉTHADONE AP-HP, sirop ou gélule vous a été personnellement prescrit.\n\nNe le donnez à AUCUNE autre personne. Cela pourrait nuire gravement à sa santé et provoquer son décès.\n\nUne dose, même faible de METHADONE AP-HP peut être mortelle ou provoquer un surdosage grave chez toute personne qui n'aurait jamais pris METHADONE AP-HP et en particulier chez l'enfant.\n\nDes cas fataux d'ingestion accidentelle, en particulier chez les enfants ont été rapportés avec la méthadone.\n\nUn surdosage en METHADONE AP-HP* constitue un DANGER VITAL, nécessitant un traitement en urgence sous surveillance médicale.\n\nEn cas d'ingestion accidentelle ou en cas de doute, la personne ayant absorbé METHADONE AP-HP* doit être conduite immédiatement au service des urgences ou au centre anti-poison le plus proche. Rapportez les boîtes/flacons de METHADONE AP-HP*, cela pourra aider à la prise en charge.\n\n# À RETENIR !\n\n- Tenez toujours le flacon ou la plaquette hors de portée et de la vue des enfants.\n- N'ouvrez jamais le flacon à l'avance ou ne sortez jamais les gélules à l'avance de leur plaquette.\n- Ne prenez pas METHADONE AP-HP* devant les enfants.\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 57,
+   "markdown": "Des informations détaillées sur METHADONE AP-HP sont disponibles sur la base de données publique des médicaments : http://www.base-données-publique.médicaments.gouv.fr\n\nSi vous ressentez un quelconque effet indésirable, parlez-en à votre médecin ou à votre pharmacien. Ceci s'applique aussi à tout effet indésirable qui ne serait pas mentionné dans la notice d'information.\n\nVous pouvez également déclarer les effets indésirables directement via le portail de signalement des événements sanitaires indésirables du ministère chargé de la santé [signalement.social-sante.gouv.fr](signalement.social-sante.gouv.fr)\n\nAPAC_CPC_FOR10 v01\nPUT-SP\n[METHADONE AP-HP]\nPage 58 sur 58",
+   "images": [],
+   "dimensions": {
+    "dpi": 87,
+    "height": 1018,
+    "width": 720
+   },
+   "tables": [],
+   "hyperlinks": [
+    "http://www.base-donn%C3%A9es-publique.m%C3%A9dicaments.gouv.fr/",
+    "http://www.base-donn%C3%A9es-publique.m%C3%A9dicaments.gouv.fr/",
+    "https://urldefense.com/v3/__https%3A/signalement.social-sante.gouv.fr/__%3B%21%21AoaiBx6H%21yxpDNFCdhn2RrTaapIgX4QXHdHf_wSc0hKuNMSvPZTxNAlljXlA0r-XzVyTgaFbu29lbqORdiJOp5dT6-3onDV-uGkQt-rBWU8Y%24"
+   ],
+   "header": null,
+   "footer": null
+  }
+ ],
+ "model": "mistral-ocr-latest",
+ "usage_info": {
+  "pages_processed": 58,
+  "doc_size_bytes": 1203136
+ },
+ "document_annotation": null
+}
