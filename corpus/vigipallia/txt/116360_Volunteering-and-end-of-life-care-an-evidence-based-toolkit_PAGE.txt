@@ -1,0 +1,72 @@
+The code block below illustrates how one might use # and // as comments in your logic and calculations.
+# Text can be put here to explain what the logic/calculation does and why.
+if ([field1] = '1' and [field2] > 7,
+
+	// This comment can explain what the next line does.
+	[score] * [factor],
+
+	// Return '0' if the condition is False.
+	0
+)
+Working …
+0% means
+50% means
+100% means
+This value you provided is not a number. Please try again.
+This value you provided is not an integer. Please try again.
+The value entered is not a valid Vanderbilt Medical Record Number (i.e. 4- to 9-digit number, excluding leading zeros). Please try again.
+The value you provided must be within the suggested range
+The value you provided is outside the suggested range
+This value is admissible, but you may wish to double check it.
+The value entered must be a time value in the following format HH:MM within the range 00:00-23:59 (e.g., 04:32 or 23:19).
+This field must be a 5 or 9 digit U.S. ZIP Code (like 94043). Please re-enter it now.
+This field must be a 10 digit North American phone number (like 415 555 1212). Please re-enter it now.
+This field must be a valid email address (like joe@user.com). Please re-enter it now.
+The value you provided could not be validated because it does not follow the expected format. Please try again.
+Required format:
+HZDX8vT4TXsZdZFynKYhmcksv
+ELSA Toolkit Form
+A
+A
+A
+Thank you for your interest in receiving our evidence based volunteer toolkit. Please complete the form, and the toolkit will be emailed to you automatically.
+Cannot select choice! The maximum number of choices has been selected.
+Value removed!
+Loading...
+Personal details.
+First Name
+Last Name
+E-mail
+Country
+Institution/Place of work
+Institution type
+Hospice
+NHS
+Other healthcare
+Other voluntary sector
+University/Research Institute
+Other
+Please, provide details
+Volunteering Role
+Manager
+Volunteer
+Patient
+Researcher
+Other
+reset
+Other
+Can we contact you in the future to give you more information about volunteering research or ask you about your use of the toolkit?
+No
+Yes
+reset
+Your data that you give here will only be used to provide you with the evidence based volunteering toolkit, and to enable us to understand who is using the toolkit. We will only contact you if you give us permission to do so, and this will only be about the use of this toolkit, or about volunteering research.  The data that you provide are stored in a secured Lancaster University server.
+'Thank you
+______
+for providing your details... you will receive an email with ELSA Toolkit.... if you want, please, leave a comment.'
+Expand
+Submit
+You have selected an option that triggers this survey to end right now.
+To save your responses and end the survey, click the 'End Survey' button below. If you have selected the wrong option by accident and/or wish to return to the survey, click the 'Return and Edit Response' button.
+Powered by REDCap
+-
+Cookie policy

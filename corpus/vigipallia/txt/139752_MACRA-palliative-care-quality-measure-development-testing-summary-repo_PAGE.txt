@@ -1,0 +1,104 @@
+Stakeholders such as palliative care patients and their providers and health systems lack actionable measures to assess performance and guide improvement efforts in palliative care. In this report, the authors describe the results of their national beta field test for a performance measure designed to assess the extent to which patients who used ambulatory palliative care felt heard and understood by their palliative care provider and team.
+MACRA Palliative Care Quality Measure Development—Testing Summary Report
+Measure Name: Feeling Heard and Understood
+Sangeeta C. Ahluwalia
+,
+Brian G. Vegetabile
+,
+Maria Orlando Edelen
+,
+Claude Messan Setodji
+,
+Anthony Rodriguez
+,
+Adam Scherling
+,
+Jessica Phillips
+,
+Carrie M. Farmer
+,
+Jordan M. Harrison
+,
+Julia Bandini
+, et al.
+Research
+Published Sep 3, 2021
+Download PDF
+Share on LinkedIn
+Share on X
+Share on Facebook
+Email
+Palliative care has expanded rapidly in the past 20 years, especially in the ambulatory (office) setting, and there is growing consensus regarding the need to systematically measure and incentivize high-quality care. The Centers for Medicare & Medicaid Services entered a cooperative agreement with the American Academy of Hospice and Palliative Medicine (AAHPM) as part of the Medicare Access and CHIP Reauthorization Act of 2015 to develop two patient-reported measures of ambulatory palliative care experience:
+Feeling Heard and Understood
+and
+Receiving Desired Help for Pain
+. Under contract to AAHPM, RAND Health Care researchers developed and tested both measures over a three-year project period.
+Researcher efforts included identifying, developing, testing, and validating appropriate patient-reported data elements for each measure; developing and fielding a survey instrument to collect necessary data in a national beta field test with 44 ambulatory palliative care programs; and collecting and analyzing data about measure reliability and validity to establish measure performance and final specifications. Further, the authors elicited provider and program perspectives on the use and value of the performance measures and their implementation and elicited the perspectives of patients from racial and ethnic minorities to understand their experience of ambulatory palliative care and optimal approaches to measurement.
+In this report, the authors present results from their test of the
+Feeling Heard and Understood
+performance measure, which they demonstrate to be a reliable and valid measure that is ready for use in quality improvement and quality payment programs.
+Key Takeaways
+Survey participants tended to respond at the high end of the response scale. Variability in scores across programs, however, was high.
+Only one risk adjustment variable (survey mode) was found to have significant associations with both the measure and the programs, underscoring the importance of adjustment for survey mode.
+Mixed-effects models showed a reasonable level of measure reliability, with some sensitivity to small programs. A minimum average sample size of 37 participants would be required for a reliable measure. Adjusting for survey mode and proxy survey completion, the authors found that measure performance adjusted slightly downward for phone surveys and slightly upward for web surveys.
+The
+Feeling Heard and Understood
+performance measure was significantly and positively associated with the Consumer Assessment of Healthcare Providers and Systems (CAHPS) communication measure, supporting the convergent validity of the
+Feeling Heard and Understood
+performance measure.
+Using a survey vendor to administer the survey would minimize burden to programs. Most programs have prior experience using such vendors.
+Most programs had little to no experience with providing services over telehealth before the pandemic. Benefits of telehealth included enhanced personal connections and medication reconciliation; challenges included loss of human touch with patients.
+Patients and family members who identify as Black or African American or as Asian who were interviewed for their perceptions of palliative care indicated generally feeling heard and understood by their palliative care providers and higher satisfaction with palliative care providers than providers in the general health care system.
+Subscribe to the
+Policy Currents newsletter
+Email
+Subscribe
+Related Content
+Research
+MACRA Palliative Care Quality Measure Development—Testing Summary Report: Measure Name: Receiving Desired Help for Pain
+Sep 3, 2021
+Research Summary
+New Patient-Centered Quality Measures for Office-Based Palliative Care
+Sep 13, 2021
+Research
+A Systematic Review in Support of the National Consensus Project Clinical Practice Guidelines for Quality Palliative Care, Fourth Edition
+Mar 26, 2019
+Research
+Development of Palliative Care Quality Measures for Outpatients in a Clinic-Based Setting: A Report on Information Gathering Activities
+Feb 25, 2020
+Topics
+Health Care Quality Measurement
+Palliative Care
+Patient Experience
+Survey Research Methodology
+Telemedicine
+Document Details
+Copyright:
+RAND Corporation
+Availability:
+Web-Only
+Year:
+2021
+Pages:
+93
+DOI:
+https://doi.org/10.7249/RR-A400-1
+Document Number:
+RR-A400-1
+Citation
+RAND Style Manual
+Ahluwalia, Sangeeta C., Brian G. Vegetabile, Maria Orlando Edelen, Claude Messan Setodji, Anthony Rodriguez, Adam Scherling, Jessica Phillips, Carrie M. Farmer, Jordan M. Harrison, Julia Bandini, Wenjing Huang, Anne Walling, Sarah Dalton, Monique Martineau, Owen Hall, Danielle Schlang, Melissa A. Bradley, and Katherine Ast,
+MACRA Palliative Care Quality Measure Development—Testing Summary Report: Measure Name: Feeling Heard and Understood,
+RAND Corporation, RR-A400-1, 2021. As of June 11, 2026: https://www.rand.org/pubs/research_reports/RRA400-1.html
+Copy Text
+Chicago Manual of Style
+Ahluwalia, Sangeeta C., Brian G. Vegetabile, Maria Orlando Edelen, Claude Messan Setodji, Anthony Rodriguez, Adam Scherling, Jessica Phillips, Carrie M. Farmer, Jordan M. Harrison, Julia Bandini, Wenjing Huang, Anne Walling, Sarah Dalton, Monique Martineau, Owen Hall, Danielle Schlang, Melissa A. Bradley, and Katherine Ast, MACRA Palliative Care Quality Measure Development—Testing Summary Report: Measure Name: Feeling Heard and Understood. Santa Monica, CA: RAND Corporation, 2021. https://www.rand.org/pubs/research_reports/RRA400-1.html.
+Copy Text
+BibTeX
+RIS
+This research was funded by the Centers for Medicare & Medicaid Services and carried out within the Quality Measurement and Improvement Program in RAND Health Care.
+This publication is part of the RAND research report series. Research reports present research findings and objective analysis that address the challenges facing the public and private sectors. All RAND research reports undergo rigorous peer review to ensure high standards for research quality and objectivity.
+This document and trademark(s) contained herein are protected by law. This representation of RAND intellectual property is provided for noncommercial use only. Unauthorized posting of this publication online is prohibited; linking directly to this product page is encouraged. Permission is required from RAND to reproduce, or reuse in another form, any of its research documents for commercial purposes. For information on reprint and reuse permissions, please visit
+www.rand.org/pubs/permissions
+.
+RAND is a nonprofit institution that helps improve policy and decisionmaking through research and analysis. RAND's publications do not necessarily reflect the opinions of its research clients and sponsors.

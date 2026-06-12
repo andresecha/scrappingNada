@@ -1,0 +1,345 @@
+[0] FAIL net http://cm2r.enamax.net/onra :: HTTPConnectionPool(host='cm2r.enamax.net', port=80): Max retries exceeded with url: /onra (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x105051400>: Failed to resolve 'cm2r.enamax.net' ([Errno 8] nodename nor servname provided, or not known)"))
+[1] skip 404 text/html; charset=u 139422_Etude-maladies-graves-et-fin-de-vie-des-per
+[2] HTML 11806c  28265_Automatic-referral-to-standardize-palliative
+[3] skip html-empty 74649_International-standards-for-pediatric-pallia
+[4] skip 403 text/html; charset=u 75493_Revised-recommendations-on-standards-and-nor
+[5] skip 200  139807_Adaptation-raisonnée-des-thérapeutiques-ART
+[6] FAIL net http://dx.doi.org/10.3166/afmu-2018-0058 :: HTTPSConnectionPool(host='afmu.revuesonline.com', port=443): Max retries exceeded with url: /10.3166/afmu-2018-0058 (Caused by SSLError(SSLCertVerificationError(1, "[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'afmu.revuesonline.com'. (_ssl.c:1028)")))
+[7] HTML 4147c  139731_A-good-death-during-the-Covid-19-pandemic-i
+[8] HTML 3773c  139887_Parkinson-quelle-fin-de-vie-pour-les-person
+[9] skip html-empty 139601_Etat-des-lieux-du-développement-des-soins-p
+[10] skip html-empty 116335_Mieux-accompagner-la-fin-de-vie-en-France-l
+[11] FAIL net http://www.anesm.sante.gouv.fr/IMG/pdf/Anesm_QDV4_Novembre_2012-2.pdf :: HTTPConnectionPool(host='www.anesm.sante.gouv.fr', port=80): Max retries exceeded with url: /IMG/pdf/Anesm_QDV4_Novembre_2012-2.pdf (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x1056216a0>: Failed to resolve 'www.anesm.sante.gouv.fr' ([Errno 8] nodename nor servname provided, or not known)"))
+[12] FAIL net http://www.anesm.sante.gouv.fr/spip.php?page=article&id_article=236 :: HTTPConnectionPool(host='www.anesm.sante.gouv.fr', port=80): Max retries exceeded with url: /spip.php?page=article&id_article=236 (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x105621480>: Failed to resolve 'www.anesm.sante.gouv.fr' ([Errno 8] nodename nor servname provided, or not known)"))
+[13] FAIL net http://www.ccne-ethique.fr/sites/default/files/publications/avis065.pdf :: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[14] FAIL net http://www.ccne-ethique.fr/sites/default/files/publications/avis_citoyen.pdf :: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+[15] skip 404 text/html; charset=i 139653_Les-aidants-informels-cohabitant-avec-une-p
+[16] HTML 2332c  139186_Etude-exploratoire-sur-les-connaissances-re
+[17] FAIL net http://www.croix-saint-simon.org/IMG/pdf/rech_acctdeuil_reperespoursoignant.pdf :: HTTPSConnectionPool(host='www.croix-saint-simon.org', port=443): Max retries exceeded with url: /IMG/pdf/rech_acctdeuil_reperespoursoignant.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+[18] HTML 6709c  139190_The-quality-of-death-La-qualité-de-mort-le-
+[19] skip 403 text/html; charset=i 139529_Accompagnement-de-la-mort-foetale-ou-périna
+[20] skip 404 text/html; charset=u 139509_Euthanasie
+[21] skip 404 text/html;charset=ut 139624_Sclérose-latérale-amyotrophique-Protocole-n
+[22] skip 200  139650_Standards-options-et-recommandations-nutrit
+[23] skip html-empty 139470_Penser-solidairement-la-fin-de-vie-commissi
+[24] skip html-empty 139630_Hospitalisation-à-domicile-HAD-tome-1-rappo
+[25] HTML 46376c  139726_Medical-cannabis-use-in-palliative-care-rev
+[26] HTML 1014c  139643_Ecole-et-orphelins-mieux-comprendre-pour-mi
+[27] FAIL net http://www.ors-franchecomte.org/uploads/tx_dklikpublications/200311-ORSFC-Soinspalliatifs.pdf :: HTTPConnectionPool(host='www.ors-franchecomte.org', port=80): Max retries exceeded with url: /uploads/tx_dklikpublications/200311-ORSFC-Soinspalliatifs.pdf (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x105620380>: Failed to resolve 'www.ors-franchecomte.org' ([Errno 8] nodename nor servname provided, or not known)"))
+[28] skip html-empty 139516_Evaluation-de-la-contribution-des-EMSP-et-L
+[29] PDF  65p 95111c  139660_Le-support-aux-familles-une-nécessité-dans-
+[30] PDF  104p 182916c  139528_Rapport-d-information-fait-au-nom-de-la-com
+[31] HTML 327894c  139744_Bien-vieillir-chez-soi-c-est-possible-aussi
+[32] skip 404 text/html; charset=u 139631_Enseignement-de-l-accompagnement-et-des-soi
+[33] HTML 8587c  116297_Résumé-complet-du-référentiel-des-pratiques
+[34] skip html-empty 139434_Vieillissement-et-société-rapport-du-groupe
+[35] skip 404 text/html; charset=i 133914_Atlas-des-soins-palliatifs-et-de-la-fin-de-
+[36] PDF  40p 129368c  139893_Fin-de-vie-les-enjeux-d-une-loi-en-faveur-d
+[37] FAIL net https://crenos.unica.it/crenos/sites/default/files/WP11-04.pdf :: HTTPSConnectionPool(host='crenos.unica.it', port=443): Max retries exceeded with url: /crenos/sites/default/files/WP11-04.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+[38] HTML 24076c  139885_Suicide-mal-être-croissant-des-jeunes-femme
+[39] skip html-empty 139778_Le-refus-de-soin-de-multiples-situations-et
+[40] PDF  28p 18086c  139775_Consultation-citoyenne-sur-l-accompagnement
+[41] PDF  9p 27850c  139775_Consultation-citoyenne-sur-l-accompagnement
+[42] HTML 1653c  137033_Référentiel-des-pratiques-des-psychologues-
+[43] HTML 1653c  139854_TraJAid-trajectoires-et-socialisations-des-
+[44] HTML 1653c  139884_Les-ritualités-funéraires-des-minorités-tra
+[45] HTML 3035c  139860_Améliorer-la-qualité-en-santé-rapport-d-ana
+[46] HTML 2094c  139829_Évaluation-de-l-application-de-la-loi-du-2-
+[47] HTML 1607c  139326_La-mort-à-l-hôpital
+[48] HTML 1696c  139825_Les-soins-palliatifs-et-la-fin-de-vie-à-dom
+[49] PDF  72p 147432c  165218_Evaluation-du-développement-des-soins-palli
+[50] PDF  10p 29416c  139759_Fin-de-vie-paroles-et-besoins-des-personnes
+[51] PDF  34p 82492c  139789_Guide-sur-le-processus-décisionnel-relatif-
+[52] skip 404 text/html; charset=u 139606_Prise-de-décisions-en-fin-de-vie
+[53] skip html-empty 139794_Plan-national-2015-2018-pour-le-développeme
+[54] skip html-empty 164722_Instruction-ministérielle-N-DGOS-R4-2022-25
+[55] skip html-empty 139792_Instruction-ministérielle-N-DGOS-R4-DGS-DGC
+[56] skip html-empty 139852_Fin-de-vie-mots-et-formulations-de-l-antici
+[57] skip html-empty 139849_Instruction-du-7-février-2022-relative-à-la
+[58] skip html-empty 139746_Développement-des-soins-palliatifs-et-accom
+[59] skip html-empty 139863_Note-d-information-du-22-octobre-2024-relat
+[60] skip html-empty 139746_Développement-des-soins-palliatifs-et-accom
+[61] skip html-empty 139755_Vers-un-modèle-français-des-soins-d-accompa
+[62] skip html-empty 139819_Stratégie-décennale-des-soins-d-accompagnem
+[63] skip html-empty 139819_Stratégie-décennale-des-soins-d-accompagnem
+[64] HTML 8587c  116301_Recommandations-sur-la-toilette-buccale
+[65] PDF  177p 556881c  139859_Nouvelles-recommandations-pour-la-prise-en-
+[66] HTML 1653c  139878_Des-morts-en-règles-normes-appropriations-e
+[67] skip html-empty 139490_Vivre-la-fin-de-sa-vie-chez-soi-rapport-201
+[68] skip html-empty 163833_The-global-atlas-of-palliative-care-at-the-
+[69] HTML 4626c  139865_Accompagner-les-collaborateurs-endeuillés-u
+[70] HTML 425c  139812_Avis-23-17-Favoriser-une-fin-de-vie-digne-e
+[71] skip 404 text/html; charset=u 139461_Mieux-relayer-les-aidants-Contribution-à-l-
+[72] HTML 9961c  139642_Les-attentes-et-les-besoins-des-Français-vi
+[73] PDF  46p 34711c  139832_Vers-une-approche-palliative-précoce-pour-l
+[74] PDF  21p 55954c  139861_Recommandations-de-bonne-pratique-relatives
+[75] HTML 951c  139772_Rapport-d-information-en-conclusion-de-la-m
+[76] skip html-empty 139777_Débats-sur-la-fin-de-vie-regards-croisés-sy
+[77] skip 404 text/html; charset=u 139888_Enjeux-éthiques-relatifs-aux-situations-de-
+[78] HTML 1252c  139754_Avis-139-Questions-éthiques-relatives-aux-s
+[79] HTML 6005c  139764_Les-soins-palliatifs-Une-offre-de-soins-à-r
+[80] skip 404 text/html; charset=i 139599_Enquête-nationale-sur-les-conditions-de-vie
+[81] HTML 1295c  139870_Diagnostic-territorial-régional-des-soins-p
+[82] HTML 1118c  139872_Les-soins-palliatifs-précoces-en-cancérolog
+[83] HTML 1847c  139837_Chez-soi-jusqu-à-la-fin-Désirs-et-motivatio
+[84] PDF  16p 26057c  139757_Face-au-deuil-10-propositions-pour-developp
+[85] PDF  16p 28763c  139756_Le-deuil-au-travail-10-propositions-pour-ac
+[86] PDF  4p 7917c  139787_Débats-relatifs-à-l-accompagnement-de-la-fi
+[87] PDF  4p 14076c  139786_La-médecine-narrative-dans-les-situations-d
+[88] skip 404 text/html; charset=u 139783_Euthanasie-et-suicide-médicalement-assisté-
+[89] skip 404 text/html; charset=u 139781_Enjeux-éthiques-de-la-fin-de-vie-et-du-mour
+[90] PDF  24p 62498c  139762_Les-directives-anticipées-opportunités-ou-i
+[91] PDF  91p 296629c  139899_Fin-de-vie-Débat-public-2---Rapport-de-la-c
+[92] skip 404 text/html; charset=u 139802_Les-mots-de-la-fin-de-vie-ne-pas-occulter-l
+[93] skip 404 text/html; charset=u 139803_Suicide-assisté-euthanasie-le-choix-de-la-r
+[94] HTML 3238c  139765_Droits-des-personnes-malades-et-accompagnem
+[95] skip 404 text/html;charset=ut 116312_L-essentiel-de-la-démarche-palliative
+[96] HTML 2314c  139850_Patient-et-professionnels-de-santé-décider-
+[97] HTML 4278c  139732_Covid-19-fin-de-vie-des-personnes-accompagn
+[98] HTML 3875c  139805_Répit-des-aidants-Recommandation-de-bonne-p
+[99] HTML 1667c  139848_Pronostic-vital-engagé-à-moyen-terme---Eval
+[100] HTML 1667c  139901_Pronostic-vital-engagé-à-moyen-terme-phase-
+[101] HTML 5596c  139896_Parcours-de-soins-palliatifs-pédiatriques-n
+[102] HTML 4171c  165664_Modèle-de-plan-personnalisé-d-accompagnemen
+[103] skip 404 text/html;charset=ut 127261_Modalités-de-prise-en-charge-de-l-adulte-né
+[104] skip 404 text/html;charset=ut 116308_Les-directives-anticipées-document-destiné-
+[105] skip 404 text/html;charset=ut 116311_Comment-améliorer-la-sortie-de-l-hôpital-de
+[106] skip 404 text/html;charset=ut 116310_Comment-favoriser-le-maintien-à-domicile-de
+[107] PDF  76p 265612c  139797_Patient-et-professionnels-de-santé-décider-
+[108] PDF  9p 29586c  140625_Les-directives-anticipées-Document-destiné-
+[109] PDF  96p 307385c  139608_Pourquoi-et-comment-rédiger-ses-directives-
+[110] PDF  88p 260871c  139795_Comment-améliorer-la-sortie-de-l-hôpital-et
+[111] PDF  1p 2598c  116367_Sortie-de-l-hôpital-des-patients-adultes-re
+[112] PDF  2p 3689c  116366_Maintien-à-domicile-des-patients-adultes-re
+[113] PDF  11p 10962c  81848_Les-directives-anticipées-concernant-les-sit
+[114] PDF  80p 248137c  139633_Mise-au-point-sur-la-démarche-palliative-No
+[115] PDF  66p 262652c  139675_Indicateurs-de-mortalité-hospitalière-expér
+[116] PDF  51p 123183c  139691_Comment-mettre-en-oeuvre-une-sédation-profo
+[117] PDF  93p 291167c  139796_Comment-mettre-en-oeuvre-une-sédation-profo
+[118] PDF  8p 22419c  116368_Comment-mettre-en-oeuvre-une-sédation-profo
+[119] PDF  1p 1216c  116369_Différences-entre-la-sédation-profonde-et-c
+[120] PDF  80p 199622c  139682_Accompagner-la-fin-de-vie-des-personnes-âgé
+[121] PDF  4p 11989c  116380_Soins-palliatifs-à-amorcer-tôt-et-à-gérer-e
+[122] PDF  191p 592453c  139801_Antalgie-des-douleurs-rebelles-et-pratiques
+[123] PDF  6p 16369c  116370_Antalgie-des-douleurs-rebelles-en-situation
+[124] PDF  6p 16930c  116371_Pratiques-sédatives-chez-l-adulte-pour-le-m
+[125] PDF  34p 87262c  139727_Antalgie-des-douleurs-rebelles-et-pratiques
+[126] skip 404 text/html; charset=u 165216_Evaluation-du-plan-national-2015-2018-pour-
+[127] HTML 6332c  139271_Soins-de-réhabilitation-et-d-accompagnement
+[128] HTML 558c  139807_Adaptation-raisonnée-des-thérapeutiques-ART
+[129] PDF  176p 335860c  139768_Rapport-de-la-Convention-citoyenne-sur-la-f
+[130] PDF  2p 7057c  139768_Rapport-de-la-Convention-citoyenne-sur-la-f
+[131] HTML 12663c  139809_Fin-de-vie-faire-évoluer-la-loi-Avis-du-Con
+[132] HTML 13606c  139719_Fin-de-vie-la-France-à-l-heure-des-choix
+[133] skip 403 text/html; charset=u 2301_Loi-N-99-477-du-9-juin-1999-visant-à-garantir
+[134] skip 403 text/html; charset=u 139149_Loi-n-2002-303-du-4-mars-2002-relative-aux-
+[135] skip 403 text/html; charset=u 139821_Loi-n-2016-87-du-2-février-2016-créant-de-n
+[136] skip 403 text/html; charset=u 167260_LOI-n-2026-404-du-26-mai-2026-visant-à-gara
+[137] skip 403 text/html; charset=u 139820_Loi-n-2005-370-du-22-avril-2005-relative-au
+[138] skip 403 text/html; charset=u 163831_Time-for-better-care-at-the-end-of-life
+[139] HTML 2677c  165661_Rapport-d-activité-2024
+[140] HTML 3590c  164961_Observatoire-de-la-fin-de-vie-2025-résultat
+[141] HTML 4096c  139741_Fin-de-vie-le-regard-des-français-sur-la-lo
+[142] PDF  106p 181023c  135087_Atlas-des-soins-palliatifs-et-de-la-fin-de-
+[143] PDF  39p 77010c  139840_Rapport-d-activité-2017
+[144] PDF  28p 60921c  139841_Rapport-d-activité-2018
+[145] PDF  16p 46457c  139842_Rapport-d-activité-2019
+[146] PDF  27p 94521c  139843_Rapport-d-activité-2020
+[147] PDF  15p 9624c  139839_Les-directives-anticipées-le-regard-des-Fra
+[148] PDF  130p 213242c  136889_Atlas-des-soins-palliatifs-et-de-la-fin-de-
+[149] PDF  38p 91325c  139804_Rapport-d-activité-2022
+[150] PDF  16p 35805c  139880_Données-sur-les-actes-d-assistance-à-mourir
+[151] PDF  46p 31219c  139883_Les-Français-et-la-fin-de-vie-rapport-de-ré
+[152] PDF  36p 35c  139844_Rapport-d-activité-2023
+[153] PDF  28p 60294c  139845_Rapport-d-activité-2021
+[154] PDF  19p 50871c  139890_Euthanasie-suicide-assisté-données-sur-les-
+[155] PDF  46p 41533c  164961_Observatoire-de-la-fin-de-vie-2025-résultat
+[156] PDF  34p 51476c  167377_Rapport-d-activité-2025
+[157] HTML 7552c  139752_MACRA-palliative-care-quality-measure-devel
+[158] HTML 7765c  139753_MACRA-palliative-care-quality-measure-devel
+[159] skip 403 text/html; charset=u 110703_Limitations-et-arrêts-des-traitements-de-su
+[160] HTML 2505c  139868_Rapport-d-information-relatif-aux-inégalité
+[161] HTML 4222c  139766_Fin-de-vie-privilégier-une-éthique-du-soin-
+[162] HTML 2973c  139807_Adaptation-raisonnée-des-thérapeutiques-ART
+[163] FAIL net https://www.strategie.gouv.fr/publications/hcfea-panorama-comportements-conjugaux-configurations-familiales-chez-seniors :: HTTPSConnectionPool(host='www.strategie.gouv.fr', port=443): Max retries exceeded with url: /publications/hcfea-panorama-comportements-conjugaux-configurations-familiales-chez-seniors (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1028)')))
+[164] FAIL net www.ccne-ethique.fr :: Invalid URL 'www.ccne-ethique.fr': No scheme supplied. Perhaps you meant https://www.ccne-ethique.fr?
+[165] FAIL net www.msss.gouv.qc.ca/cancer :: Invalid URL 'www.msss.gouv.qc.ca/cancer': No scheme supplied. Perhaps you meant https://www.msss.gouv.qc.ca/cancer?
+[166] FAIL net www.reseau-epsilon.fr :: Invalid URL 'www.reseau-epsilon.fr': No scheme supplied. Perhaps you meant https://www.reseau-epsilon.fr?
+
+=== FINI: 53 PDF, 48 pages HTML, 53 ignorés, 13 échecs ===
+Résumés de notices compilés par sélection.
+[0] HTML 553c  81798_Advance-care-Plan
+[3] HTML 3106c  116291_Votre-proche-a-fait-don-de-son-corps
+[11] HTML 1017c  81901_Directives-anticipées-en-braille
+[12] skip 404 text/html; charset=u 116347_Soins-palliatifs-et-accompagnement
+[13] skip 404 text/html; charset=u 116345_Patients-atteints-de-maladie-grave-ou-en-fi
+[14] PDF  21p 44222c  116304_Le-deuil-une-histoire-de-vie
+[15] HTML 2860c  116343_Anticiper-les-troubles-respiratoires-des-pe
+[18] HTML 1759c  140604_Talk-CPR-Wales
+[19] skip 403 text/html 81799_The-Palliative-Hub
+[20] skip 502 text/html 116278_When-someone-you-know-has-cancer-Quand-quel
+[23] skip 404 text/html; charset=u 116213_Les-soins-palliatifs
+[24] HTML 1141c  116329_Maladie-grave-maladie-évolutive-et-maintena
+[25] PDF  52p 74995c  116289_Accompagnement-et-soins-palliatifs-en-prati
+[28] skip 404 text/html 116155_Prévention-et-prise-en-charge-de-la-douleur
+[32] FAIL net http://www.e-cancer.fr/component/docman/doc_download/1250-traitements-du-cancer-et-chute-des-cheveux-2009 :: HTTPSConnectionPool(host='www.e-cancer.fr', port=443): Max retries exceeded with url: /component/docman/doc_download/1250-traitements-du-cancer-et-chute-des-cheveux-2009 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+[33] FAIL net http://www.e-cancer.fr/component/docman/doc_download/4003-guide-fatigue-et-cancer-2006-pdf-591-ko :: HTTPSConnectionPool(host='www.e-cancer.fr', port=443): Max retries exceeded with url: /component/docman/doc_download/4003-guide-fatigue-et-cancer-2006-pdf-591-ko (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+[34] FAIL net http://www.e-cancer.fr/component/docman/doc_download/4792-guide-les-traitements-du-cancer-du-colon :: HTTPSConnectionPool(host='www.e-cancer.fr', port=443): Max retries exceeded with url: /component/docman/doc_download/4792-guide-les-traitements-du-cancer-du-colon (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+[35] FAIL net http://www.e-cancer.fr/component/docman/doc_download/4979-les-traitements-des-cancers-du-poumon-2010 :: HTTPSConnectionPool(host='www.e-cancer.fr', port=443): Max retries exceeded with url: /component/docman/doc_download/4979-les-traitements-des-cancers-du-poumon-2010 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+[36] FAIL net http://www.e-cancer.fr/component/docman/doc_download/5855-guide-les-traitements-du-melanome-de-la-peau :: HTTPSConnectionPool(host='www.e-cancer.fr', port=443): Max retries exceeded with url: /component/docman/doc_download/5855-guide-les-traitements-du-melanome-de-la-peau (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+[38] FAIL net http://www.espace-ethique-alzheimer.org/bibliotheque_rte/pdf/dossiersthematiques/Maladie_dAlzheimer_et_fin_de_vie_2013.pdf :: HTTPConnectionPool(host='www.espace-ethique-alzheimer.org', port=80): Max retries exceeded with url: /bibliotheque_rte/pdf/dossiersthematiques/Maladie_dAlzheimer_et_fin_de_vie_2013.pdf (Caused by NameResolutionError("<urllib3.connection.HTTPConnection object at 0x111140a50>: Failed to resolve 'www.espace-ethique-alzheimer.org' ([Errno 8] nodename nor servname provided, or not known)"))
+[40] PDF  56p 55118c  116327_Etat-végétatif-chronique-ou-pauci-relationn
+[41] PDF  24p 50404c  116306_Les-directives-anticipées-en-pratique-guide
+[42] PDF  28p 24925c  116287_Droits-des-malades-en-fin-de-vie-connaître-
+[43] PDF  14p 16181c  116331_Un-voisin-malade-et-si-on-s-organisait-pour
+[46] HTML 5681c  116307_Moi-j-anticipe-les-conditions-de-ma-fin-de-
+[50] PDF  4p 15758c  116282_Droits-des-malades-et-de-la-fin-de-vie
+[51] PDF  19p 31761c  116314_Guide-des-obsèques
+[52] skip 403 text/html; charset=u 116339_La-crémation-c-est-quoi-petit-guide-illustr
+[53] skip 403 text/html; charset=u 116338_Comment-parler-de-la-crémation-avec-mon-enf
+[56] skip 404 text/html; charset=u 116146_Veuvage-démarches-et-droits
+[62] skip 404 text/html; charset=u 116332_Vos-choix-vos-droits-fiche-pratique
+[66] PDF  2p 6538c  116299_Accompagner-jusqu-au-bout-de-sa-vie-un-nouv
+[68] skip 404 text/html; charset=u 116215_Mizuko-l-enfant-de-l-eau-groupe-de-paroles-
+[69] HTML 5859c  81945_Planning-ahead
+[70] HTML 1884c  164264_The-Washington-Death-With-Dignity-Act-2008-
+[71] HTML 2015c  81803_My-Macmillan
+[72] HTML 12140c  81787_Site-de-la-Chinese-American-coalition-for-co
+[73] HTML 4454c  81782_Go-Wish
+[74] HTML 2592c  81795_Advance-and-Future-Care-Plans-Life-My-Wishes
+[76] HTML 2447c  164268_Colorado-End-of-life-Options-Act-2016-Loi-d
+[77] HTML 3939c  81818_Hello-Game
+[78] skip 403 text/html 81828_Communicate-your-health-mobile-apps-Hear-Me-
+[79] skip html-empty 81752_Concertons-Accordons-nous
+[80] PDF  128p 181616c  164324_Voluntary-Assisted-Dying-Act-2017-Loi-de-20
+[82] HTML 2534c  164317_Death-with-Dignity-Act-2016-Loi-sur-la-mort
+[83] skip html-empty 164209_Lei-n-22-2023-de-25-de-maio-Regula-as-condi
+[84] PDF  20p 40680c  81744_Les-déclarations-anticipées-correctes
+[87] skip 403 text/html 164326_Elizabeth-Whitefield-End-of-Life-Options-Ac
+[90] PDF  6p 13408c  81907_Directives-anticipées-en-contexte-de-pandémi
+[91] skip html-empty 81774_Ma-volonté-en-fin-de-vie
+[99] HTML 1483c  81778_Anticipatory-Care-Planning-toolkit
+[100] FAIL net https://ilga.gov/Legislation/BillStatus/FullText?GAID=18&DocNum=1950&DocTypeID=SB&LegId=161335&SessionID=114 :: HTTPSConnectionPool(host='ilga.gov', port=443): Max retries exceeded with url: /Legislation/BillStatus/FullText?GAID=18&DocNum=1950&DocTypeID=SB&LegId=161335&SessionID=114 (Caused by ConnectTimeoutError(<urllib3.connection.HTTPSConnection object at 0x111feead0>, 'Connection to ilga.gov timed out. (connect timeout=45)'))
+[102] skip html-empty 81921_Fin-de-chapitre-comment-être-auteur-de-sa-fi
+[103] HTML 24133c  164232_Loi-modifiant-le-Code-criminel-et-apportant
+[104] HTML 24918c  164234_Loi-modifiant-le-Code-criminel-aide-médical
+[105] skip html-empty 164255_Législation-réglementant-les-soins-palliati
+[106] skip html-empty 164259_Loi-du-2-mars-2021-modifiant-la-loi-du-16-m
+[107] HTML 50412c  164311_End-of-life-option-Act-2015-Loi-de-2015-sur
+[108] HTML 3015c  164315_End-of-life-option-Act-2025-Loi-de-2025-sur
+[109] HTML 33957c  164313_End-of-life-option-Act-2021-Loi-de-2021-sur
+[110] HTML 17271c  164266_Patient-Choice-and-Control-at-End-of-Life-A
+[111] HTML 3593c  81824_Live-Leave-well
+[112] PDF  48p 88879c  81763_Formulaire-multimodal-des-niveaux-d-interven
+[113] skip html-empty 81959_Mes-vieux-jours-be
+[114] skip html-empty 81837_My-Legacy
+[115] skip 403 text/html 81772_Plan-well-guide-Planifiez-bien
+[116] skip 404 text/html; charset=u 81897_J-aimerais-que-ça-se-passe-comme-ça-pour-ma-
+[118] skip 403 text/html; charset=u 81780_PREPARE-for-your-care
+[119] HTML 1572c  81795_Advance-and-Future-Care-Plans-Life-My-Wishes
+[120] HTML 1175c  81757_Directives-médicales-anticipées-Loi-concerna
+[121] HTML 2929c  116360_Volunteering-and-end-of-life-care-an-eviden
+[122] skip 404 text/html; charset=i 81894_Les-directives-anticipées-à-l-attention-des-
+[123] skip 404 text/html; charset=i 81888_Aujourd-hui-je-peux-dire-ce-que-je-veux-pour
+[128] skip html-empty 81844_Directives-anticipées---J-exprime-par-écrit-
+[138] skip html-empty 165211_Instruction-ministérielle-N-DGOS-RP2-2025-6
+[139] HTML 993c  81909_Santé-BD
+[146] HTML 28632c  164207_Wet-toetsing-levensbeëindiging-op-verzoek-e
+[149] HTML 10195c  81943_ACP-support
+[150] skip 403 text/html; charset=u 81770_La-planifications-préalable-des-soins
+[151] HTML 10160c  140623_Notre-fichier-des-directives-anticipées
+[153] skip 403 text/html; charset=u 81775_Advance-Care-Planning-Australia-ACPA
+[156] skip 404 text/html; charset=u 81806_AIC-advance-care-planning
+[157] HTML 5227c  81922_MediPicto
+[159] HTML 48802c  164205_Ley-Orgánica-3-2021-de-24-de-marzo-de-regul
+[161] HTML 1332c  164320_Our-Care-Our-Choice-Act-2018-Loi-Nos-soins-
+[169] HTML 1238c  116395_Guide-d-accompagnement-en-soins-palliatifs-
+[170] FAIL net https://www.e-cancer.fr/dmdocuments/Guide-Vivre-aupres-personne-atteinte.pdf :: HTTPSConnectionPool(host='www.e-cancer.fr', port=443): Max retries exceeded with url: /dmdocuments/Guide-Vivre-aupres-personne-atteinte.pdf (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1028)')))
+[171] HTML 19918c  164177_Loi-relative-à-l-euthanasie
+[172] HTML 21507c  164181_Loi-relative-aux-droits-du-patient
+[173] HTML 5528c  164179_Loi-relative-aux-soins-palliatifs
+[174] skip 500 text/html; charset=u 116361_Deuil-au-travail-comment-l-accompagner
+[177] PDF  16p 16003c  81788_Planning-for-your-future-care-a-guide
+[178] PDF  23p 44898c  81791_My-future-whishes---ACP-for-people-with-deme
+[179] skip 404 text/html; charset=u 140630_Personne-de-confiance-et-directives-anticip
+[186] PDF  85p 209210c  81934_Les-outils-à-destination-des-personnes-handi
+[187] HTML 10928c  81840_Five-wishes-My-whishes-Voicing-my-choices
+[190] HTML 1043c  116337_Les-soins-palliatifs-en-cancérologie
+[191] HTML 15007c  116351_Guide-régional-des-soins-palliatifs-Auvergn
+[192] HTML 15007c  116353_Guide-régional-des-soins-palliatifs-Grand-E
+[193] HTML 15007c  116352_Guide-régional-des-soins-palliatifs-Occitan
+[194] HTML 15007c  116350_Guide-régional-des-soins-palliatifs-Pays-de
+[195] HTML 15007c  116354_Guide-régional-des-soins-palliatifs-Centre-
+[196] HTML 15007c  116355_Guide-régional-des-soins-palliatifs-Nouvell
+[197] HTML 3413c  140628_Droits-des-malades-Fin-de-vie-et-directives
+[198] HTML 3240c  140628_Droits-des-malades-Fin-de-vie-et-directives
+[200] PDF  6p 4686c  116397_J-apprends-et-j-utilise-mes-droits-à-la-san
+[201] PDF  5p 3255c  116398_J-ai-le-droit-d-être-d-accord-ou-de-refuser
+[215] PDF  8p 10464c  140624_La-personne-de-confiance
+[217] PDF  15p 28681c  116302_Les-directives-anticipées-concernant-les-si
+[235] FAIL net https://www.healthwise.net/ohridecisionaid/Content/CustDocument.aspx?XML=STUB.XML&XSL=CD.FRONTPAGE.XSL&sv=nm3d1yjost50oo1zgu0gcu2f :: HTTPConnectionPool(host='decisionaid.ohri.ca', port=80): Read timed out.
+[236] HTML 5172c  81793_Dying-matters---Let-s-talk-about-it
+[237] HTML 2174c  81751_Carte-de-fin-de-vie
+[240] HTML 443c  81917_A-vos-souhaits
+[241] PDF  8p 7c  81887_Moi-j-anticipe-les-conditions-de-ma-fin-de-v
+[243] PDF  8p 4199c  81903_Mes-directives-anticipées-pour-ma-fin-de-vie
+[253] skip 202 text/html; charset=u 164257_End-of-Life-Choice-Act-2019-Loi-sur-le-choi
+[254] HTML 891c  164333_Voluntary-Assisted-Dying-Act-2021-Queenslan
+[255] skip 403 text/html; charset=u 164331_Voluntary-Assisted-Dying-Act-2021-South-Aus
+[256] HTML 168701c  164329_End-of-Life-Choices-Voluntary-Assisted-Dyin
+[257] HTML 17081c  81953_Planning-your-care-in-advance
+[258] HTML 5257c  81812_Advance-medical-directive
+[259] HTML 1017c  81956_End-of-life-care
+[260] PDF  4p 6380c  81794_Advance-care-planning-A-quick-guide-for-regi
+[261] skip 404 text/html; charset=u 116359_Etre-orphelin-à-l-école-mieux-comprendre-po
+[263] skip 404 text/html; charset=u 116363_Soins-palliatifs-précoces-et-prise-en-charg
+[264] skip 404 text/html; charset=u 164262_The-Oregon-death-with-dignity-act-1997-Oreg
+[265] HTML 748c  81747_A-vrai-dire
+[266] HTML 948c  164175_Bundesgesetz-mit-dem-ein-Sterbeverfügungsge
+[267] HTML 2230c  116381_La-sédation-profonde-et-continue-jusqu-au-d
+[276] PDF  16p 19972c  116375_Fin-de-vie-s-informer-pour-agir-document-à-
+[277] PDF  16p 28993c  116376_Fin-de-vie-accompagner-et-dialoguer-avec-le
+[278] PDF  4p 8844c  116373_L-aide-active-à-mourir
+[279] PDF  4p 7883c  116372_L-arrêt-d-alimentation-et-d-hydratation-art
+[280] PDF  6p 12762c  116377_Questions-fréquentes-sur-la-loi-Claeys-Leon
+[281] PDF  104p 283092c  136890_Parcours-d-information-sur-la-fin-de-vie-Co
+[282] PDF  3p 6611c  116374_La-procédure-collégiale
+[286] PDF  6p 9005c  116383_Les-décisions-de-justice-sur-l-aide-active-
+[287] PDF  2p 4707c  116391_Les-législations-en-vigueur-L-Australie-Au-
+[288] PDF  2p 3339c  116389_Les-législations-en-vigueur-L-Autriche-au-3
+[289] PDF  2p 4066c  116392_Les-législations-en-vigueur-La-Belgique-Au-
+[290] PDF  2p 4684c  116385_Les-législations-en-vigueur-Le-Canada-au-31
+[291] PDF  2p 4023c  116386_Les-législations-en-vigueur-L-Espagne-Au-31
+[292] PDF  2p 3603c  116387_Les-législations-en-vigueur-Les-Etats-Unis-
+[293] PDF  2p 3865c  116388_Les-législations-en-vigueur-Le-Luxembourg-a
+[294] PDF  2p 4244c  116393_Les-législations-en-vigueur-La-Nouvelle-Zél
+[295] PDF  2p 4275c  116390_Les-législations-en-vigueur-Les-Pays-Bas-au
+[296] skip 200 image/gif 116379_Enquête-sur-les-Lits-Identifiés-de-Soins-Pa
+[297] PDF  1p 1804c  116378_L-offre-de-soins-palliatifs-en-France-selon
+[299] PDF  3p 5131c  116384_Les-législations-en-vigueur-La-Suisse-Au-31
+[303] PDF  1p 2470c  116382_Soulager-la-douleur-un-droit-pour-les-patie
+[304] PDF  1p 6084c  165214_Lignes-d-écoute-Annuaire
+[306] PDF  31p 77904c  139892_20-ans-de-la-loi-Leonetti-Les-affaires-qui-
+[307] PDF  18p 28138c  116399_Fin-de-vie-droits-et-démarches
+[308] PDF  20p 36719c  116400_Fin-de-vie-accompagner-et-dialoguer-avec-le
+[311] HTML 2620c  81771_Planification-préalable-des-soins-Canada
+[312] PDF  24p 44813c  164249_Loi-concernant-les-soins-de-fin-de-vie-2014
+[313] PDF  16p 22062c  164251_Loi-concernant-principalement-l-admissibili
+[314] PDF  32p 61160c  164253_Loi-modifiant-la-Loi-concernant-les-soins-d
+[315] HTML 7480c  81755_Formulaire-Directives-médicales-anticipées-e
+[318] PDF  28p 36571c  81952_Leggofacile
+[323] skip 404 text/html; charset=u 81841_Having-realistic-conversations-Anticipatory-
+[324] PDF  4p 6406c  81852_Mes-directives-anticipées-en-réanimation
+[325] PDF  12p 16559c  167389_Les-directives-anticipées-en-5-points-clés-
+[326] HTML 6382c  139856_Panorama-des-comportements-conjugaux-et-con
+[327] HTML 3536c  81832_Together-for-short-lives
+[328] HTML 5368c  140622_Boîte-à-outils-des-patients-brochure-formul
+[329] PDF  5p 9201c  81883_Aujourd-hui-malade-ou-non-je-peux-dire-ce-qu
+[330] PDF  10p 4447c  81759_Formulaires-de-décisions-connexes-aux-NIM-et
+[331] HTML 3471c  81936_Vidéos-les-directives-anticipées-la-personne
+[333] FAIL net www.msss.gouv.qc.ca/cancer :: Invalid URL 'www.msss.gouv.qc.ca/cancer': No scheme supplied. Perhaps you meant https://www.msss.gouv.qc.ca/cancer?
+[334] FAIL net www.reseau-epsilon.fr :: Invalid URL 'www.reseau-epsilon.fr': No scheme supplied. Perhaps you meant https://www.reseau-epsilon.fr?
+[335] FAIL net www.sante-sports.gouv.fr/rapports-sur-le-respect-des-droits-des-usagers-du-systeme-de-sante.html :: Invalid URL 'www.sante-sports.gouv.fr/rapports-sur-le-respect-des-droits-des-usagers-du-systeme-de-sante.html': No scheme supplied. Perhaps you meant https://www.sante-sports.gouv.fr/rapports-sur-le-respect-des-droits-des-usagers-du-systeme-de-sante.html?
+
+=== FINI: 55 PDF, 65 pages HTML, 40 ignorés, 12 échecs ===
+Résumés de notices compilés par sélection.

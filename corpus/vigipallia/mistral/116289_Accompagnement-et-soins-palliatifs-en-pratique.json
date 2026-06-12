@@ -1,0 +1,1499 @@
+{
+ "pages": [
+  {
+   "index": 0,
+   "markdown": "CASSPA\n\narS\nAgence Régionale de Santé\nPays de la Loire\n\n# ACCOMPAGNEMENT ET SOINS PALLIATIFS EN PRATIQUE\n\n![img-0.jpeg](img-0.jpeg)\n\nCette nouvelle édition du guide vous est proposée par les Équipes Mobiles de Soins Palliatifs du Maine-et-Loire, avec le soutien de la Coordination de l'Accompagnement en Soins de Support et Palliatifs\n\n![img-1.jpeg](img-1.jpeg)\n\n![img-2.jpeg](img-2.jpeg)\n\n![img-3.jpeg](img-3.jpeg)\n\nEdition 2026",
+   "images": [
+    {
+     "id": "img-0.jpeg",
+     "top_left_x": 12,
+     "top_left_y": 519,
+     "bottom_right_x": 131,
+     "bottom_right_y": 627,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-1.jpeg",
+     "top_left_x": 12,
+     "top_left_y": 639,
+     "bottom_right_x": 131,
+     "bottom_right_y": 737,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-2.jpeg",
+     "top_left_x": 12,
+     "top_left_y": 748,
+     "bottom_right_x": 131,
+     "bottom_right_y": 846,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-3.jpeg",
+     "top_left_x": 12,
+     "top_left_y": 858,
+     "bottom_right_x": 131,
+     "bottom_right_y": 965,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 1,
+   "markdown": "Ce document, élaboré par les Équipes Mobiles de Soins Palliatifs du Maine-et-Loire avec le soutien de la CASSPA 49, est protégé par la propriété intellectuelle. Toute utilisation nécessite citation et référencement\n\n![img-4.jpeg](img-4.jpeg)\n\nAutres guides de la même collection\n\n![img-5.jpeg](img-5.jpeg)\n\nAutres outils accessibles sur le site :\nwww.casspa49.fr\n\nFiches pratiques sur la gestion des symptômes\n\nSérie web humoristique pour changer le regard sur les soins palliatifs\n\n![img-6.jpeg](img-6.jpeg)\n\n![img-7.jpeg](img-7.jpeg)\n\n![img-8.jpeg](img-8.jpeg)\n\nDate de mise à jour : 2026\n\nConception et réalisation : CASSPA 49 en lien avec les EMSP\n\nRéalisation / photos libres de droit : CANVA",
+   "images": [
+    {
+     "id": "img-4.jpeg",
+     "top_left_x": 106,
+     "top_left_y": 293,
+     "bottom_right_x": 260,
+     "bottom_right_y": 489,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-5.jpeg",
+     "top_left_x": 450,
+     "top_left_y": 293,
+     "bottom_right_x": 592,
+     "bottom_right_y": 480,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-6.jpeg",
+     "top_left_x": 65,
+     "top_left_y": 710,
+     "bottom_right_x": 234,
+     "bottom_right_y": 841,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-7.jpeg",
+     "top_left_x": 269,
+     "top_left_y": 710,
+     "bottom_right_x": 445,
+     "bottom_right_y": 841,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-8.jpeg",
+     "top_left_x": 473,
+     "top_left_y": 710,
+     "bottom_right_x": 659,
+     "bottom_right_y": 841,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 2,
+   "markdown": "![img-9.jpeg](img-9.jpeg)\n\n# FABIEN JAYET\n\nPrésident\n\nNous sommes heureux de vous présenter cette nouvelle édition du guide, repensée et actualisée par les EMSP en lien avec la CASSPA 49, pour mieux répondre aux besoins des professionnels de santé.\n\nL'impression de ce guide a été soutenue par l'Agence Régionale de Santé des Pays de la Loire, que nous remercions chaleureusement.\n\nNous espérons que cet outil vous sera utile dans vos missions et qu'il contribuera à offrir un accompagnement toujours plus humain et de qualité aux patients en soins palliatifs ainsi qu'à leurs proches.\n\nNous vous souhaitons une très bonne lecture, à toutes et à tous !",
+   "images": [
+    {
+     "id": "img-9.jpeg",
+     "top_left_x": 69,
+     "top_left_y": 70,
+     "bottom_right_x": 364,
+     "bottom_right_y": 366,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 3,
+   "markdown": "![img-10.jpeg](img-10.jpeg)\n\n![img-11.jpeg](img-11.jpeg)\n\n# SOMMAIRE\n\nDÉFINITION DES SOINS PALLIATIFS\nA SPECTS LÉGISLATIFS ET RÉGLEMENTAIRES\nDIMENSION SPIRITUELLE ET ACCOMPAGNEMENT EN SOINS PALLIATIFS\nDIMENSION ÉTHIQUE DANS LA DÉMARCHE DE SOINS\nÉQUIPES RESSOURCES ET ACTEURS DE PROXIMITÉ\nAIDES POSSIBLES POUR LES AIDANTS\nSTRUCTURES ET ASSOCIATIONS : QUELLES SONT LES RESSOURCES DISPONIBLES ?\n\nP 5\nP 6\nP 16\nP 20\nP 23\nP 29\nP 34",
+   "images": [
+    {
+     "id": "img-10.jpeg",
+     "top_left_x": 67,
+     "top_left_y": 67,
+     "bottom_right_x": 358,
+     "bottom_right_y": 386,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-11.jpeg",
+     "top_left_x": 370,
+     "top_left_y": 67,
+     "bottom_right_x": 582,
+     "bottom_right_y": 218,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 4,
+   "markdown": "[5\n\n# Définition des soins palliatifs selon la SFAP\n\n(Société Française d'Accompagnement et de soins Palliatifs)\n\nCréée en 1989 la SFAP est une association loi 1901 reconnue d'utilité publique. Pluridisciplinaire, elle regroupe les principaux acteurs français du mouvement des soins palliatifs. Elle est reconnue en tant que société savante (http://www.sfap.org/)\n\n## 1 QUE SONT LES SOINS PALLIATIFS ?\n\nCe sont des soins actifs délivrés dans une approche globale de la personne atteinte d'une maladie grave, évolutive ou terminale. L'objectif des soins palliatifs est de soulager les douleurs physiques et les autres symptômes, mais aussi de prendre en compte la souffrance psychologique, sociale et spirituelle.\n\nLes soins palliatifs et l'accompagnement sont interdisciplinaires.\n\n## 2 A QUI S'ADRESSENT - ILS ?\n\nIls s'adressent au malade en tant que personne, à sa famille et à ses proches, à domicile ou en institution.\n\nLa formation et le soutien des soignants et des bénévoles font partie de cette démarche.\n\n## 3 QUELLE EST LA VISION DE LA MORT DANS CES SOINS ?\n\nLes soins palliatifs et l'accompagnement considèrent le malade comme un être vivant, et la mort comme un processus naturel.\n\n## 4 QUE REFUSENT-ILS ?\n\nCeux qui dispensent des soins palliatifs cherchent à éviter les investigations et les traitements déraisonnables (communément appelés acharnement thérapeutique).\n\nIls se refusent à provoquer intentionnellement la mort.\n\nIls s'efforcent de préserver la meilleure qualité de vie possible jusqu'au décès et proposent un soutien aux proches en deuil.\n\n## 5 COMMENT LES PRINCIPES SONT-ILS TRANSMIS ?\n\nIls s'emploient par leur pratique clinique, leur enseignement et leurs travaux de recherche, à ce que ces principes puissent être appliqués.\n\n![img-12.jpeg](img-12.jpeg)\n\nOrganisation mondiale de la santé (OMS) :\nwww.who.int/fr\n\nHaute Autorité de Santé (HAS) :\nwww.has-sante.fr\n\nCentre national des soins palliatifs et de la fin de vie : www.parlons-fin-de-vie.fr",
+   "images": [
+    {
+     "id": "img-12.jpeg",
+     "top_left_x": 362,
+     "top_left_y": 849,
+     "bottom_right_x": 417,
+     "bottom_right_y": 905,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 5,
+   "markdown": "6\n\n# Aspects législatifs et réglementaires\n\nLes lois garantissent à toute personne malade un accompagnement respectueux, humain, et adapté en fin de vie.\nVoici l'essentiel à connaître.\n\n## Loi du 9 juin 1999 :\n\nGarantit le droit d'accès aux soins palliatifs et à l'accompagnement\n\n- Définition des soins palliatifs : soins actifs, continus, assurés par une équipe pluridisciplinaire, en institution ou à domicile\n- Objectifs : soulager la douleur, apaiser la souffrance psychique, préserver la dignité du patient, soutenir son entourage\n- Rôle des bénévoles : apporter leur concours à l'équipe de soins, accompagner le malade (et son entourage) en confortant son environnement psychologique et social\n- Création du congé d'accompagnement d'une personne en fin de vie pour les salariés (devenu congé de solidarité familiale)\n\n## Loi du 4 mars 2002 : Loi Kouchner\n\nRenforce le droit des malades\n\n- Rappel des droits fondamentaux (protection de la santé, non-discrimination, respect de la dignité...)\n- Droit à l'information claire et au consentement libre et éclairé du patient\n- Création de la personne de confiance\n- Accès direct du patient aux informations concernant sa santé\n\n![img-13.jpeg](img-13.jpeg)\n\n## Loi du 22 avril 2005 : Loi Leonetti\n\nEncadre la fin de vie\n\n- Rappel de l'interdiction de toute obstination déraisonnable dans les traitements et les soins\n- Encadrement de la limitation ou de l'arrêt de tout traitement selon la situation du patient\n- Encadrement de l'utilisation des traitements en cas de souffrance\n- Création des directives anticipées\n- Renforcement du rôle de la personne de confiance si le patient n'est plus apte à s'exprimer",
+   "images": [
+    {
+     "id": "img-13.jpeg",
+     "top_left_x": 0,
+     "top_left_y": 790,
+     "bottom_right_x": 150,
+     "bottom_right_y": 943,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 6,
+   "markdown": "7\n\n# Loi du 2 février 2016 : loi Claeys/Leonetti\n\nCrée de nouveaux droits en faveur des malades\n\n- Reconnaissance du droit à la sédation profonde et continue jusqu'au décès sous certaines conditions\n- Rappel du droit du patient de refuser ou de ne pas recevoir un traitement\n- Qualification de la nutrition et de l'hydratation artificielles de traitement\n- Renforcement des directives anticipées et de la personne de confiance\n\n![img-14.jpeg](img-14.jpeg)\n\n# ZOOM SUR 5 DROITS ESSENTIELS A CONNAÎTRE\n\n- La personne de confiance - P8\n- Les directives anticipées - P10\n- La sédation profonde et continue jusqu'au décès - P12\n- Décision LATA - P14\n- Droit au refus - P14\n\n# Actualité : où en est la France sur la fin de vie ?\n\nEn 2025, deux propositions de loi ont été déposées par des parlementaires : l'une sur l'aide active à mourir, qui vise à encadrer la possibilité pour certains patients atteints de maladies graves et incurables de demander une assistance médicale pour mourir ; l'autre sur les soins palliatifs, afin de renforcer leur accès et leur qualité.\n\nLes deux textes sont en cours d'examen parlementaire.\n\n![img-15.jpeg](img-15.jpeg)\n\n![img-16.jpeg](img-16.jpeg)\n\nEspace Droits des usagers de la santé : www.sante.gouv.fr\n\nDroits des usagers : www.service-public.fr\n\nCentre national des soins palliatifs et de la fin de vie :\n\nhttps://www.parlons-fin-de-vie.fr",
+   "images": [
+    {
+     "id": "img-14.jpeg",
+     "top_left_x": 12,
+     "top_left_y": 295,
+     "bottom_right_x": 188,
+     "bottom_right_y": 507,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-15.jpeg",
+     "top_left_x": 518,
+     "top_left_y": 642,
+     "bottom_right_x": 701,
+     "bottom_right_y": 802,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-16.jpeg",
+     "top_left_x": 62,
+     "top_left_y": 866,
+     "bottom_right_x": 136,
+     "bottom_right_y": 942,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 7,
+   "markdown": "# Zoom sur la personne de confiance\n\nToute personne majeure peut désigner une personne de confiance (ce n'est pas obligatoire).\n\nUne personne majeure sous tutelle peut également désigner une personne de confiance, avec l'autorisation du juge ou du conseil de famille s'il a été constitué.\n\nDeux cas de figure se présentent selon le lieu de prise en charge :\n\n## En milieu de soins\n(hôpital, domicile...)\n\nIl sera proposé au patient de désigner une personne de confiance pour l'accompagner dans ses démarches liées à sa santé et/ou assister à ses entretiens médicaux.\n\nSi le patient ne peut plus exprimer sa volonté, sa personne de confiance deviendra son porte-parole auprès de l'équipe soignante. Le choix de la personne de confiance doit donc être mûrement réfléchi.\n\nSon témoignage prévaut sur toute autre témoignage.\n\nAu vu des textes, il est possible de désigner une personne différente selon le cadre (sanitaire / médico-social).\n\nSi la même personne est choisie pour les deux, il est nécessaire de le préciser dans le document de désignation remis par l'établissement ou le service.\n\n![img-17.jpeg](img-17.jpeg)\n\n## En établissement pour personnes âgées ou en service médico-social\n\nLa personne de confiance désignée par le résident peut l'accompagner dans ses démarches (ex. entretien d'admission) et/ou assister aux entretiens liés à sa prise en charge sociale ou médico-sociale pour l'aider dans ses décisions.\n\nÀ ne pas confondre avec la personne à prévenir qui sera uniquement contactée pour des besoins organisationnels ou administratifs. Elle n'a pas accès aux informations médicales et ne participe pas aux décisions médicales.\n\nLe patient peut choisir la même personne pour les 2 rôles.\n\n![img-18.jpeg](img-18.jpeg)",
+   "images": [
+    {
+     "id": "img-17.jpeg",
+     "top_left_x": 403,
+     "top_left_y": 196,
+     "bottom_right_x": 681,
+     "bottom_right_y": 399,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-18.jpeg",
+     "top_left_x": 589,
+     "top_left_y": 855,
+     "bottom_right_x": 716,
+     "bottom_right_y": 1005,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 8,
+   "markdown": "EN CAS DE DIFFICULTÉS ET/OU DE QUESTIONNEMENTS\n\n?\n\nJE CONTACTE L'ÉQUIPE MOBILE DE SOINS PALLIATIFS DE MON TERRITOIRE\n\n# Outils/références\n\n## Outils\n\n![img-19.jpeg](img-19.jpeg)\n\nDes informations et formulaires sont disponibles sur les sites suivants :\n\n- Ministère de la Santé et des Solidarités\n- Centre National des Soins Palliatifs et de la Fin de Vie - CNSPFV\n- Haute Autorité de Santé - HAS\n- Société Française d'Accompagnement et de soins Palliatifs - SFAP\n- Service public\n- Assurance maladie - Ameli\n\n## Références\n\n![img-20.jpeg](img-20.jpeg)\n\nArt. L.1111.6 du code de la santé publique\n\nArt. L.311-5-1 et Art. D.311-0-4 du code de l'action sociale et des familles\n\nDécret n°2016-1395 du 18/10/2016 fixant les conditions dans lesquelles est donnée l'information sur le droit de désigner une personne de confiance mentionnée à l'article L.311-5-1 du code de l'action sociale et des familles\n\n![img-21.jpeg](img-21.jpeg)\n\n![img-22.jpeg](img-22.jpeg)\n\n![img-23.jpeg](img-23.jpeg)",
+   "images": [
+    {
+     "id": "img-19.jpeg",
+     "top_left_x": 58,
+     "top_left_y": 311,
+     "bottom_right_x": 164,
+     "bottom_right_y": 412,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-20.jpeg",
+     "top_left_x": 50,
+     "top_left_y": 520,
+     "bottom_right_x": 176,
+     "bottom_right_y": 625,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-21.jpeg",
+     "top_left_x": 25,
+     "top_left_y": 727,
+     "bottom_right_x": 228,
+     "bottom_right_y": 985,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-22.jpeg",
+     "top_left_x": 261,
+     "top_left_y": 723,
+     "bottom_right_x": 429,
+     "bottom_right_y": 964,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-23.jpeg",
+     "top_left_x": 458,
+     "top_left_y": 732,
+     "bottom_right_x": 659,
+     "bottom_right_y": 985,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 9,
+   "markdown": "# Zoom sur les directives anticipées\n\n## Définition\n\nLes directives anticipées permettent à toute personne majeure d'exprimer par écrit ses volontés pour sa fin de vie (poursuite, limitation, arrêt ou refus de traitement).\n\nElles sont libres, modifiables et révocables à tout moment.\n\nUne personne sous tutelle peut les rédiger avec l'autorisation du juge ou du conseil de famille, sans assistance du tuteur.\n\n![img-24.jpeg](img-24.jpeg)\n\n## Points clés à retenir\n\nA partir du moment où la personne ne peut plus exprimer sa volonté, elles s'imposent au médecin sauf situations exceptionnelles (urgence vitale, directives inappropriées ou non conformes à la situation médicale. Dans ce cas, mise en œuvre d'une procédure collégiale).\n\nIl est conseillé d'en informer son médecin traitant et ses proches.\n\nElles doivent être accessibles (dossier médical, espace santé, médecin traitant,...)\n\n« L'accompagnement du patient dans la réflexion et la rédaction de ses directives anticipées concerne tous les professionnels de santé. La possibilité de rédiger ses directives anticipées est facilitée par la disponibilité d'un modèle de formulaire ».\n\nCf. Document HAS « Les Directives anticipées » - Avril 2016\n\nLe médecin traitant informe ses patients de la possibilité et des conditions de rédaction des directives anticipées\n\n![img-25.jpeg](img-25.jpeg)",
+   "images": [
+    {
+     "id": "img-24.jpeg",
+     "top_left_x": 481,
+     "top_left_y": 236,
+     "bottom_right_x": 704,
+     "bottom_right_y": 436,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-25.jpeg",
+     "top_left_x": 555,
+     "top_left_y": 817,
+     "bottom_right_x": 689,
+     "bottom_right_y": 960,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 10,
+   "markdown": "EN CAS DE DIFFICULTÉS ET/DE DE QUESTIONNEMENTS\n\n8\n\nJE CONTACTE L'ÉQUIPE MOBILE DE SOINS PALLIATIFS DE MON TERRITOIRE\n\n# Outils/références\n\n## Outils\n\n![img-26.jpeg](img-26.jpeg)\n\nDes informations et formulaires sont disponibles sur les sites suivants :\n\n- Ministère de la Santé et des Solidarités\n- Centre National des Soins Palliatifs et de la Fin de Vie - CNSPFV\n- Société Française d'Accompagnement et de soins Palliatifs - SFAP\n- Service public\n- Assurance maladie - Ameli\n- Haute Autorité de Santé - HAS\n\nDes guides d'aide à la rédaction des directives anticipées sont proposés par la HAS pour aider le public, les professionnels de santé et les professionnels du secteur médico-social et social\n\n## Références\n\n![img-27.jpeg](img-27.jpeg)\n\nArt. L.1111-11 et suivants, R.1111.17 et suivants du code de la santé publique\n\nArrêté du 3 août 2016 relatif au modèle de directives anticipées prévu à l'article L. 1111-11 du code de la santé publique\n\nHaute Autorité de Santé : www.has-sante.fr\n\nCASSPA 49 : www.casspa49.fr\n\nREQUIEM\n\n(Groupe de Réflexion &amp; de Recherche sur la Qualité de l'information en situation médicale critique) : https://www.grouperequiem.com/accueil/groupe-requiem-qui-sommes-nous/\n\n![img-28.jpeg](img-28.jpeg)\n\n![img-29.jpeg](img-29.jpeg)\n\n![img-30.jpeg](img-30.jpeg)",
+   "images": [
+    {
+     "id": "img-26.jpeg",
+     "top_left_x": 62,
+     "top_left_y": 308,
+     "bottom_right_x": 167,
+     "bottom_right_y": 409,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-27.jpeg",
+     "top_left_x": 34,
+     "top_left_y": 531,
+     "bottom_right_x": 174,
+     "bottom_right_y": 642,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-28.jpeg",
+     "top_left_x": 27,
+     "top_left_y": 746,
+     "bottom_right_x": 212,
+     "bottom_right_y": 979,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-29.jpeg",
+     "top_left_x": 290,
+     "top_left_y": 748,
+     "bottom_right_x": 433,
+     "bottom_right_y": 965,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-30.jpeg",
+     "top_left_x": 482,
+     "top_left_y": 746,
+     "bottom_right_x": 671,
+     "bottom_right_y": 979,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 11,
+   "markdown": "[12\n\n# Zoom sur la Sédation Profonde et Continue jusqu'au décès (SPCMD)\n\n## Conditions pour que le patient puisse demander une SPCMD\n\n- Être atteint d'une affection grave et incurable, avoir son pronostic vital engagé à court terme et présenter une souffrance réfractaire aux traitements\n- Être atteint d'une affection grave et incurable, et demander d'arrêter les traitements - décision qui aura pour effet d'engager le pronostic vital à court terme risquant d'entraîner une souffrance insupportable\n\n![img-31.jpeg](img-31.jpeg)\n\n## Si le patient ne peut pas exprimer sa volonté\n\nAu titre du refus de l'obstination déraisonnable, le médecin en charge du patient peut décider d'arrêter le traitement de maintien en vie, à condition que le patient ne se soit pas opposé à cette décision dans ses directives anticipées. A défaut de directives, le médecin reccueille le témoignage de la personne de confiance, ou le cas échéant, de la famille ou l'un des proches.\n\n## Quel traitement utilisé pour la SPCMD ?\n\nLe traitement de référence est le midazolam® (famille des benzodiazépines). Le midazolam® est disponible en officine de ville (en plus de l'hôpital).\n\n![img-32.jpeg](img-32.jpeg)\n\nDifférence entre la SPCMD et aide à mourir ?\n\nSPCMD : soulager ou prévenir une souffrance intolérable.\n\nAide à mourir : répondre à une demande d'abréger la vie.",
+   "images": [
+    {
+     "id": "img-31.jpeg",
+     "top_left_x": 517,
+     "top_left_y": 200,
+     "bottom_right_x": 682,
+     "bottom_right_y": 442,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-32.jpeg",
+     "top_left_x": 16,
+     "top_left_y": 747,
+     "bottom_right_x": 197,
+     "bottom_right_y": 892,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 12,
+   "markdown": "# La sédation profonde et continue jusqu'au décès Recommandations ettextes officiels\n\nCette fichemet à disposition des professionnels des antéles différentstextes et recommandations officiels, afin de faciliter la compréhension et la mise en œuvre de la sédation profonde et continue jusqu'au décès.\n\n## Que dit la loi ?\n\nToute personne a le droit à une fin de vie digne et accompagnée du meilleur apaisement possible de la souffrance. Cet accompagnement peut nécessiter une sédation profonde et continue jusqu'au décès (SPCJD), associée à une analgésie, pour soulager une personne malade qui présente une situation de souffrance vécue comme insupportable, alors que le décès est imminent et inévitable.\n\n![img-33.jpeg](img-33.jpeg)\n\nCette sédation est un nouveau droit des patients en fin de vie, sous conditions, instauré par la loi du 2 février 2016 dite loi Claeys-Leonetti.\n\n## Comment la mettre en œuvre en pratique ?\n\n### Recommandations pour la pratique clinique\n\nAntalgie des douleurs rebelles et pratiques sédatives chez l'adulte : prise en charge médicamenteuse en situations palliatives jusqu'en fin de vie\n\n### Guide du parcours de soins\n\nComment mettre en œuvre une sédation profonde et continue maintenue jusqu'au décès ?\n\n![img-34.jpeg](img-34.jpeg)\n\nTexte intégral\n\nSynthèse\n\n### Je suis médecin généraliste\n\nRecommandations spécifiques destinées aux médecins généralistes :\n\n#### Antalgie\n\nAntalgie des douleurs rebelles en situations palliatives chez l'adulte\n\n#### Sédation\n\nPratiques sédatives chez l'adulte\n\nRecommandations complémentaires (en pédiatrie, gériatrie, etc)\n\n## Les travaux du CNSPFV\n\n### Groupe de travail\n\nLa sédation profonde et continue jusqu'au décès en France\n\n![img-35.jpeg](img-35.jpeg)\n\n### Enquêtes\n\nLe CNSPFV réalise régulièrement des enquêtes sur la sédation profonde et continue jusqu'au décès. Vous êtes un professionnel de santé, vous souhaitez participer à une enquête, contactez-nous :\n\ncontact@spfv.fr\n\nwww.parlons-fin-de-vie.fr\n\nFin de vie Soins Palliatifs\n\nwww.fin-de-vie.com",
+   "images": [
+    {
+     "id": "img-33.jpeg",
+     "top_left_x": 60,
+     "top_left_y": 299,
+     "bottom_right_x": 190,
+     "bottom_right_y": 363,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-34.jpeg",
+     "top_left_x": 266,
+     "top_left_y": 572,
+     "bottom_right_x": 318,
+     "bottom_right_y": 626,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-35.jpeg",
+     "top_left_x": 222,
+     "top_left_y": 775,
+     "bottom_right_x": 313,
+     "bottom_right_y": 889,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [
+    "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000031970253/",
+    "https://www.has-sante.fr/upload/docs/application/pdf/2018-03/app_164_guide_pds_sedation_web.pdf",
+    "https://www.parlons-fin-de-vie.fr/la-sedation-profonde-et-continue-jusquau-deces-spcjd-a-3-ans-de-la-loi-claeys-leonetti/",
+    "https://www.parlons-fin-de-vie.fr/la-sedation-profonde-et-continue-jusquau-deces-spcjd-a-3-ans-de-la-loi-claeys-leonetti/",
+    "https://www.parlons-fin-de-vie.fr/wp-content/uploads/2020/03/sedation_profonde_continue.pdf",
+    "https://www.parlons-fin-de-vie.fr/wp-content/uploads/2020/03/sedation_profonde_continue.pdf",
+    "https://www.parlons-fin-de-vie.fr/wp-content/uploads/2020/03/sedation_profonde_continue.pdf",
+    "https://www.parlons-fin-de-vie.fr/wp-content/uploads/2020/03/sedation_profonde_continue.pdf",
+    "https://www.parlons-fin-de-vie.fr/wp-content/uploads/2020/03/sedation_profonde_continue.pdf",
+    "https://www.parlons-fin-de-vie.fr/"
+   ],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 13,
+   "markdown": "[14\n\n# Zoom sur la décision de limitation et d'arrêt des thérapeutiques actives (LATA) en cas d'obstination déraisonnable\n\n## Que disent les textes ?\n\nLa LATA découle du refus de l'obstination déraisonnable. Elle peut être demandée par le patient, ou proposée par le médecin lorsque le patient n'est plus en mesure d'exprimer sa volonté. Dans cette dernière situation, le patient ne doit pas s'être opposé à cette décision dans ses directives anticipées. A défaut de directives, le médecin recueille le témoignage de la personne de confiance, ou le cas échéant, de la famille ou l'un des proches. Par exemple, cette décision peut concerner l'arrêt d'une dialyse, d'une nutrition artificielle, etc. Elle doit être motivée et traçée dans le dossier du patient\n\n![img-36.jpeg](img-36.jpeg)\n\n![img-37.jpeg](img-37.jpeg)\n\n## La procédure collégiale*, c'est quoi ?\n\nC'est une réunion d'équipe particulière qui prend la forme d'une concertation avec les membres présents de l'équipe de soins, si elle existe, et de l'avis motivé d'un médecin extérieur appelé en qualité de consultant.\n\nLa procédure collégiale est obligatoire dans 3 situations : décisions de limitation / arrêt de traitement (LAT) ; demande de sédation profonde et continue ou questionnement sur le caractère inapproprié des directives anticipées d'une personne malade.\n\nTraçabilité dans le dossier du patient\n\n*Les définitions du débat - Fiche SFAP 19/04/2024\n\n## Zoom sur le refus de traitement\n\nToute personne a le droit de refuser ou de ne pas recevoir un traitement.\n\nLe médecin doit respecter la volonté du patient mais l'informe des conséquences de ses choix et de leur gravité.\n\nSi la vie du patient est menacée :\n\n- Il doit réitérer sa décision dans un délai raisonnable\n- Il peut faire appel à un autre membre du corps médical\n\nLa procédure suivie est inscrite dans le dossier médical.\n\nLe suivi du malade reste assuré par le médecin, notamment son accompagnement palliatif.",
+   "images": [
+    {
+     "id": "img-36.jpeg",
+     "top_left_x": 597,
+     "top_left_y": 212,
+     "bottom_right_x": 690,
+     "bottom_right_y": 310,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-37.jpeg",
+     "top_left_x": 592,
+     "top_left_y": 326,
+     "bottom_right_x": 695,
+     "bottom_right_y": 451,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 14,
+   "markdown": "# Outils/références\n\n## Outils\n\n![img-38.jpeg](img-38.jpeg)\n\nDes informations et documents sont disponibles sur les sites :\n- du Ministère de la Santé et des Solidarités\n- du Centre National des Soins Palliatifs et de la Fin de Vie - CNSPFV\n- de la Société Française d'Accompagnement et de soins Palliatifs - SFAP (fiche \"Définition du débat - 19 avril 2024)\n- de la CASSPA 49\n- de la Haute Autorité de Santé\n\n![img-39.jpeg](img-39.jpeg)\n\n## Références\n\nCode de la santé publique\nArt. L. 1110-5\nArt. L. 1111-4\nArt. R. 4127.36 et suivants\n\n![img-40.jpeg](img-40.jpeg)\n\n![img-41.jpeg](img-41.jpeg)\n\n![img-42.jpeg](img-42.jpeg)",
+   "images": [
+    {
+     "id": "img-38.jpeg",
+     "top_left_x": 50,
+     "top_left_y": 251,
+     "bottom_right_x": 171,
+     "bottom_right_y": 367,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-39.jpeg",
+     "top_left_x": 47,
+     "top_left_y": 476,
+     "bottom_right_x": 180,
+     "bottom_right_y": 587,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-40.jpeg",
+     "top_left_x": 24,
+     "top_left_y": 705,
+     "bottom_right_x": 238,
+     "bottom_right_y": 979,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-41.jpeg",
+     "top_left_x": 255,
+     "top_left_y": 688,
+     "bottom_right_x": 449,
+     "bottom_right_y": 957,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-42.jpeg",
+     "top_left_x": 472,
+     "top_left_y": 717,
+     "bottom_right_x": 663,
+     "bottom_right_y": 979,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 15,
+   "markdown": "Dimension spirituelle et accompagnement en soins palliatifs\n\nLa maladie grave, évolutive ou terminale est annonciatrice dans la réalité ou fantasmatiquement de handicap, de détérioration physique, de douleur et de mort. Depuis son annonce qui est venue ébranler le sentiment de continuité d'existence jusqu'à son intégration psychique, la maladie induit le passage d'un état connu à un état obscur et incertain, confronte l'individu à ses limites, mais aussi à quelque chose qui lui échappe : sa propre mort.\n\nFace au bouleversement que génère cette rupture de l'existant, la spiritualité - comme une confrontation à la recherche de sens - permet une réponse à l'épreuve de la maladie et du mourir.\n\nEn référence ou non à un courant religieux, la spiritualité, inhérente à chaque être humain, reflète une quête de sens qui amène l'individu à envisager les questions fondamentales du vivant : le commencement, le sens et l'accomplissement de la vie.\n\n# L'épreuve de la maladie\n\nL'annonce de la maladie grave, de l'entrée en soins palliatifs ou de la fin de vie est une véritable expérience traumatique car elle vient effondrer l'illusion que cela n'arrive qu'aux autres. Au cours de l'existence, tout événement bouleversant l'histoire individuelle et/ou familiale requiert une explication ; il nous faut en comprendre la nature et lui trouver une origine. La maladie n'échappe pas à cette exigence.\n\nAprès l'effraction traumatique initiale du diagnostic, un travail progressif d'intégration psychique de la maladie organique permet de l'inscrire dans sa propre histoire. Ce processus va susciter des questionnements existentiels et identitaires invitant le sujet à redéfinir ses propres valeurs et croyances.\n\nL'épreuve de la maladie et la crise du mourir ouvrent alors les portes d'une quête de sens souvent tissée sur fond de spiritualité.\n\n![img-43.jpeg](img-43.jpeg)",
+   "images": [
+    {
+     "id": "img-43.jpeg",
+     "top_left_x": 494,
+     "top_left_y": 790,
+     "bottom_right_x": 701,
+     "bottom_right_y": 942,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 16,
+   "markdown": "[17]\n\n# Accompagner le Sujet jusqu'à sa mort\n\nCette crise existentielle s'entend souvent à travers certains questionnements tels que :\n\n« Pourquoi moi ? Pourquoi maintenant ? Qu'est-ce que j'ai fait pour mériter ça ? A quoi ça sert ? »\n\nLa maladie entraîne une rupture de l'existant. Elle impose par conséquent au sujet de redéfinir son cadre de vie et de s'adapter au milieu médical. Ce long et parfois douloureux travail psychique peut être source d'angoisse et d'ambivalence.\n\nCertains mécanismes de défense s'expriment, parfois teintés d'agressivité, de refus, de provocation, de repli, etc., qui peuvent plonger soignants et entourage dans le désarroi et l'incompréhension. Ces modalités défensives tentent de préserver le sujet des angoisses concernant sa propre finitude.\n\nL'accompagnement en soins palliatifs implique pour soignants et entourage de créer ou de maintenir des liens dans une dynamique de « prendre soin » au chevet du malade, et ce parfois jusque dans la mort. De perpétuels réajustements chez les soignants sont alors nécessaires tant les mouvements psychiques des patients mettent à l'épreuve le cadre de soin et la relation thérapeutique.\n\nAccompagner le sujet dans sa dimension spirituelle demande d'adopter à chaque instant une posture d'écoute attentive sur son histoire de vie, ses angoisses, ses révoltes, ses solitudes, ses interrogations, ses besoins, ses attentes et croyances et ce, dans le respect de ses convictions religieuses et philosophiques.\n\nAfin d'accompagner cette quête existentielle ainsi que les mouvements psychiques inhérents à celle-ci, il est fondamental que les soignants aient pris conscience de leurs propres angoisses et du poids de leurs propres deuils afin d'accueillir ceux des patients. Dans cet environnement où les soignants se retrouvent face à la mort, se pose également la question de la manière dont celle-ci est appréhendée\n\n---\n\n## Interview du Dr. Claire Fourcade*\n\nQuel message à transmettre à celles et ceux qui hésitent encore à parler de la fin de vie ou des soins palliatifs ?\n\n\"Je leur dirais que parler de la mort ne fait pas mourir. C'est souvent l'éléphant au milieu de la pièce.\n\nPersonne n'ose nommer les choses. Mais c'est très libérateur. En consultation, je dis souvent : \"Parlez de ce qui vous inquiète.\" Car souvent, on se protège mutuellement en évitant les sujets douloureux — les soignants comme les patients. Dire que la parole est libre, que cela ne nous fait pas peur, c'est déjà énorme.\n\nEt cela permet d'aller à l'essentiel. C'est comme ça que parfois, à la fin d'une longue consultation, on se dit que là, on a vraiment touché à quelque chose d'important\".\n\n*interview à retrouver sur le site internet de la SFAP",
+   "images": [],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 17,
+   "markdown": "RIP\n\n# Les représentations de la mort en Occident\n\nLes représentations de la mort diffèrent selon les époques et s'inscrivent dans le contexte social et culturel qui les crée. Au fil des siècles, notre société occidentale, héritière de la civilisation gréco-romaine et de la tradition judéo-chrétienne, s'est considérablement modifiée et, avec elle, les conceptions sur la mort, et ce, en raison des avancées de la médecine ; celle-ci reculant toujours plus l'échéance de la fin de la vie. De nombreuses religions libèrent les hommes de l'angoisse de la mort en considérant le trépas comme un passage vers un ailleurs aux côtés de Dieu.\n\nAu fil du temps, l'homme découvre le monde, théorise l'origine de la vie et se questionne sur le sens de celle-ci. La religion ne répond plus complètement aux questions existentielles et le sentiment d'immortalité de l'âme ne cesse de diminuer. Dans ce combat prométhéen, l'homme ne cesse de repousser les barrières de l'inconnu et de mettre à l'écart la crise du mourir.\n\nAutrefois, la mort avait un cadre, des règles, dans lesquels le mourant, le cadavre et les proches prenaient place. Chacun savait quel rôle il avait à jouer. Depuis une trentaine d'années, on assiste à une disparition de cet espace communautaire au profit d'une médicalisation de la fin de vie. Le discours sur la mort s'estompe et le temps du deuil se raccourcit. Lorsque la mort est évoquée, elle fait souvent l'objet de rationalisation, de mise à distance et parfois se retrouve déniée.\n\nPour tempérer la violence de la mort, la construction sociale et culturelle des rites funéraires permet de rendre l'indicible dicible et la séparation possible. Ceux-ci visent à s'occuper du devenir corporel et spirituel du défunt et revêtent la notion de passage dans la mesure où ils symbolisent une phase de transition du monde des vivants à celui des ancêtres. Les cérémonies funéraires contribuent à inscrire la mort d'un individu dans un récit porteur de sens ; celui d'un destin singulier dans la lignée humaine.\n\nDu côté des soignants, les instants post-mortem comportent un échange avec la famille qui s'appuie sur les liens tissés au cours des rencontres durant la vie du malade, ainsi qu'un temps privilégié avec le défunt.\n\n[18]",
+   "images": [],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 18,
+   "markdown": "[19]\n\n# La mort est un processus naturel et universel\n\n![img-44.jpeg](img-44.jpeg)\n\n## LES DIFFÉRENTS RITES FUNÉRAIRES\n\nLa toilette mortuaire est le dernier soin réalisé et une attention particulière portée au corps du défunt (toilette, habillage, maquillage, positionnement du corps). Elle est réalisée avec respect et selon l'appartenance religieuse.\n\nLa veillée s'effectue selon les traditions familiales et religieuses. Elle réunit les proches du défunt autour de son corps et accueille les visiteurs venus lui rendre hommage.\n\nLes funérailles représentent le temps de la séparation et ont pour fonction de soutenir les proches par une cérémonie solennelle publique ou privée.\n\n## Pour en savoir plus\n\n![img-45.jpeg](img-45.jpeg)\n\n- Podcast du CNSPFV - Jusqu'à la fin - Réparer les vivants - le deuil\n- Vidéo Le deuil du conjoint - Dialogue et solidarités\n- Accompagner la fin de vie des personnes âgées en EHPAD - ANESM Nov. 2017\n- Guide « Laïcité et gestion du fait religieux dans les établissements publics de santé » : www.laicite.gouv.fr\n- Charte de la personne hospitalisée : www.solidarites-sante.gouv.fr\n- Charte de la laïcité dans les services publics\n\n![img-46.jpeg](img-46.jpeg)\n\n![img-47.jpeg](img-47.jpeg)",
+   "images": [
+    {
+     "id": "img-44.jpeg",
+     "top_left_x": 301,
+     "top_left_y": 19,
+     "bottom_right_x": 670,
+     "bottom_right_y": 218,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-45.jpeg",
+     "top_left_x": 17,
+     "top_left_y": 595,
+     "bottom_right_x": 129,
+     "bottom_right_y": 702,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-46.jpeg",
+     "top_left_x": 121,
+     "top_left_y": 818,
+     "bottom_right_x": 345,
+     "bottom_right_y": 957,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-47.jpeg",
+     "top_left_x": 470,
+     "top_left_y": 772,
+     "bottom_right_x": 662,
+     "bottom_right_y": 1010,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 19,
+   "markdown": "[20]\n\n# La dimension éthique dans la démarche de soins\n\nFace à des situations humaines extrêmes, les professionnels se retrouvent devant des questions sans réponse pour lesquelles il n'existe pas de position préétablie.\n\n« Pour que cette expérience de l'impasse de l'action, de l'incertitude ou de la souffrance, ne conduise pas les professionnels à se décourager ou à perdre leur créativité, il est recommandé que les équipes aient la possibilité d'avoir ensemble un questionnement éthique susceptible, faute de pouvoir résoudre toutes les difficultés qui se présentent, d'amener au moins une ressource de pensée indispensable pour maintenir vivant le désir d'agir pour et avec l'autre »\n\nDomaines éthiques questionnés en soins palliatifs\n\nAinsi, l'accompagnement d'une personne fragilisée et vulnérabilisée par la maladie grave nécessite :\n\n- de prendre sa parole au sérieux et de l'entendre, la questionner\n- une démarche de discussion critique en équipe, posant le postulat de la légitimité et la pertinence de chaque opinion.\n\nSource : « La bientraitance, définition et repères pour sa mise en œuvre » - Anesm, juillet 2008 (p. 35)\nDepuis le 01/04/2018, l'Anesm a rejoint la Haute Autorité de Santé.\n\n![img-48.jpeg](img-48.jpeg)",
+   "images": [
+    {
+     "id": "img-48.jpeg",
+     "top_left_x": 355,
+     "top_left_y": 719,
+     "bottom_right_x": 630,
+     "bottom_right_y": 957,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 20,
+   "markdown": "# Outil d'aide à la démarche éthique\n\n## GRILLE DE QUESTIONNEMENT ETHIQUE\n(en 10 questions) du Dr. Renée SEBAG LANOE,\n1992 - révisée en 2001\n\n- Quelle est la maladie principale de ce patient ?\n- Quel est son degré d'évolution ?\n- Quelle est la nature de l'épisode actuel surajouté ?\n- Est-il facilement curable ou non ?\n- Y'a-t-il eu répétition récente d'épisodes aigus rapprochés ou une multiplicité d'atteintes diverses ?\n- Que dit le malade s'il peut le faire ?\n- Qu'exprime-t-il à travers son comportement corporel et sa coopération aux soins ?\n- Quelle est la qualité de son confort actuel ?\n- Qu'en pense la famille ? (tenir compte de...)\n- Qu'en pensent les soignants qui le côtoient le plus souvent ?\n- Quel est l'état nutritionnel du patient ?\n\n## Qui est Renée Sebag Lanoë ?\n\nMédecin spécialiste en gériatrie et en soins palliatifs. En 1977, elle introduit dans son service de gérontologie à l'hôpital Paul-Brousse une nouvelle approche d'accompagnement : l'approche palliative.\n\nAuteure de plusieurs ouvrages dont :\n- Soigner le grand âge - 1992\n- Mourir accompagné - 2001\n\n## Nous pouvons ajouter aussi :\n\n- Existe-t-il des directives anticipées ?\n- Une personne de confiance a-t-elle été désignée ?\n\n![img-49.jpeg](img-49.jpeg)\n\nIl existe d'autres ressources d'aide à la décision éthique, notamment :\n- La Démarche de Décision Ethique du Dr. Jean-Marie Gomas\n- Les Equipes Mobiles de Soins Palliatifs\n- Société Française d'Accompagnement et de soins Palliatifs : www.sfap.org\n- Haute Autorité de Santé : www.has-sante.fr",
+   "images": [
+    {
+     "id": "img-49.jpeg",
+     "top_left_x": 0,
+     "top_left_y": 774,
+     "bottom_right_x": 224,
+     "bottom_right_y": 1013,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 21,
+   "markdown": "[22\n\n# ZOOM SUR LES ESPACES ÉTHIQUES RÉGIONAUX ET LOCAUX\n\n## Au niveau local\n\nLes établissements de santé mènent une réflexion sur l'éthique liée à l'accueil et la prise en charge médicale.\n\nDes recommandations de bonnes pratiques sur « Le questionnement éthique dans les établissements et services sociaux et médico-sociaux » ont été rédigées par l'ANESM (intégrée à la HAS depuis 2018) en juin 2010.\n\n## Au niveau régional ou interrégional\n\nLes Espaces de Réflexion Ethique Régionaux, financés par les Agences Régionales de Santé (ARS) et en lien avec les Universités et les Centres Hospitalo-Universitaires, sont chargés de susciter et coordonner les initiatives en matière d'éthique dans les domaines des sciences de la vie et de la santé.\n\n![img-50.jpeg](img-50.jpeg)\n\n## Au niveau des Pays de la Loire : l'ERE-PL\n\nL'E.R.E.P.L., créé à l'automne 2014, est au service des professionnels et des citoyens, pour assurer la promotion de la réflexion éthique, les échanges interdisciplinaires et pour participer à l'organisation de débats publics. Il offre des espaces de formation, de documentation, de rencontre et d'échanges interdisciplinaires sur les questions d'éthique et de bioéthique.\n\n4 rue Larrey\n49100 Angers\nerepl@chu-angers.fr\n02 41 35 69 34\nwww.erepl.fr/\n\n## Pour en savoir plus :\n\n- Art. L.6111-1 et L. 1412-6 du code de la santé publique\n- Arrêté du 4/01/2012 relatif à la constitution, à la composition et au fonctionnement des espaces de réflexion éthique régionaux et interrégionaux\n- Espace de Réflexion Ethique des Pays de la Loire : http://www.erepl.fr/\n- ANESM - Recommandations de bonnes pratiques professionnelles : « Le questionnement éthique dans les établissements et services sociaux et médico-sociaux » - Juin 2010 [consultable sur www.has-sante.fr]\n- Check-list : « Créer et animer une structure de réflexion éthique » - 2017 [consultable sur https://www.espace-ethique.org/]",
+   "images": [
+    {
+     "id": "img-50.jpeg",
+     "top_left_x": 457,
+     "top_left_y": 157,
+     "bottom_right_x": 659,
+     "bottom_right_y": 234,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 22,
+   "markdown": "[23]\n\n# EQUIPES RESSOURCES ET ACTEURS DE PROXIMITE\n\nD'une manière générale, quel que soit son lieu d'hospitalisation ou de résidence, toute personne doit pouvoir bénéficier de soins palliatifs (loi n°99-477 du 9 juin 1999 visant à garantir le droit à l'accès aux soins palliatifs).\n\nLes professionnels de santé peuvent bénéficier de l'aide d'une équipe spécialisée en soins palliatifs, quels que soient leur profil et leur lieu d'exercice.\n\n## Les Équipes Mobiles de Soins Palliatifs (EMSP)\n\nLes EMSP peuvent intervenir en structures hospitalières, médico-sociales, à domicile et dans leurs locaux. Des conventions entre une EMSP et ses partenaires peuvent être passées dans une démarche d'articulation et de collaboration.\n\n## MISSIONS\n\n- accompagner, sans se substituer à elles, des équipes de soins confrontées à des décisions complexes et délicates d'un point de vue éthique\n- informer sur les droits des patients en soins palliatifs\n- apporter des conseils thérapeutiques pour la prise en charge de la douleur et des autres symptômes\n- proposer un accompagnement psycho-social\n- diffuser et former à la culture des soins palliatifs\n- participer à l'information grand public\n- faciliter le développement de la démarche palliative\n- coordonner la prise en charge entre acteurs institutionnels et domicile\n- contribuer à la recherche clinique dans le domaine des soins palliatifs\n\n![img-51.jpeg](img-51.jpeg)\n\n**MOYENS** : par des actions de formation, des temps de réflexion éthique, d'analyse de la pratique, de coordination de soins et de compagnonnage.\n\n**Équipe pluridisciplinaire** : médecin, infirmier(e), psychologue, secrétaire, assistant(e) social(e), aide-soignant(e), kinésithérapeute.",
+   "images": [
+    {
+     "id": "img-51.jpeg",
+     "top_left_x": 578,
+     "top_left_y": 722,
+     "bottom_right_x": 698,
+     "bottom_right_y": 837,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 23,
+   "markdown": "C\n\n# Les équipes mobiles du 49\n\nAngers\n02 41 35 56 96 (CHU)\n06 76 68 36 80 (ICO)\n\nCholet : 02 41 49 62 70\n\nDoué-en-Anjou : 02 41 83 46 49\n\nSaumur : 02 41 53 35 16 (Intra + EHPAD Saumur)\n\n![img-52.jpeg](img-52.jpeg)\n\n![img-53.jpeg](img-53.jpeg)\n\n![img-54.jpeg](img-54.jpeg)\n\n![img-55.jpeg](img-55.jpeg)\n\n![img-56.jpeg](img-56.jpeg)\n\n- Instruction interministérielle du 21/06/2023 relative à la poursuite de la structuration des filières territoriales de soins palliatifs dans la perspective de la stratégie décennale 2024-2034 - Annexe 6. Référentiel d'organisation relatif aux équipes mobiles de soins palliatifs (EMSP)\n- Rubrique « L'offre de soins en Maine et Loire » : www.casspa49.fr\n- Outils PALLIA 10 et PALLIA GERONTO - Répertoire national des structures de soins palliatifs : www.sfap.org\n\n[24]",
+   "images": [
+    {
+     "id": "img-52.jpeg",
+     "top_left_x": 305,
+     "top_left_y": 269,
+     "bottom_right_x": 390,
+     "bottom_right_y": 355,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-53.jpeg",
+     "top_left_x": 484,
+     "top_left_y": 0,
+     "bottom_right_x": 672,
+     "bottom_right_y": 587,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-54.jpeg",
+     "top_left_x": 34,
+     "top_left_y": 633,
+     "bottom_right_x": 210,
+     "bottom_right_y": 798,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-55.jpeg",
+     "top_left_x": 246,
+     "top_left_y": 535,
+     "bottom_right_x": 346,
+     "bottom_right_y": 737,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-56.jpeg",
+     "top_left_x": 361,
+     "top_left_y": 535,
+     "bottom_right_x": 463,
+     "bottom_right_y": 737,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 24,
+   "markdown": "![img-57.jpeg](img-57.jpeg)\n\n# L'ONDINE, Equipe Ressource Régionale en Soins Palliatifs Pédiatrices des Pays de la Loire (ERRSPP-PL)\n\nL'ERRSPP-PL est une équipe pluriprofessionnelle (médecins, IDE, IPDE, psychologues, secrétaires) qui se déploie sur deux sites, Angers (pour les départements 49, 53 et 72) et Nantes (pour les départements 44 et 85).\n\nLes soins palliatifs pédiatriques s'inscrivent dans une approche pluridisciplinaire et pluriprofessionnelle. Ils s'étendent de la période anténatale à l'adolescence/jeune adulte et concernent des patients atteints de maladies graves et/ou de handicaps sévères qui limitent ou menacent leur vie à plus ou moins long terme.\n\n## MISSIONS\n\n- contribuer à l'élaboration et la coordination du projet de vie de l'enfant en soins palliatifs et de sa famille\n- proposer une évaluation clinique de l'enfant\n- proposer une expertise et des temps de soutien aux équipes soignantes\n- favoriser l'accompagnement de l'enfant et sa famille pendant la maladie et après le décès, en collaboration avec les équipes référentes\n- diffuser la démarche palliative : actions d'information, formation initiale et continue\n\nINTERVENTION à la demande d'un professionnel ou d'un proche, confronté à des difficultés dans l'accompagnement palliatif d'un enfant : équipe hospitalière, établissement médico-social, professionnel libéral, HAD, centre de rééducation, prestataire, EMSP, famille...\n\nSite d'Angers\n02 41 35 60 00\nerrspp.angers@chu-angers.fr\n\n![img-58.jpeg](img-58.jpeg)",
+   "images": [
+    {
+     "id": "img-57.jpeg",
+     "top_left_x": 63,
+     "top_left_y": 138,
+     "bottom_right_x": 191,
+     "bottom_right_y": 264,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-58.jpeg",
+     "top_left_x": 483,
+     "top_left_y": 739,
+     "bottom_right_x": 716,
+     "bottom_right_y": 1018,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 25,
+   "markdown": "[26]\n\n# Les Lits Identifiés de Soins Palliatifs (LISP)\n\nLes LISP sont situés dans les services hospitaliers (Soins Médicaux et de Réadaptation, pneumologie, gériatrie, cancérologie...) dont l'activité n'est pas spécifique aux soins palliatifs.\n\n![img-59.jpeg](img-59.jpeg)\n\n![img-60.jpeg](img-60.jpeg)\n\n![img-61.jpeg](img-61.jpeg)\n\n## MISSIONS :\n\n- assurer une continuité de soins entre la prise en charge curative et les soins palliatifs par une même équipe\n- intégrer une démarche palliative précoce\n- accueillir les patients en situation de crise ou en hospitalisation de répit\n- assurer une prise en charge de proximité par des équipes formées en soins palliatifs dans des services dont l'activité n'est pas exclusivement consacrée à ces soins\n- évaluer et prendre en charge le patient dans sa globalité (intervention médico psycho-sociale)\n- proposer l'intervention de bénévoles d'accompagnement auprès des patients et de leurs proches\n- organiser le retour à domicile si le patient le souhaite et si cela est possible\n- écouter et accompagner les proches avant, pendant et après la mort.\n\n**Équipe pluridisciplinaire** : avec notamment un référent médical ou soignant, tous 2 inscrits dans une démarche de formation approfondie en soins palliatifs (DU/DIU, DESC ou FST). Ces référents doivent avoir acquis une expérience clinique au sein d'une EMSP ou d'une USP.",
+   "images": [
+    {
+     "id": "img-59.jpeg",
+     "top_left_x": 0,
+     "top_left_y": 310,
+     "bottom_right_x": 136,
+     "bottom_right_y": 458,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-60.jpeg",
+     "top_left_x": 11,
+     "top_left_y": 518,
+     "bottom_right_x": 104,
+     "bottom_right_y": 611,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-61.jpeg",
+     "top_left_x": 0,
+     "top_left_y": 687,
+     "bottom_right_x": 136,
+     "bottom_right_y": 833,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 26,
+   "markdown": "[27]\n\n# Les Unités de Soins Palliatifs (USP)\n\nCe sont des unités hospitalières spécifiques et exclusives aux soins palliatifs.\n\n## MISSIONS :\n\n- évaluer et traiter les symptômes complexes et réfractaires et la gestion de la douleur\n- accompagner les personnes malades et/ou leur entourage (contexte socio familial complexe, difficultés psychologiques...)\n- gérer des situations dans lesquelles des questions éthiques peuvent être complexes\n- organiser le retour à domicile si le patient le souhaite et si cela est possible en lien avec les soignants du domicile\n- possibilité d'hospitalisation de répit\n- former les divers professionnels appelés à intervenir en soins palliatifs et enseigner dans les différents cursus d'études médicales\n- développer la recherche clinique et thérapeutique en soins palliatifs et accompagnement sous toute forme, y compris éthique\n\nMoyens : travail d'équipe, réunions de synthèse pluridisciplinaire, groupes de parole et délibérations collégiales\n\nÉquipe pluridisciplinaire : médecin, infirmier(e), assistant (e) social(e), aide-soignant(e), kinésithérapeute, secrétaire, psychologue, socio-esthéticien(ne) et bénévoles non soignants.\n\n![img-62.jpeg](img-62.jpeg)\n\n![img-63.jpeg](img-63.jpeg)\n\n# En Maine et Loire - USP du CHU d'Angers\n\n02 41 35 36 13\n\n10 lits d'hospitalisation conventionnelle - Possibilité d'hospitalisation de jour ou de semaine - séjour de répit - Consultation douleur, soins de support et palliatifs.",
+   "images": [
+    {
+     "id": "img-62.jpeg",
+     "top_left_x": 506,
+     "top_left_y": 387,
+     "bottom_right_x": 681,
+     "bottom_right_y": 549,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-63.jpeg",
+     "top_left_x": 519,
+     "top_left_y": 567,
+     "bottom_right_x": 699,
+     "bottom_right_y": 881,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 27,
+   "markdown": "![img-64.jpeg](img-64.jpeg)\n\n# Les équipes de proximité\n\nCes équipes permettent de soigner et accompagner des personnes directement chez elles.\nLeur point commun : favoriser le maintien à domicile et éviter l'hospitalisation quand ce n'est pas nécessaire.\n\n## SAD (Services autonomie à domicile)\n\nDepuis le 30 juin 2023, les SAD remplacent les SAAD, SSIAD et SPASAD, avec une distinction entre les SAD mixtes, qui assurent aide et soins, et les SAD, qui ne dispensent que de l'aide. Cette réforme vise à simplifier les démarches pour les usagers et les aidants, mieux coordonner l'offre de soins et d'aide.\n\n### 4 missions socles sont obligatoires pour les SAD mixtes et les SAD aide :\n\n- Aide et accompagnement dans les gestes de la vie quotidienne\n- Réponse aux besoins de soins\n- Aide à l'insertion sociale\n- Actions de prévention de la perte d'autonomie, de préservation, de restauration et de soutien à l'autonomie.\n\n## HAD (Hospitalisation A Domicile)\n\nElle assure des soins complexes, intenses et/ou techniques pour des personnes qui ont besoin de continuité des soins à domicile ou en EHPAD. Elle permet de raccourcir une hospitalisation en établissement, voire parfois de l'éviter complètement.\n\nElle peut être composée par une équipe pluridisciplinaire : médecin, infirmier(e), secrétaire, coordonnateur(rice), rééducateur(rice), psychologue, assistant(e) social(e), diététicien(ne), kinésithérapeute, puériculteur(rice), etc.\n\n### HAD du 49\n\nSaint Sauveur Sainte-Gemmes-sur-Loire\n02 41 24 60 00\n\nSaumurois - LNA Santé\n02 41 83 12 30\n\nMauges Bocage Choletais\n02 41 49 62 75\n\n![img-65.jpeg](img-65.jpeg)\n\n- Instruction interministérielle du 21/06/2023 relative à la poursuite de la structuration des filières territoriales de soins palliatifs dans la perspective de la stratégie décennale 2024-2034\n- Décret n° 2023-608 du 13 juillet 2023 relatif aux services autonomie à domicile\n- Rubrique « L'offre de soins en Maine et Loire » : www.casspa49.fr",
+   "images": [
+    {
+     "id": "img-64.jpeg",
+     "top_left_x": 43,
+     "top_left_y": 137,
+     "bottom_right_x": 211,
+     "bottom_right_y": 287,
+     "image_base64": null,
+     "image_annotation": null
+    },
+    {
+     "id": "img-65.jpeg",
+     "top_left_x": 12,
+     "top_left_y": 833,
+     "bottom_right_x": 84,
+     "bottom_right_y": 907,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 28,
+   "markdown": "[29]\nAIDES POSSIBLES\nPOUR LES AIDANTS\n\n![img-66.jpeg](img-66.jpeg)",
+   "images": [
+    {
+     "id": "img-66.jpeg",
+     "top_left_x": 284,
+     "top_left_y": 588,
+     "bottom_right_x": 466,
+     "bottom_right_y": 810,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 29,
+   "markdown": "[30]\n\nAccompagner un proche malade, handicapé ou en fin de vie peut nécessiter d'adapter sa vie professionnelle et personnelle.\n\nPour soutenir les aidants, plusieurs dispositifs existent pour les adultes et pour les enfants.\n\n|  CONGÉ DE PROCHE AIDANT |   | CONGÉ DE SOLIDARITÉ FAMILIALE  |\n| --- | --- | --- |\n|  Adultes  |   |   |\n|  OBJET | Aider un proche (ascendant, descendant, conjoint, concubin...) en perte d'autonomie ou handicapé (au moins 80 % d'incapacité permanente) | Accompagner un proche en fin de vie  |\n|  DURÉE | Jusqu'à 3 mois (renouvelable, max. 1 an). Fractionné ou temps partiel avec l'accord de l'employeur - attribué pendant 66 jours par proche aidé, avec un maximum de 4 proches différents, soit jusqu'à 264 jours sur toute la carrière | 3 mois, renouvelable 1 fois. Continu, fractionné ou temps partiel  |\n|  ALLOCATION | Non rémunéré par l'employeur Allocation Journalière de Proche Aidant - AJPA versée par la CAF ou MSA Montant 2025 : 65.80 €/jour (32,90 €/½ jour). | Non rémunéré par l'employeur Allocation journalière d'accompagnement d'une personne en fin de vie - AJAP versée par la CPAM ou MSA -64,41 €/jour (32,21 €/½ jour) Max. 21 jours (42 j. tps partiel)  |\n|  DÉMARCHES | Demande à l'employeur par courrier recommandé 1 mois avant le départ sauf mesures plus favorables (délai réduit si urgence) + dossier CAF ou MSA (CERFA 16108*01) | Demande à l'employeur par courrier recommandé au moins 15 jours à l'avance + compléter le CERFA 14555*01 - l'adresser au Centre national de gestion des demandes d'AJAP (Rue M. Brunet BP 109 23014 Guéret cedex)  |\n|  RÉFÉRENCES | Art. L3142-16 à L3142-25-1 du code du travail Loi n° 2019-485 du 22/05/2019 visant à favoriser la reconnaissance des proches aidants www.caf.fr | Instauré par la loi du 9/06/1999 visant à garantir le droit d'accès aux soins palliatifs pour tous www.service-public.fr  |",
+   "images": [],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 30,
+   "markdown": "|  CONGÉ DE PRÉSENCE PARENTALE (CPP) |   | LORSQU'ON ACCOMPAGNE UN ENFANT MALADE  |\n| --- | --- | --- |\n|  Enfants  |   |   |\n|  OBJET | S'occuper d'un enfant âgé de moins de 20 ans gravement malade, accidenté ou handicapé rendant indispensable la présence d'une personne | S'absenter sous certaines conditions pour s'occuper de son enfant malade de moins de 16 ans  |\n|  DURÉE | 310 jours ouvrés (≈ 14 mois) sur 3 ans par enfant et par maladie, accident ou handicap | 3 jours d'absence non rémunérés par an. 5 jours si l'enfant est âgé de moins d'un an ou si le salarié assume la charge d'au moins 3 enfants âgés de moins de 16 ans  |\n|  ALLOCATION | Sauf convention plus favorable, la rémunération du salarié ou les indemnités de chômage cessent pendant le congé. Allocation Journalière de Présence Parentale - AJPP versée par la CAF/MSA – 65,80 €/jour (32,90 €/½ jour). Max. 22 j./mois. A l'issue du congé, le salarié retrouve son emploi ou un emploi similaire | Absence non rémunérée  |\n|  DÉMARCHES | Certificat médical (précise la durée) + compléter le CERFA 12666*03 et l'adresser à la CAF/MSA + demande employeur au moins 15 jours avant son début | Demande à adresser à l'employeur avec un certificat médical  |\n|  RÉFÉRENCES | Art. L 1225-63 et suivants du code du travail | Art. L. 1225.61 du code du travail Cf. Convention collective applicable à l'établissement  |\n[31]",
+   "images": [],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 31,
+   "markdown": "[32]\n|  FONDS FNASS |   | DON DE JOURS DE REPOS  |\n| --- | --- | --- |\n|  Enfants /adultes  |   |   |\n|  OBJET | Aide financière accordée par la Caisse Nationale d'Assurance Maladie (CNAM) pour soutenir le maintien ou le retour à domicile des personnes malades en phase évolutive ou terminale | Collègues pouvant donner anonymement des jours de congé au profit d'un collègue de travail dont un enfant est gravement malade ou d'un collègue proche aidant  |\n|  DURÉE | Accordée pendant la prise en charge par : • un service d’HAD (Hôpital à domicile) • une équipe mobile de soins palliatifs • un SAD mixte (en cas d’absence des structures précitées sur le territoire). | Variable selon dons  |\n|  ALLOCATION | Aide soumise à un plafond de ressources. • Cumulable avec l’allocation personnalisée d’autonomie et la prestation de compensation du handicap • Dépenses prises en charge : – garde malade à domicile – achat de fournitures (fauteuil de repos, barres de maintien, matelas anti-escarres...) – médicaments non ou partiellement remboursés (si justification médicale) | Pas d’allocation, maintien de salaire grâce aux jours donnés.  |\n|  DÉMARCHES | Demande à effectuer auprès du service d’HAD, de l’équipe mobile de soins palliatifs, ... Fournir justificatifs médicaux et financiers. | Accord employeur, formalisme interne.  |\n|  RÉFÉRENCES | Code de la sécurité sociale : Art. L. 1411-1 et L. 322-5 Circulaire CNAMTS n° 2000-238 du 19 décembre 2000 (relative à l’action sanitaire et sociale et au fonds FNASS). | Code du travail : Art. L1225-65-1, L1225-65-2, L3142-25-1 LOI du 13/08/2018 créant un dispositif de don de jours de repos non pris au bénéfice des proches aidants de personnes en perte d’autonomie ou présentant un handicap LOI du 9/05/2014 permettant le don de jours de repos à un parent d’un enfant gravement malade  |",
+   "images": [],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 32,
+   "markdown": "i\n\n# Démarches à effectuer après un décès\n\n## Dans les 24 heures\n\n### Obtenir un certificat de décès\nDélivré par l'hôpital, l'EHPAD où la personne est décédée ou médecin (si décès à domicile)\n\n### Déclarer le décès en Mairie pour obtenir l'acte de décès (possibilité de demander plusieurs copies)\nDocuments nécessaires : certificat de décès, pièce d'identité, justificatifs d'identité du défunt (carte nationale d'identité, livret de famille, titre de séjour,...). Si le décès a lieu à l'hôpital, EHPAD, se reporter aux formalités de la structure.\n\n### Contacter l'employeur si nécessaire\nPour autorisation d'absence en cas de décès d'un proche (Durée prévue par le code du travail et les conventions collectives)\n\n## Dans les 48 heures\n\n### Contacter l'assurance décès\nVérifier si le défunt avait un contrat d'assurance.\nPossibilité de se rendre sur le site de l'AGIRA muni d'une copie de l'acte de décès.\n\n## Dans les 6 jours\n\n### Organiser les funérailles\nSelon le choix du défunt (crémation ou inhumation), ou des proches si aucune précision\nContacter une entreprise de pompes funèbres\n\n## Dans les 10 jours\n\n### Prévenir les organismes payeurs\n- Employeur (ou France travail pour l'assurance chômage)\n- Caisse de retraite (défunt retraité)\n- CAF (si prestations sociales perçues par le défunt)\n\n## Dans le mois\n\n### Succession et comptes (blocage)\nContacter le notaire et la banque\n\n### Abonnement/Logement\nRésilier les abonnements (eau, téléphone, électricité, assurances,...)\nPrévenir le bailleur /le locataire d'un bien loué, le cas échéant\n\n## Dans les 6 mois\n\n![img-67.jpeg](img-67.jpeg)\n\nContacter le centre des impôts (déclaration de revenus et de succession)\nContacter la caisse de retraite si vous êtes éligible à la pension de réversion",
+   "images": [
+    {
+     "id": "img-67.jpeg",
+     "top_left_x": 615,
+     "top_left_y": 616,
+     "bottom_right_x": 668,
+     "bottom_right_y": 670,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 33,
+   "markdown": "STRUCTURES ET\nASSOCIATIONS: QUELLES\nSONT LES RESSOURCES\nDISPONIBLES ?\n\n34",
+   "images": [],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 34,
+   "markdown": "6\n\n01 SOINS PALLIATIFS - P36\n02 CANCEROLOGIE - P38\n03 MALADIES NEURODEGENERATIVES - P40\n04 ENFANTS GRAVEMENT MALADES ET FAMILLES ENDEUILLEES - P43\n05 AIDANTS - P45\n06 DEUIL - P46\n07 AUTRE - P49\n\n![img-68.jpeg](img-68.jpeg)",
+   "images": [
+    {
+     "id": "img-68.jpeg",
+     "top_left_x": 334,
+     "top_left_y": 626,
+     "bottom_right_x": 716,
+     "bottom_right_y": 1016,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 35,
+   "markdown": "01\n\nSOINS PALLIATIFS\n\n|  STRUCTURES | MISSIONS | Coordonnées  |\n| --- | --- | --- |\n|  Fin de vie Soins Palliatifs Savoir pour la vie | • apporter une meilleure connaissance des soins palliatifs et des conditions de la fin de vie en tant que centre de ressources et d'expertise • assurer la diffusion des dispositifs relatifs à la fin de vie : directives anticipées, personne de confiance, démarches palliatives et pratiques d'accompagnement • promouvoir le dialogue et le débat entre citoyens, professionnels, associations et décideurs publics | 35 rue du Plateau 75019 Paris Plateforme d'information : 01 53 72 33 04 www.parlons-fin-de-vie.fr vigipallia.parlons-fin-de-vie.fr  |\n|  SFAP Société Française d'Accompagnement et de soins Palliatifs | • promouvoir l'accès aux soins palliatifs pour tous et partout • défendre une société du « prendre soin » pour soulager et accompagner jusqu'au bout • soutenir les professionnels et bénévoles dans leurs pratiques • diffuser la culture palliative auprès du grand public • porter des projets variés sur le terrain pour innover et améliorer l'accompagnement | 01 45 75 43 86 sfap@sfap.org http://www.sfap.org/  |\n|   | SERVICES PROPOSÉS • Annuaire national des structures de soins palliatifs et d'accompagnement • Documentation en ligne (fiches conseils, guides et recommandations, textes officiels, etc.) • Agenda des événements |   |\n|  HELEBOR | • Favoriser l'innovation en soins palliatifs et contribuer au développement de la médecine palliative en France • Développer des projets innovants en France et en région • Aider les professionnels de santé dans leurs pratiques • Sensibiliser le public pour un accès équitable aux soins palliatifs | 45 rue de Monceau 75008 Paris 01 88 40 17 64 contact@helebor.fr www.helebor.fr  |\n|   | SERVICES PROPOSÉS • Conseils et solutions pour créer un projet • Recherche de financements • Ingénierie : expertise, accompagnement, suivi, évaluation, communication • Audit et contrôle des financements • Essaimage des projets en région |   |",
+   "images": [],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 36,
+   "markdown": "|  STRUCTURES | MISSIONS | COORDONNÉES  |\n| --- | --- | --- |\n|  Coordination de l'Accompagnement en Soins de Support et PAlliatifs | La CASSPA est une association à but non lucratif qui rassemble une soixante d'acteurs de santé du Maine-et-Loire (CHU, SMR, Cliniques, EHPAD, HAD, Professionnels libéraux, associations de bénévoles d'accompagnement,...) • Promouvoir la démarche palliative avec les EMSP du 49 • Favoriser l'articulation entre acteurs de santé pour une prise en charge adaptée et respectueuse des souhaits du patient • Sensibiliser et informer les professionnels de santé et le public sur les soins palliatifs SERVICES PROPOSÉS • Ateliers de soins palliatifs (thèmes variés ouverts à tous les professionnels de santé du 49) • Fiches conseils sur la gestion de différents symptômes • Collection de 3 guides • Conférences, formations, etc. | Siège social : 15 rue André Boquel 49055 Angers cedex 02 Christelle FOIN Chargée de mission 06 25 79 32 08 contact@casspa49.fr www.casspa49.fr  |\n|  Cellule d'animation régionale de soins palliatifs des Pays de la Loire - CARESP PDL | • Participer aux diagnostics territoriaux et à l'amélioration de la lisibilité de l'offre et de l'activité en soins palliatifs et en accompagnement de la fin de vie • Animer les relations avec les acteurs de soins palliatifs en les mobilisant, en les fédérant et en les soutenant dans le cadre de leurs activités, de leurs projets et de leurs besoins • Diffuser la culture et la démarche palliatives et contribuer à l'appropriation des bonnes pratiques professionnelles • Informer sur les soins palliatifs et la fin de vie La CARESP PDL est portée par l'Association régionale de soins palliatifs des Pays de la Loire (Loi du 01/07/1901 - décret du 16/08/1901 - parution au JO du 30/12/2025). Objectif : rassembler les acteurs en soins palliatifs des Pays de la Loire. | Siège social : Centre Hospitalier du Haut Anjou 1 Quai du Dr Georges Lefèvre 53200 Château-Gontier Estelle Cottineau Coordinatrice 06 02 07 19 25 estelle.cottineau@ch-hautanjou.fr  |\n|  Fédération Nationale JALMALV (Jusqu'à La Mort Accompagner La Vie) | • Promotion de la démarche palliative • Accompagnement, écoute et soutien des personnes en fin de vie et de leur entourage • Accompagnement des personnes en soins palliatifs assuré par des bénévoles formés • Contribution à l'évolution des mentalités face à la mort et au deuil | 75 rue des Saints-Pères 75 007 Paris 01 45 49 63 76 federation.jalmalv@outlook.fr https://www.jalmalv-federation.fr  |\n|  JALMALV-ADESPA 49 Mouvement associatif, laïc, apolitique et non confessionnel | ADESPA (association angevine pour le développement et l'étude des soins palliatifs et de l'accompagnement) créée par des soignants en 1991 puis fédérée à JALMALV nationale en 2004 • Soutenir les personnes fragilisées, vulnérables ou en fin de vie en structure ou à domicile • Former des bénévoles d'accompagnement • Contribuer à faire évoluer les mentalités • Soutenir les personnes endeuillées | JALMALV - ADESPA 4 rue E. Manet 49008 Angers 06 72 04 33 34 Permanence téléphonique jalmalv-adespa@wanadoo.fr  |",
+   "images": [],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [
+    "mailto:estelle.cottineau%40ch-hautanjou.fr",
+    "mailto:estelle.cottineau%40ch-hautanjou.fr",
+    "mailto:jalmalv-adespa%40wanadoo.fr",
+    "mailto:jalmalv-adespa%40wanadoo.fr"
+   ],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 37,
+   "markdown": "02\n\nCANCEROLOGIE\n\n|  STRUCTURES | MISSIONS | Coordonnées  |\n| --- | --- | --- |\n|   | • Aide à la recherche cancérologique pour faire reculer la maladie • Actions en faveur des malades et de leurs proches pour les aider à faire face • Actions d'information, de prévention et de dépistage (40 % des cancers sont évitables) • Mobilisation de la société pour changer le regard porté sur la maladie Fédération composée de 103 comités départementaux. | \"Soutien-Écoute-Aide-Conseil\" au 0 800 940 939  |\n|   | • Prévenir et promouvoir la santé • Faire avancer la recherche • Participer à la démocratie en santé • Accompagner les personnes malades et leurs proches aidants **SERVICES PROPOSÉS** • Soins de support et activités de bien-être dans plusieurs Espaces Ligue [Angers, Segré-en-Anjou-Bleu, Doué-en-Anjou, Vihiers (Lys-Haut-Layon), Baugé-en-Anjou, Beaupréau-en-Mauges (en partenariat avec le centre social Évre et Mauges) et Chemillé-en-Anjou (en partenariat avec le centre social du Chemillois)]. Ces soins (activité physique adaptée, soutien psychologique, conseils socio-esthétiques, conseils diététiques, etc.) visent à améliorer la qualité de vie des personnes touchées par la maladie et sont entièrement pris en charge grâce à la générosité des donateurs. | 20 rue Roger Amsler 49100 Angers 02 41 88 90 21 cd49@ligue-cancer.net www.ligue-cancer.net/cd49  |\n|   | Aide, écoute et soutien moral des malades atteints de maladie du sang (enfants et adultes) | 18 rue de Ham 29440 Plouzévédé https://www.leucemie-espoir.org  |\n|  Leucémie Espoir 49 (maladies du sang) | Aide, écoute et soutien des patients adultes et familles **SERVICES PROPOSÉS** Les 1^{er} et 3^{ème} mercredis du mois, de 14h30 à 17h00 - CHU Angers (service hématologie - Salon des Familles) | Robert Soulard Président 07 88 41 42 19 leucemieespoir49@gmail.com 23 rue de Versailles 49600 Beaupréau-en-Mauges  |\n\n[38",
+   "images": [],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 38,
+   "markdown": "[39]\n\n| STRUCTURES | MISSIONS | COORDONNÉES |\n| --- | --- | --- |\n|  | • Accompagner les familles dont un enfant est atteint d'une pathologie cancérueuse soignée au CHU d'Angers • Améliorer le quotidien de l'enfant malade et de son entourage, notamment lors des hospitalisations • Sensibiliser le grand public aux cancers de l'enfant, notamment lors de Septembre en Or • Soutenir les familles endeuillées, quelle que soit la cause du décès de l'enfant |  |\n| MAÎTRES-MOTS DE L'ASSOCIATION : ENTRAIDE SOUTIEN QUALITÉ DE VIE |\n|  | • Financement de soins de support : socio-esthétique, socio-coiffure, médiation animale, activités physiques adaptées, art-thérapie • Aménagement d'un jardin d'agrément et de jeux pour enfants au CHU d'Angers et équipement du salon des familles mitoyen à l'unité d'oncopédiatrie • Financement d'activités hors hôpital (séjours de voile, en thalassothérapie, équithérapie) pour aider les enfants, adolescents et jeunes adultes à se reconstruire dans un autre cadre • Organisation de conférences et participation à des actions collectives : états généraux du cancer des enfants, des adolescents et jeunes adultes, et de leurs familles • Hébergement des familles d'enfants hospitalisés à Angers dans une maison d'accueil hospitalier | Siège social : 8 rue du Figuier 49000 Angers 06 88 65 69 63 soleilafelt@orange.fr www.soleilafelt.org |\n| SERVICES PROPOSÉS • Ecoute, soutien et accompagnement psycho-éducatif : - des enfants atteints de cancer et de leur famille - des enfants dont un proche est atteint de cancer (parents, grands-parents, tantes, oncles...) - des adultes proches du patient adulte atteint de cancer (conjoint, parents, frères et sœurs...) | 20 rue Roger Amsler 49100 Angers 02 41 73 07 61 www.sasad-enfance.fr sasadcancerenfance@wanadoo.fr |",
+   "images": [],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [
+    "http://www.sasad-enfance.fr/"
+   ],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 39,
+   "markdown": "03\n\nMALADIES\n\nNEURODEGENERATIVES\n\n|  STRUCTURES | MISSIONS | COORDONNÉES  |\n| --- | --- | --- |\n|   | • Soutenir et assister les malades et leurs proches • Informer et former sur la maladie, les traitements et les aides • Mobiliser les pouvoirs publics, sensibiliser l'opinion, interpeller les médias • Encourager et financer la recherche (environ 1 million d'€) | 18 rue des terres au curé 75013 Paris 01 45 20 22 20  |\n|   |  SERVICES PROPOSÉS • Organisation d'activités, chant, sonothérapie, groupes de parole, activités physiques, écoute téléphonique • Conférences, sensibilisation dans les établissements scolaires et auprès des professionnels de santé • Campagnes de sensibilisation via les médias et les réseaux sociaux 85 comités dans toute la France | infos@franceparkinson.fr http://www.franceparkinson.fr/  |\n|   | • Marietta Lucas, Déléguée départementale • comite49@franceparkinson.fr Angers - Josette Pineau : 07 64 76 28 83 Beaupréau - Claudine Rabin : 06 45 14 73 35 Cholet - Anne Hervé : 06 26 42 08 65 Saumur - Marietta Lucas : 07 85 57 38 91 |   |\n|  (anciennement Groupement des Parkinsoniens de Maine et Loire - GPML) | • Maintenir le lien social • Informer sur la maladie • Participer à des forums, salons, et aux commissions en tant que représentants des usagers • Divertir SERVICES PROPOSÉS • Activités : tai-chi, chigong, aquagym adaptée, tango thérapeutique, atelier théâtre • Possibilité de participer avec un proche | Centre Jean Macé 108 rue du Pré-Pigeon 49100 Angers 02 41 47 53 70 parkinson49@orange.fr  |\n\n[40]",
+   "images": [],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [
+    "mailto:franceparkinson44%40orange.fr",
+    "mailto:parkinson49%40orange.fr"
+   ],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 40,
+   "markdown": "[41]\n|  STRUCTURES | MISSIONS | Coordonnées  |\n| --- | --- | --- |\n|   | • Soutenir et venir en aide aux personnes touchées par la maladie de Huntington et leurs familles • Sensibiliser l'opinion et les pouvoirs publics • Contribuer à la recherche | 165 avenue Henri Ginoux 92120 Montrouge 01 46 11 89 93 huntingtonfrance@wanadoo.fr http://huntington.fr/  |\n|   | • Assurer une prise en charge globale des maladies neurodégénératives en améliorant l'accès au diagnostic et à son annonce, en organisant un suivi interdisciplinaire coordonné et régulièrement réévalué • Garantir l'information et la formation du patient et de sa famille | 4 rue Larrey 49933 Angers cedex 9 02 41 35 78 56 neurogenet@chu-angers.fr www.neurologie-genetique-chu-angers.fr Délégation Loire Bretagne de l'Association Huntington France (AHF) Responsable : Richard ILLIEN 06 20 28 49 13  |\n|   | • Former les personnes concernées par la maladie • Des actions adaptées d'accompagnement • Informer et sensibiliser sur la maladie • Soutenir la recherche | 11 rue Tronchet 75008 Paris 01 42 97 52 41  |\n|   | **SERVICES PROPOSÉS** • Ateliers de bien-être et de stimulation • Cafés Mémoire Alzheimer®, Haltes Relais Alzheimer® • Groupes de parole et entretiens individuels • Formations, webinaires,... | Espace Frédéric Mistral 4 allée des Baladins 49000 Angers 02 41 87 94 94 Secrétariat : du lun. au ven., 9h-12h/14h-17h secretariat49@francealzheimer.org www.francealzheimer.org/maineetl oire/  |",
+   "images": [],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [
+    "https://www.francealzheimer.org/association/quelles-sont-nos-missions/#mission_formation",
+    "https://www.francealzheimer.org/association/quelles-sont-nos-missions/#mission_formation",
+    "https://www.francealzheimer.org/association/quelles-sont-nos-missions/#mission_accompagnement",
+    "https://www.francealzheimer.org/association/quelles-sont-nos-missions/#mission_sensibilisation",
+    "https://www.francealzheimer.org/association/quelles-sont-nos-missions/#mission_sensibilisation",
+    "https://www.francealzheimer.org/association/quelles-sont-nos-missions/#mission_sensibilisation",
+    "tel:0142975241",
+    "https://www.francealzheimer.org/association/quelles-sont-nos-missions/#mission_recherche",
+    "https://uniservice.fr/-.._._.--.._1599167730/webmail/www.francealzheimer.org/maineetloire/",
+    "https://uniservice.fr/-.._._.--.._1599167730/webmail/www.francealzheimer.org/maineetloire/"
+   ],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 41,
+   "markdown": "[42\n\n|  STRUCTURES | MISSIONS | COORDONNÉES  |\n| --- | --- | --- |\n|  Association Française des Sclérosés En Plaques | • Action sociale en faveur des personnes malades et de leurs aidants • Aide à la création et à la gestion de centres spécifiques de soins et d'hébergement • Soutien à la recherche clinique et fondamentale, en concertation avec le comité médico-scientifique de l'ARSEP (Fondation pour l'Aide à la Recherche sur la SEP) • Information et formation des acteurs intervenants auprès des personnes atteintes de SEP, tant au domicile qu'en institution | http://afsep.fr 05 34 55 77 00 accueil@afsep.fr  |\n|   |  Délégation 49 : • Agnès RUCH : 02 41 34 49 24 - agnes.ruch@afsep.fr • Philippe WOUTERS : 06 09 64 48 65 - philippe.wouters@afsep.fr • Permanence d'information mensuelle au CCAS « Nelson Mandela » de Montreuil-Juigné tous les 4^{e} mardis du mois, de 16h à 17h30 |   |\n|  ARSLA Association pour la Recherche sur la SLA [Sclérose Latérale Amyotrophique] et autres maladies du motoneurone | • Accompagner le malade dans les différentes étapes de sa maladie pour lui assurer une meilleure qualité de vie • Soutenir la recherche pour vaincre la maladie de Charcot | 111 rue de Reuilly 75012 Paris 01 43 38 99 11 contact@arsla.org www.arsla.org  |\n|   |  Coordination Maine-et-Loire • Bernard BERT : 06 81 98 56 19 - coordination.arsla.maineetloire@gmail.com |   |\n|  CHU ANGERS CENTRE HOSPITALIER MAISELLOIRE | • Prendre en charge des patients atteints de SLA • Informer sur la maladie et sa prise en charge • Favoriser la recherche sur les maladies du motoneurone • Proposer un accompagnement aux aidants (groupe de parole pour les aidants animé par une psychologue, tous les 2 mois) • Former les professionnels de santé | CHU d'Angers 4 rue Larrey 49933 Angers cedex 9 02 41 35 59 31 (IDE) 02 41 35 59 58 (secrétariat) neurologie-ide-sla@chu-angers.fr www.chu-angers.fr  |",
+   "images": [],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 42,
+   "markdown": "04\n\nAUTRES ASSOCIATIONS POUR LES ENFANTS GRAVEMENT MALADES ET FAMILLES ENDEUILÉES\n\n|  STRUCTURES | MISSIONS | Coordonnées  |\n| --- | --- | --- |\n|   | • Informer, conseiller et préparer les enfants et leurs proches à toute situation de soin, examen médical et hospitalisation, pour avoir moins peur et moins mal • Mieux prendre en charge la douleur de l'enfant pour mieux la soulager • Participer à la prévention en santé en faveur des enfants, des adolescents avec leurs familles afin qu'ils deviennent acteurs de leur santé • Valoriser la présence et l'implication des proches dans le parcours de soins • Sensibiliser et former les professionnels pour favoriser les bonnes pratiques en pédiatrie | 01 43 48 11 80 (du lun. au mer. de 9h à 13h) contact@sparadrap.org www.sparadrap.org  |\n|   |  **ACTIVITES** • Création, production et diffusion d'outils d'information adaptés aux enfants, familles et professionnels (guides et fiches, vidéos, podcast parents, posters, site Internet...) • Sensibilisation et formation des professionnels de santé et de l'enfance • Plaidoyer pour défendre le droit à la santé, au bien-être et à une prise en charge adaptée des enfants et adolescents lors des soins, examens, consultations et hospitalisations |   |\n|   |  • Soutien aux parents en deuil : écoute, échanges et rencontres • Accompagnement face à un diagnostic prénatal grave ou un pronostic vital engagé • Réflexion avec les professionnels de santé autour des soins palliatifs en périnatalité et des besoins des parents | www.association-spama.com **Référente régionale** Françoise 06 63 06 53 85  |\n|   | **SERVICES PROPOSÉS** • Ligne d'écoute téléphonique : 07 87 85 37 81 (Matin du lun.au ven.) • Soutien individuel (en présentiel ou téléphonique) • Forum des parents • Groupes de rencontres |   |\n|   |  **Référentes Maine-et-Loire** • Isabelle : 07 71 69 65 69 • Karine : 06 46 08 88 28 |   |\n\n[43]",
+   "images": [],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 43,
+   "markdown": "[44]\n\n| STRUCTURES | MISSIONS | Coordonnées |\n| --- | --- | --- |\n|  | • Réaliser les rêves d'enfants gravement malades • Intervenir auprès des familles dont l'enfant est en soins palliatifs ou auprès des familles endeuillées • Intervenir auprès de structures non subventionnées pour les aider | L'Housserie 49220 Gené 06 66 38 50 73 mariereves.espoir@wanadoo.fr http://www.marie-reves-espoir.fr/ |\n| SERVICES PROPOSÉS • Accompagnement, soutien et réconfort • Organisation de sorties |\n|  | • Accompagner les parents en deuil d'un enfant, de la grossesse jusqu'à 3 ans, quelle que soit la cause du décès • Agir pour la prévention de la mort inattendue du nourrisson (MIN) • Soutenir la recherche médicale | 5 rue La Pérouse 75116 Paris 01 47 23 05 08 | contact@naitre-et-vivre.org www.naitre-et-vivre.org |\n| SERVICES PROPOSÉS • Ligne d'écoute : 01 47 23 05 08 • Accueil par mail : accompagner les familles dans leur premier contact • Groupes de paroles (en présentiel et en distanciel) • Rencontres à thème • Formations (Grand public/Professionnels) |\n|  | • Accueil, écoute et soutien aux personnes en souffrance à la suite de la mort d'un bébé autour de la naissance ou d'une grossesse qui n'a pu être menée à terme quelle qu'en soit la raison : fausse couche, mort fœtale in utero, grossesse extra-utérine, interruption médicale de grossesse, IVG, réduction embryonnaire. | 01 40 45 06 36 (lun.-ven. 9h30-17h30) contact@agapa.fr ou formulaire en ligne https://association-agapa.fr |\n| SERVICES PROPOSÉS • Cafés-rencontres • Accompagnement personnalisé en présentiel ou à distance • Groupes de parole |",
+   "images": [],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [
+    "mailto:mariereves.espoir%40wanadoo.fr",
+    "https://association-agapa.fr/"
+   ],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 44,
+   "markdown": "05\n\nAIDANTS\n\n|  STRUCTURES | MISSIONS | Coordonnées  |\n| --- | --- | --- |\n|   | • Aider et soutenir tous les proches aidants qui prennent soin d'un proche fragilisé par la maladie, le handicap ou l'âge, quel que soit leur lien affectif, leur lieu de vie, l'aide apportée et le temps consacré **SERVICES PROPOSÉS** • Ligne d'écoute et d'information : 01 84 72 94 72 7 j/7, de 8h à 22h (prix d'un appel local - anonyme) • Ateliers par téléphone entre aidants et anciens aidants (gratuits, anonymes, places limitées) • Ressources (plateforme, outils d'évaluation...) - Possibilité de commander gratuitement sur le site internet différents outils créés par l'association Avec Nos Proches. | Fomulaire en ligne contact@avecnosproches.com 01 84 72 94 70 www.avecnosproches.com  |\n|   | • Animer un réseau d'aide aux aidants • Recenser l'information et jouer un rôle d'observatoire • Ecouter, informer, orienter les proches aidants • Accompagner et proposer du répit aux aidants de personnes en situation de handicap **SERVICES PROPOSÉS** • Permanences d'écoute et d'information • Soutien et accompagnement personnalisé (téléphone, RDV ou à domicile) • Activités (bien-être par la pratique du DO-IN auto-massage, marches) • Groupes d'échange entre aidants (café des aidants) • Soutien psychologique individuel • Aides au répit (répit à domicile, aide au financement de projet répit ...) Gratuité pour toutes les activités (inscription préalable par téléphone ou aidants.49@udaf49.fr) | 02 41 36 04 44 Du lun. au ven. de 9h30 à 12h30 et de 13h30 à 17h30  |\n\n[45]",
+   "images": [],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [
+    "http://www.avecnosproches.com/"
+   ],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 45,
+   "markdown": "06\n\nDEUIL\n\n|  STRUCTURES | MISSIONS | Coordonnées  |\n| --- | --- | --- |\n|   | • Aider les personnes confrontées à un deuil • Proposer des formations certifiées : particuliers, bénévoles et professionnels • Alerter et mobiliser la société : politique publique de soutien de deuil, collectif interassociatif | 7 rue Taylor 75010 Paris contact@empreintes-asso.com http://www.empreintes-asso.com  |\n|   |  SERVICES PROPOSÉS • Ecoute téléphonique nationale : 01 42 38 08 08 (pour toute personne en deuil, proches, professionnels - Du lun. au ven.) • Groupes d'entraide (enfants, adolescents, adultes et parents en deuil) • Entretiens individuels et familiaux • Formations et interventions auprès des professionnels et bénévoles  |   |\n|   | • Entraide aux parents, aux frères et sœurs d'un ou plusieurs enfants décédés, quel que soit l'âge ou la cause | 61 rue de la Verrerie 75004 Paris 01 42 96 36 51 jonathanpierresvivantes@orange.fr https://anjpv.fr/  |\n|   |  SERVICES PROPOSÉS • Ecoute téléphonique • Permanences d'accueil • Rencontres d'amitié et de partage / Groupes d'entraide • Sessions et conférences animées par des professionnels • Etc.  |   |\n|  Permanence écoute : 02 40 43 63 11 Lieu : Salle des Familles Rurales, 4 Av. Gayot, 49290 Chalonnes-sur-Loire (4^{e} samedi du mois, sauf décembre : 3^{e} samedi) - 09h-10h : accueil individuel (sur rendez-vous téléphonique) / 10h-12h30 : groupe de partage Écoutants : P. Beillard 06 72 00 08 56, J. Deblaere 06 48 08 41 76 Accueil individuel et animation groupe : P. Beillard, MH. Ménard  |   |   |\n\n[46",
+   "images": [],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [
+    "mailto:administration%40empreintes-asso.com",
+    "mailto:administration%40empreintes-asso.com",
+    "mailto:administration%40empreintes-asso.com",
+    "mailto:administration%40empreintes-asso.com",
+    "https://www.google.com/search?rlz=1C1GCEA_enFR1010FR1010&sxsrf=ALiCzsb83W2QFu324TSbCZyWEyFPUbJnhw:1661328855086&q=association+nationale+jonathan+pierres+vivantes+paris+adresse&ludocid=3021579192996128552&sa=X&ved=2ahUKEwixsYyihN_5AhUEQhoKHStoC30Q6BN6BAhLEAI",
+    "https://www.google.com/search?rlz=1C1GCEA_enFR1010FR1010&sxsrf=ALiCzsb83W2QFu324TSbCZyWEyFPUbJnhw:1661328855086&q=association+nationale+jonathan+pierres+vivantes+paris+adresse&ludocid=3021579192996128552&sa=X&ved=2ahUKEwixsYyihN_5AhUEQhoKHStoC30Q6BN6BAhLEAI",
+    "https://www.google.com/search?rlz=1C1GCEA_enFR1010FR1010&sxsrf=ALiCzsb83W2QFu324TSbCZyWEyFPUbJnhw:1661328855086&q=association+nationale+jonathan+pierres+vivantes+paris+adresse&ludocid=3021579192996128552&sa=X&ved=2ahUKEwixsYyihN_5AhUEQhoKHStoC30Q6BN6BAhLEAI",
+    "https://www.google.com/search?q=jonathan+pierres+vivantes&rlz=1C1GCEA_enFR1010FR1010&oq=jonathan&aqs=chrome.0.69i59j69i57j46i131i433j46i20i263i433i512j0i67j69i61l3.2843j0j7&sourceid=chrome&ie=UTF-8",
+    "mailto:jonathanpierresvivantes%40orange.fr",
+    "mailto:jonathanpierresvivantes%40orange.fr"
+   ],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 46,
+   "markdown": "DEUIL\n\n|  STRUCTURES | MISSIONS | Coordonnées  |\n| --- | --- | --- |\n|  Elisabeth Kubler Ross France (EKR FRANCE) | • Accueillir, accompagner, former et informer toute personne confrontée à une situation de rupture, de mort ou de deuil **SERVICES PROPOSÉS** (selon antennes) • Accueil et accompagnement individuel (rencontres, écoute téléphonique et/ou échanges de courriels) • Accompagnement en groupe • Groupe de soutien mutuel, groupe deuil après suicide, espace écoute parents, cafés deuil • Atelier enfants (de 4 à 11 ans) • Groupe jeunes en deuil (à partir de 13 ans) • Groupe de marche • Formations : sensibilisation à l'accompagnement des personnes en deuil (session de 3 journées) | 02 54 07 01 69 contact@ekr-france.fr https://www.ekr-france.fr Antennes : Loire-atlantique, Cher, Indre, Orne, Hautes-Pyrénées, Rhône, Paris  |\n\n# Qui est Elisabeth Kubler - Ross ?\n\nPsychiatre et psychologue américaine (1926-2004), elle a contribué à faire naître le mouvement des soins palliatifs et a ouvert la voie à l'accompagnement des personnes en fin de vie.\n\n# Quelques ouvrages :\n\n- Mémoires de vie, Mémoires d'éternité - 2013\n- Les derniers instants de la vie - 2011\n- Avant de se dire au revoir - 2010\n- Accueillir la mort - 2002\n\n![img-69.jpeg](img-69.jpeg)",
+   "images": [
+    {
+     "id": "img-69.jpeg",
+     "top_left_x": 463,
+     "top_left_y": 650,
+     "bottom_right_x": 622,
+     "bottom_right_y": 917,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [
+    "tel:%2B33254070169",
+    "tel:%2B33254070169",
+    "tel:%2B33254070169",
+    "mailto:administration%40empreintes-asso.com",
+    "mailto:administration%40empreintes-asso.com",
+    "tel:%2B33254070169",
+    "mailto:administration%40empreintes-asso.com",
+    "mailto:administration%40empreintes-asso.com",
+    "mailto:administration%40empreintes-asso.com",
+    "mailto:administration%40empreintes-asso.com",
+    "mailto:administration%40empreintes-asso.com",
+    "mailto:administration%40empreintes-asso.com",
+    "mailto:administration%40empreintes-asso.com"
+   ],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 47,
+   "markdown": "|  STRUCTURES | MISSIONS | COORDONNÉES  |\n| --- | --- | --- |\n|   | • Accueil, écoute, information, accompagnement des veuves, veufs, orphelins et défense de leurs droits SERVICES PROPOSÉS • Suivi de deuils veufs et orphelins • Forum - Blog | 28 place Saint-Georges 75009 Paris 01 42 85 18 30 info@favec.org https://www.favec.org  |\n|   |  10 bis, rue Belle Poignée 49100 Angers 02 41 87 57 57 favec49@free.fr Permanence d'accueil : Mardi et jeudi : de 9h à 17h30- Permanence annoncée via Info-Locale le 1er mardi de chaque mois. |   |\n|   | L'association propose gratuitement un accompagnement et un soutien psychologique à toute personne majeure endeuillée par la perte de son conjoint. SERVICES PROPOSÉS • Entretiens individuels (en présentiel ou téléphoniques) • 2 groupes de parole mensuels Services gratuits ouverts à tous. En partenariat avec le CIDFF 49, services assurés par une psychologue tous les vendredis (9h-12h/14h -17h) / Permanence sur rendez-vous | Accueil national : 0 800 49 46 27 (gratuit) dialogue@dialogueetsolidarite.fr  |\n|   |  Coordonnées locales : Lieu des permanences : CIDFF 49 3 rue André Maurois, 49000 Angers CIDFF 49 : 02 41 86 18 04 angers@dialogueetsolidarite.asso.fr www.dialogueetsolidarite.fr |   |\n|   | SERVICES PROPOSÉS • Ecoute • Soutien et accompagnement des familles allocataires endeuillées • Aide dans les démarches administratives et accès aux droits Responsable de l'offre de service Familles endeuillées : Alexandra Lecallo | 32 rue Louis Gain 49927 Angers cedex 02 41 22 38 38 (secrétariat) Accueil téléphonique : 9h -12h30/13h30 -17h http://www.caf.fr  |\n|   |  |   |",
+   "images": [],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [
+    "mailto:angers%40dialogueetsolidarite.asso.fr",
+    "http://www.dialogueetsolidarite.fr/",
+    "http://www.caf.fr/allocataires/caf-de-maine-et-loire/offre-de-service/documentation-et-information"
+   ],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 48,
+   "markdown": "07 AUTRE\n\n|  STRUCTURE | MISSIONS | Coordonnées  |\n| --- | --- | --- |\n|   | Le DAC 49 vient en appui aux professionnels des champs sanitaire, social et médico - social Pour toute situation ressentie comme complexe, auprès de tout public, quels que soient l'âge et la pathologie de l'usager | 02 41 09 35 88 (du lun. au ven., de 9h à 12h30-13h30 à 17h) accueil@dac49.fr Adresse sécurisée : dac49accueil@esante pdl.mssante.fr  |\n|   |  **MISSIONS :** • Informer et orienter vers les ressources adéquates présentes en proximité, en fonction du type de pathologie ou de complexité • Apporter un appui à l'organisation et à la coordination des parcours de santé • Remonter les ruptures de parcours et favoriser l'interconnaissance des professionnels  |   |\n|   |  Directrice DAC 49 : Justine ROUXEL  |   |\n\n[49]",
+   "images": [],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [
+    "tel:0241093588",
+    "mailto:accueil%40dac49.fr",
+    "mailto:dac49accueil%40esantepdl.mssante.fr",
+    "mailto:dac49accueil%40esantepdl.mssante.fr"
+   ],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 49,
+   "markdown": "# NOTES\n\n![img-70.jpeg](img-70.jpeg)",
+   "images": [
+    {
+     "id": "img-70.jpeg",
+     "top_left_x": 78,
+     "top_left_y": 680,
+     "bottom_right_x": 656,
+     "bottom_right_y": 921,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 50,
+   "markdown": "# NOTES\n\n![img-71.jpeg](img-71.jpeg)",
+   "images": [
+    {
+     "id": "img-71.jpeg",
+     "top_left_x": 78,
+     "top_left_y": 680,
+     "bottom_right_x": 656,
+     "bottom_right_y": 921,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  },
+  {
+   "index": 51,
+   "markdown": "![img-72.jpeg](img-72.jpeg)\n\nCASSPA 49\n15, rue André Boquel\n49055 Angers cedex 02\nwww.casspa49.fr",
+   "images": [
+    {
+     "id": "img-72.jpeg",
+     "top_left_x": 256,
+     "top_left_y": 513,
+     "bottom_right_x": 456,
+     "bottom_right_y": 686,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 123,
+    "height": 1018,
+    "width": 717
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  }
+ ],
+ "model": "mistral-ocr-latest",
+ "usage_info": {
+  "pages_processed": 52,
+  "doc_size_bytes": 4009327
+ },
+ "document_annotation": null
+}

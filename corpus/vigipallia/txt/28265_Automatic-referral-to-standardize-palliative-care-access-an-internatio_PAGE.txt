@@ -1,0 +1,242 @@
+Abstract
+Purpose
+Palliative care referral is primarily based on clinician judgment, contributing to highly variable access. Standardized criteria to trigger automatic referral have been proposed, but it remains unclear how best to apply them in practice. We conducted a Delphi study of international experts to identify a consensus for the use of standardized criteria to trigger automatic referral.
+Methods
+Sixty international experts stated their level of agreement for 14 statements regarding the use of clinician-based referral and automatic referral over two Delphi rounds. A consensus was defined as an agreement of ≥70% a priori.
+Results
+The response rate was 59/60 (98%) for the first round and 56/60 (93%) for the second round. Twenty-six (43%), 19 (32%), and 11 (18%) respondents were from North America, Asia/Australia, and Europe, respectively. The panel reached consensus that outpatient palliative care referral should be based on both automatic referral and clinician-based referral (agreement = 86%). Only 18% felt that referral should be clinician-based alone, and only 7% agreed that referral should be based on automatic referral only. There was consensus that automatic referral criteria may increase the number of referrals (agreement = 98%), facilitate earlier palliative care access, and help administrators to set benchmarks for quality improvement (agreement = 86%).
+Conclusions
+Our panelists favored the combination of automatic referral to augment clinician-based referral. This integrated referral framework may inform policy and program development.
+This is a preview of subscription content,
+log in via an institution
+to check access.
+Access this article
+Log in via an institution
+Subscribe and save
+Springer+
+from €37.37 /Month
+Starting from 10 chapters or articles per month
+Access and download chapters and articles from more than 300k books and 2,500 journals
+Cancel anytime
+View plans
+Buy Now
+Buy article PDF 39,95 €
+Price includes VAT (France)
+Instant access to the full article PDF.
+Institutional subscriptions
+Similar content being viewed by others
+Examination of referral criteria for outpatient palliative care among patients with advanced cancer
+Article
+01 May 2019
+Consensus-based recommendations for the development and expansion of palliative day care clinics in Germany: results of a Delphi study
+Article
+Open access
+03 May 2024
+Unlocking timely palliative care: assessing referral practices and barriers at a ghanaian teaching hospital
+Article
+Open access
+05 April 2024
+Explore related subjects
+Discover the latest articles, books and news in related subjects, suggested using machine learning.
+Apex locators
+Care Systems and Practices
+Geriatric Care
+Geriatrics
+Palliative Care
+Standards
+Palliative Care Practices in Oncology Settings
+References
+Adelson K, Paris J, Smith CB, Horton J, Morrison SR (2013) Standardized criteria for required palliative care consultation on the solid tumor oncology service. In: Editor (ed)^(eds) Book standardized criteria for required palliative care consultation on the solid tumor oncology service. J Clin Oncol, City, pp. Abstact 37
+Article
+Google Scholar
+Bakitas M, Lyons KD, Hegel MT, Balan S, Brokaw FC, Seville J, Hull JG, Li Z, Tosteson TD, Byock IR, Ahles TA (2009) Effects of a palliative care intervention on clinical outcomes in patients with advanced cancer: the Project ENABLE II randomized controlled trial. JAMA 302(7):741–749
+Article
+CAS
+Google Scholar
+Board IOMNCP (2001) Improving palliative care for cancer. Institute of Medicine, Washington, DC
+Google Scholar
+Calton BA, Alvarez-Perez A, Portman DG, Ramchandran KJ, Sugalski J, Rabow MW (2016) The current state of palliative care for patients cared for at leading US cancer centers: the 2015 NCCN Palliative Care Survey J Natl Compr Cancer Netw 14(7): 859–866
+Article
+Google Scholar
+Doorenbos AZ, Starks H, Bourget E, McMullan DM, Lewis-Newby M, Rue TC, Lindhorst T, Aisenberg E, Oman N, Curtis JR, Hays R, Clark JD, Baden HP, Brogan TV, Di Gennaro JL, Mazor R, Roberts JS, Turnbull J, Wilfond BS (2013) Examining palliative care team involvement in automatic consultations for children on extracorporeal life support in the pediatric intensive care unit. J Palliat Med 16(5):492–495
+Article
+Google Scholar
+Hui D, Bansal S, Strasser F, Morita T, Caraceni A, Davis M, Cherny N, Kaasa S, Currow D, Abernethy A, Nekolaichuk C, Bruera E (2015) Indicators of integration of oncology and palliative care programs: an international consensus. Ann Oncol 26(9):1953–1959
+Article
+CAS
+Google Scholar
+Hui D, Bruera E (2016) Integrating palliative care into the trajectory of cancer care. Nat Rev Clin Oncol 13(3):159–171
+Article
+Google Scholar
+Hui D, Bruera E (2017) The Edmonton symptom assessment system 25 years later: past, present and future developments. J Pain Symptom Manag 53:630–643
+Article
+Google Scholar
+Hui D, Kim SH, Roquemore J, Dev R, Chisholm G, Bruera E (2014) Impact of timing and setting of palliative care referral on quality of end-of-life care in cancer patients. Cancer 120(11):1743–1749
+Article
+Google Scholar
+Hui D, Masanori M, Watanabe S, Caraceni A, Strasser F, Saarto T, Cherny N, Glare P, Kaasa S, Bruera E (2016) Referral criteria for outpatient specialty palliative cancer care: an international consensus. Lancet Oncol 17(12):e552–e559
+Article
+Google Scholar
+Hui D, Park M, Liu D, Reddy A, Dalal S, Bruera E (2015) Attitudes and beliefs toward supportive and palliative care referral among hematologic and solid tumor oncology specialists. Oncologist 20(11):1326–1332
+Article
+Google Scholar
+Hui D, Titus A, Curtis T, Ho-Nguyen VT, Frederickson D, Wray C, Granville T, Bruera E, McKee DK, Rieber A (2017) Implementation of the Edmonton symptom assessment system for symptom distress screening at a community cancer center: a pilot program. Oncologist. doi:
+10.1634/theoncologist.2016-0500
+Article
+Google Scholar
+Levy MH, Smith T, Alvarez-Perez A, Back A, Baker JN, Beck A, Block S, Dalal S, Dans M, Fitch TR, Kapo J, Kutner J, Kvale E, Misra S, Mitchell W, Portman DG, Sauer TM, Spiegel D, Suzumilowicz E, Taylor RM, Temel J, Tickoo R, Urba SG, Weinstein SM, Zachariah F (2016) NCCN clinical practice guidelines in oncology. Palliative care. In: Editor (ed)^(eds) Book NCCN Clinical Practice Guidelines in Oncology. Palliative Care. National Comprehensive Cancer Network, City
+Rocque GB, Campbell TC, Johnson SK, King J, Zander MR, Quale RM, Eickhoff JC, Cleary JF (2015) A quantitative study of triggered palliative care consultation for hospitalized patients with advanced cancer. J Pain Symptom Manag 50(4):462–469
+Article
+Google Scholar
+Schenker Y, Crowley-Matoka M, Dohan D, Rabow MW, Smith CB, White DB, Chu E, Tiver GA, Einhorn S, Arnold RM (2013) Oncologist factors that influence referrals to subspecialty palliative care clinics. J Oncol Pract / Am Soc Clin Oncol 10(2):e37–e44
+Article
+Google Scholar
+Smith TJ, Temin S, Alesi ER, Abernethy AP, Balboni TA, Basch EM, Ferrell BR, Loscalzo M, Meier DE, Paice JA, Peppercorn JM, Somerfield M, Stovall E, Von Roenn JH (2012) American Society of Clinical Oncology provisional clinical opinion: the integration of palliative care into standard oncology care. J Clin Oncol 30(8):880–887
+Article
+Google Scholar
+Temel JS, Greer JA, Muzikansky A, Gallagher ER, Admane S, Jackson VA, Dahlin CM, Blinderman CD, Jacobsen J, Pirl WF, Billings JA, Lynch TJ (2010) Early palliative care for patients with metastatic non-small-cell lung cancer. N Engl J Med 363(8):733–742
+Article
+CAS
+Google Scholar
+Zimmermann C, Swami N, Krzyzanowska M, Hannon B, Leighl N, Oza A, Moore M, Rydall A, Rodin G, Tannock I, Donner A, Lo C (2014) Early palliative care for patients with advanced cancer: a cluster-randomised controlled trial. Lancet 383(9930):1721–1730
+Article
+Google Scholar
+Download references
+Author information
+Authors and Affiliations
+Department of Palliative Care, Rehabilitation and Integrative Medicine, Unit 1414, The University of Texas MD Anderson Cancer Center, 1515 Holcombe Boulevard, Houston, TX, 77030, USA
+David Hui, Yee-Choon Meng & Eduardo Bruera
+Palliative Care Team, Seirei Mikatahara General Hospital, Hamamatsu, Shizuoka, Japan
+Masanori Mori
+Department of Palliative Care, Tan Tock Seng Hospital, Singapore, Singapore
+Yee-Choon Meng
+Division of Palliative Care Medicine, Department of Oncology, University of Alberta, Edmonton, Alberta, Canada
+Sharon M. Watanabe
+Palliative Care, Pain Therapy and Rehabilitation, Fondazione IRCCS Istituto Nazionale dei Tumori di Milano, Milan, Italy
+Augusto Caraceni
+Oncological Palliative Medicine, Hematology-Oncology, Cantonal Hospital, St. Gallen, Switzerland
+Florian Strasser
+Department of Palliative Care, University of Helsinki and Cancer Center, Helsinki University Hospital, Helsinki, Finland
+Tiina Saarto
+Cancer Pain and Palliative Medicine Service, Department of Medical Oncology, Shaare Zedek Medical Center, Jerusalem, Israel
+Nathan Cherny
+Pain and Palliative Care Service, Department of Medicine, Memorial Sloan Kettering Cancer Center, New York, NY, USA
+Paul Glare
+European Palliative Care Research Centre, Department of Cancer Research and Molecular Medicine, Norwegian University of Science and Technology, Trondheim, Norway
+Stein Kaasa
+Department of Oncology, Oslo University Hospital and University of Oslo, Oslo, Norway
+Stein Kaasa
+Authors
+David Hui
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Masanori Mori
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Yee-Choon Meng
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Sharon M. Watanabe
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Augusto Caraceni
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Florian Strasser
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Tiina Saarto
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Nathan Cherny
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Paul Glare
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Stein Kaasa
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Eduardo Bruera
+View author publications
+Search author on:
+PubMed
+Google Scholar
+Corresponding author
+Correspondence to
+David Hui
+.
+Ethics declarations
+Funding
+This study is partly supported by a grant from the Multinational Association of Supportive Care in Cancer. D.H. is supported in part by a National Institutes of Health grant (R21CA186000-01A1), an American Cancer Society Mentored Research Scholar Grant in Applied and Clinical Research (MRSG-14-1418-01-CCE), and an Andrew Sabin Family Foundation Fellowship. We would like to thank all the Delphi panel participants for their expert input.
+Conflict of interest
+The authors declare that they have no conflict of interest.
+Rights and permissions
+Reprints and permissions
+About this article
+Cite this article
+Hui, D., Mori, M., Meng, YC.
+et al.
+Automatic referral to standardize palliative care access: an international Delphi survey.
+Support Care Cancer
+26
+, 175–180 (2018). https://doi.org/10.1007/s00520-017-3830-5
+Download citation
+Received
+:
+17 March 2017
+Accepted
+:
+10 July 2017
+Published
+:
+19 July 2017
+Issue date
+:
+January 2018
+DOI
+:
+https://doi.org/10.1007/s00520-017-3830-5
+Share this article
+Anyone you share the following link with will be able to read this content:
+Get shareable link
+Sorry, a shareable link is not currently available for this article.
+Copy shareable link to clipboard
+Provided by the Springer Nature SharedIt content-sharing initiative
+Keywords
+Critical pathways
+Delphi technique
+Neoplasms
+Outpatients
+Palliative care
+Referral and consultation
+Standards
+Profiles
+David Hui
+View author profile
+Sharon M. Watanabe
+View author profile
+Augusto Caraceni
+View author profile
+Paul Glare
+View author profile

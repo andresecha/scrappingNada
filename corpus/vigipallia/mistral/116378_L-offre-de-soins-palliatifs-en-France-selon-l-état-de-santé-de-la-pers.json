@@ -1,0 +1,34 @@
+{
+ "pages": [
+  {
+   "index": 0,
+   "markdown": "# L'offre de soins palliatifs en France selon l'état de santé de la personne malade : 3 situations\n\n![img-0.jpeg](img-0.jpeg)\n\n## Etablissements de santé avec hébergements\n\n- **Lits en MCO, SMR et USLD**\n- **Appui des équipes expertes en soins palliatifs EMSP, ERRSPP**\n\n- **Domicile (prise en charge ambulatoire)**\n- **Equipe professionnelle de santé de proximité organisée autour du binôme médecin généraliste - infirmier**\n- **Service autonomie à domicile SSIAD, SPASAD, SAAD**\n- **Appui des équipes expertes en soins palliatifs EMSP, ERRSPP**\n\n- **LISP (en MCO et SMR)**\n- **Appui des équipes expertes en soins palliatifs EMSP, ERRSPP**\n\n- **2 Situation à complexité médico-psycho-sociale intermédiaire**\n\n- **Professionnels du niveau 1**\n- **HAD en lien avec les professionnels du niveau 1**\n- **Appui des équipes expertes en soins palliatifs EMSP, ERRSPP**\n\n- **USP (en MCO et SMR)**\n- **Appui des équipes expertes en soins palliatifs EMSP, ERRSPP en prévision du dépliement du projet de vie et de soins au-delà du séjour hospitalier**\n\n- **3 Situation à complexité médico-psycho-sociale forte/instable**\n\n- **HAD en lien avec les professionnels du niveau 1**\n- **Appui des équipes expertes en soins palliatifs EMSP, ERRSPP**\n\n- **Professionnels du niveau 2 si coordination et mobilisation au lit du malade effective et médicalisée 24h/24h**\n\n## LÉGENDE\n\n- **EMSP**: Equipe mobile de soins palliatifs\n- **ERRSPP**: Equipe ressource régionale en soins palliatifs pédiatriques\n- **HAD**: Hospitalisation à domicile\n- **LISP**: Lit identifié de soins palliatifs\n\n- **LUSP**: Lit en unité de soins palliatifs\n- **SPASAD**: Services Polyvalent d'Aide et de Soins à domicile\n\n- **SMR**: Soins Médicaux et de Réadaptation\n- **SSIAD**: Services de soins infirmiers à domicile\n- **USLD**: Unité de soins de longue durée\n- **USP**: Unité de soins palliatifs\n\nFin de vie\nSoins Palliatifs\nLES SONS PATRIMENTS\nwww.parlons-fin-de-vie.fr\nin\nf\n#",
+   "images": [
+    {
+     "id": "img-0.jpeg",
+     "top_left_x": 6,
+     "top_left_y": 98,
+     "bottom_right_x": 714,
+     "bottom_right_y": 896,
+     "image_base64": null,
+     "image_annotation": null
+    }
+   ],
+   "dimensions": {
+    "dpi": 60,
+    "height": 1016,
+    "width": 726
+   },
+   "tables": [],
+   "hyperlinks": [],
+   "header": null,
+   "footer": null
+  }
+ ],
+ "model": "mistral-ocr-latest",
+ "usage_info": {
+  "pages_processed": 1,
+  "doc_size_bytes": 69399
+ },
+ "document_annotation": null
+}
